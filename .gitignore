@@ -46,11 +46,15 @@ styles/**
 **/continuity/graph/asset-graph-index.sqlite3
 **/连续性/关系图/素材关系索引.sqlite3
 
-# Rebuildable continuity caches
+# Rebuildable continuity and analysis retrieval caches
 **/continuity/index.sqlite3
 **/continuity/index.sqlite3-*
 **/连续性/索引.sqlite3
 **/连续性/索引.sqlite3-*
+**/retrieval/analysis-index.sqlite3
+**/retrieval/analysis-index.sqlite3-*
+**/retrieval/analysis-index.*.sqlite3
+**/retrieval/*.tmp
 
 # Optional local workspace reader: dependencies and generated/private outputs.
 apps/workspace-reader/node_modules/
