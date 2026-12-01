@@ -1,6 +1,6 @@
 # 《遮天》来源清单
 
-2026-11-24。用户提供的本地 TXT，题署辰东。授权用途为本地拆书。原路径为 `/Users/likai/go/src/write/ani-book-skill/novels/遮天.txt`，固定快照为 `source/遮天.txt`。副本与原件的 SHA-256 均为 `02c930de1e948c06e4225dea5b6b7d5f7404c00f77f81ef818e3460a531fa908`。
+2026-11-24。用户提供的本地 TXT，题署辰东。授权用途为本地拆书。原路径为 `/Users/likai/go/src/write/ani-book-skill/novels_origin/遮天.txt`，固定快照为 `source/遮天.txt`。副本与原件的 SHA-256 均为 `02c930de1e948c06e4225dea5b6b7d5f7404c00f77f81ef818e3460a531fa908`。
 
 | 指标 | 值 |
 | --- | ---: |

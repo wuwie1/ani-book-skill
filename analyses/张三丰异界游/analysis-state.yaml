@@ -19,7 +19,7 @@ core_model:
   - 交易信任
 source:
   kind: local_file
-  ref: /Users/likai/go/src/write/ani-book-skill/novels/张三丰异界游.txt
+  ref: /Users/likai/go/src/write/ani-book-skill/novels_origin/张三丰异界游.txt
   snapshot: source/张三丰异界游.txt
   fingerprint: sha256:97b73749544e3029028de13d4c489e60b0a2bbfd1711427cb2da63f7768fa115
   coverage: full

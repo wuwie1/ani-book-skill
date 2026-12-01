@@ -18,7 +18,7 @@ core_model:
   - 记忆与生命损失
 source:
   kind: local_file
-  ref: /Users/likai/go/src/write/ani-book-skill/novels/我在精神病院学斩神.txt
+  ref: /Users/likai/go/src/write/ani-book-skill/novels_origin/我在精神病院学斩神.txt
   snapshot: source/我在精神病院学斩神.txt
   fingerprint: sha256:7657e4a174a1a8e6382e739ce3b4c4464cd486d9e9419371bce10d46cc10a9bc
   coverage: full

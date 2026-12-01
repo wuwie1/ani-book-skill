@@ -16,7 +16,7 @@ core_model:
   - 同伴能否同行
 source:
   kind: local_file
-  ref: /Users/likai/go/src/write/ani-book-skill/novels/遮天.txt
+  ref: /Users/likai/go/src/write/ani-book-skill/novels_origin/遮天.txt
   snapshot: source/遮天.txt
   fingerprint: sha256:02c930de1e948c06e4225dea5b6b7d5f7404c00f77f81ef818e3460a531fa908
   scope: 用户确认全文逐段拆，含附文的来源类型核对。

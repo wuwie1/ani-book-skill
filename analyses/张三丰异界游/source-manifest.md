@@ -2,7 +2,7 @@
 
 - 登记日期：2026-11-12（Asia/Singapore）。
 - 来源：用户提供的本地文件；本次授权用于私有拆书分析。
-- 首次登记路径为 `/Users/likai/go/src/write/assistant/novels/张三丰异界游.txt`（2026-11-12）。本次复核使用当前工作区的原件 `novels/张三丰异界游.txt`，它与冻结快照逐字节相同。
+- 首次登记路径为 `/Users/likai/go/src/write/assistant/novels/张三丰异界游.txt`（2026-11-12）。本次复核使用当前工作区的原件 `novels_origin/张三丰异界游.txt`，它与冻结快照逐字节相同。
 - 固定快照：`source/张三丰异界游.txt`。
 - 原文件字节数：11418097；复制后已核对字节数与 SHA-256。
 - SHA-256：`97b73749544e3029028de13d4c489e60b0a2bbfd1711427cb2da63f7768fa115`。
