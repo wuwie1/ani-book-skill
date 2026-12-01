@@ -1,0 +1,90 @@
+[
+  {
+    "id": "P01",
+    "unit_id": 1,
+    "label": "第一章 陨落的天才：魔石碑三段受辱与萧媚七段反衬",
+    "line_start": 13,
+    "line_end": 123,
+    "char_start": 111,
+    "char_end": 3148,
+    "non_whitespace_chars": 2713,
+    "role": "lens_preread_only"
+  },
+  {
+    "id": "P02",
+    "unit_id": 7,
+    "label": "第七章 休！：纳兰嫣然退婚与三年之约立下",
+    "line_start": 581,
+    "line_end": 685,
+    "char_start": 17722,
+    "char_end": 21573,
+    "non_whitespace_chars": 3545,
+    "role": "lens_preread_only"
+  },
+  {
+    "id": "P03",
+    "unit_id": 9,
+    "label": "第九章 药老！：药老现身揭示炼药师天赋与成长阶梯",
+    "line_start": 781,
+    "line_end": 913,
+    "char_start": 24436,
+    "char_end": 28400,
+    "non_whitespace_chars": 3574,
+    "role": "lens_preread_only"
+  },
+  {
+    "id": "P04",
+    "unit_id": 335,
+    "label": "第三百三十四章 三年之约！：云岚宗广场公开见证反转",
+    "line_start": 34487,
+    "line_end": 34565,
+    "char_start": 1168891,
+    "char_end": 1172206,
+    "non_whitespace_chars": 3080,
+    "role": "lens_preread_only"
+  },
+  {
+    "id": "P05",
+    "unit_id": 723,
+    "label": "第六百八十九章 击杀云山！！：二上云岚宗清算与更大势力压境",
+    "line_start": 72655,
+    "line_end": 72771,
+    "char_start": 2554651,
+    "char_end": 2557835,
+    "non_whitespace_chars": 2839,
+    "role": "lens_preread_only"
+  },
+  {
+    "id": "P06",
+    "unit_id": 1322,
+    "label": "第一千一百九十四章 营救行动：丹会扬名后联手营救药老",
+    "line_start": 132050,
+    "line_end": 132130,
+    "char_start": 4593057,
+    "char_end": 4596442,
+    "non_whitespace_chars": 3146,
+    "role": "lens_preread_only"
+  },
+  {
+    "id": "P07",
+    "unit_id": 1922,
+    "label": "第一千六百二十三章 结束，也是开始。：双帝战后魂族覆灭、萧族血脉重燃与位面通道开启",
+    "line_start": 197508,
+    "line_end": 197834,
+    "char_start": 6622540,
+    "char_end": 6630834,
+    "non_whitespace_chars": 7320,
+    "role": "lens_preread_only"
+  },
+  {
+    "id": "P08",
+    "unit_id": 1925,
+    "label": "番外第一章 五帝破空：引源气助亲友成帝并共赴新位面",
+    "line_start": 197931,
+    "line_end": 198041,
+    "char_start": 6631966,
+    "char_end": 6634867,
+    "non_whitespace_chars": 2574,
+    "role": "lens_preread_only"
+  }
+]

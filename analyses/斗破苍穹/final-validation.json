@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "validated_at": "2026-12-01T08:55:35.275655+00:00",
+  "scope": "《斗破苍穹》本地全文（含番外《五帝破空》）及其完整拆书工作区（634段/64批/13阶段/22同步角色卡/8专题小节/BookGraph/SQLite索引）",
+  "source": {
+    "original_matches_snapshot": true,
+    "sha256": "5f69566811242af854f7179aa727e23089bf3599d8f687226be27e77918d5d97",
+    "bytes": 18580334,
+    "unicode_chars": 6635364,
+    "non_whitespace_chars": 6050191,
+    "lines": 198068,
+    "catalog_units": 1927,
+    "numbered_headings": 1905,
+    "extra_chapters": 1,
+    "author_notices": 20,
+    "front_matter": 1
+  },
+  "coverage": {
+    "range": [
+      0,
+      6635364
+    ],
+    "contiguous": true,
+    "segmented_notes": 634,
+    "completed_batches": 64,
+    "stage_reviews": 13,
+    "topic_sections": 8,
+    "synchronized_character_cards": 22,
+    "preview_windows": 8,
+    "preview_non_whitespace_chars": 28791,
+    "preview_overlap_counted_once": true
+  },
+  "evidence": {
+    "defined_claims": 654,
+    "segment_claims": 634,
+    "cross_segment_claims": 20,
+    "unresolved_claim_references": []
+  },
+  "navigation": {
+    "markdown_files_checked": 752,
+    "local_link_occurrences_checked": 9835,
+    "broken_links": []
+  },
+  "retrieval": {
+    "integrity": "ok",
+    "foreign_keys": "ok",
+    "source_files_indexed": 0,
+    "indexed_documents": 682,
+    "chunks": 4202,
+    "nodes": 66,
+    "edges": 99,
+    "unresolved_graph_endpoints": [],
+    "unresolved_graph_evidence": [],
+    "probes": [
+      {
+        "query": "三年之约 纳兰嫣然 云岚宗",
+        "ok": true,
+        "preview": [
+          "## segment-111｜三年之约落幕休书焚毁，墨承旧案与双异火马甲暴露引爆云岚宗围捕",
+          "",
+          "- 来源：`notes/segment-111.md` · 第342-344章"
+        ]
+      },
+      {
+        "query": "药老 营救 魂殿",
+        "ok": true,
+        "preview": [
+          "## segment-437｜紫研驯蚁破雾引路，营救团亮天妖傀拖住五尊老，萧炎硬撼紫衣尊者强闯魂殿巨殿",
+          "",
+          "- 来源：`notes/segment-437.md` · 第1195-1197章"
+        ]
+      },
+      {
+        "query": "双帝之战 魂天帝 五帝破空",
+        "ok": true,
+        "preview": [
+          "## 魂天帝（CHAR-022）",
+          "",
+          "- 来源：`characters/CHAR-022.md`"
+        ]
+      },
+      {
+        "query": "neighbors CHAR-001",
+        "ok": true,
+        "preview": [
+          "{",
+          "  \"start\": \"CHAR-001\",",
+          "  \"depth\": 1,"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "analysis_state": "complete",
+    "human_approval": "供用户审核"
+  }
+}

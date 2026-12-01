@@ -1,0 +1,139 @@
+schema_version: 1
+analysis:
+  title: "神秘复苏"
+  profile: "standard"
+  status: "complete"
+core_model:
+  status: "ready"
+  reader_promise: "看普通少年杨间在不可杀死、只按规律杀人的灵异世界里，如何凭借冷静试错与危险交易以鬼制鬼、抢夺平衡主导权，在一次次死里逃生中从濒死凡人走向镇压灵异时代的“神”，同时承受人性剥离、故人错位与身份存疑的残酷代价。"
+  subject_matter_or_fantasy: "现代都市灵异规则求生与反噬博弈：以冷酷理性摸清杀人规律，借更恐怖的灵异拼图与危险交易制衡厉鬼。"
+  psychological_progression: "日常骤坠恐怖 → 被迫试探并摸清杀人规律 → 借鬼反制夺回片刻主动权 → 承受复苏反噬与猜忌交易 → 理性冷酷化与更大背负 → 终局登临神格却与人间故人彻底错位"
+  relationship_structure: "主角杨间处于「厉鬼与不可靠灵异媒介（威胁兼工具）— 同类驭鬼者与势力派系（合作/猜忌/资源博弈）— 普通故人与旁观见证者（人性锚点/认知反差/时代代价承受者）」的三重张力中。"
+  gates_and_costs:
+    - "厉鬼的不可杀性与未知杀人规律"
+    - "厉鬼复苏与拼图平衡失控"
+    - "不可靠媒介与交易陷阱（真话中的杀机）"
+    - "人性剥离、时间断层与身份真伪"
+source:
+  kind: "local_file"
+  ref: "/Users/likai/go/src/write/ani-book-skill/novels_origin/神秘复苏.txt"
+  snapshot: "source/神秘复苏.txt"
+  fingerprint: "sha256:b592fb8fa9dce954a047eda696df8a54aa50ba69da52bdf758d6affcb401e9d9"
+  coverage: "full"
+  scope: "用户确认全文逐段拆解与同步拆角色，已完成全本 525 段、53 批、11 阶段、22 份单人角色卡、8 篇专题小节、全部账本、BookGraph 与检索索引。"
+  read_scope: "segment-001 至 segment-525，Unicode [0, 6621910)，L1–L320774，共 5,352,126 非空白字符（1,684 目录单元：1,604 编号正文章 + 79 作者感言/请假条 + 1 前置书目）。"
+  remaining_scope: "none"
+artifacts:
+  overall_review:
+    path: "book-analysis-review.md"
+    status: "ready"
+  overview:
+    path: "sections/overview.md"
+    status: "ready"
+  plot_structure:
+    path: "sections/plot-structure.md"
+    status: "ready"
+  timeline:
+    path: "sections/timeline.md"
+    status: "ready"
+  character_system:
+    path: "sections/character-system.md"
+    status: "ready"
+  worldbuilding:
+    path: "sections/worldbuilding.md"
+    status: "ready"
+  themes:
+    path: "sections/themes.md"
+    status: "ready"
+  style_technique:
+    path: "sections/style-technique.md"
+    status: "ready"
+  market_highlights:
+    path: "sections/market-highlights.md"
+    status: "ready"
+  evidence:
+    path: "evidence-ledger.md"
+    status: "ready"
+  unresolved:
+    path: "uncertainty-ledger.md"
+    status: "ready"
+  patterns:
+    path: "pattern-cards.md"
+    status: "ready"
+  foreshadowing:
+    path: "promise-final-audit.md"
+    status: "ready"
+  coverage:
+    path: "coverage-map.md"
+    status: "ready"
+  batches:
+    path: "batch-plan.md"
+    status: "ready"
+  source_review:
+    path: "source-quality-review.md"
+    status: "ready"
+  recovery:
+    path: "recovery.md"
+    status: "ready"
+  graph_nodes:
+    path: "graph/nodes.jsonl"
+    status: "ready"
+  graph_edges:
+    path: "graph/edges.jsonl"
+    status: "ready"
+  retrieval:
+    path: "retrieval/analysis-index.sqlite3"
+    status: "ready"
+character_sync:
+  status: "on"
+  targets:
+    - "CHAR-001: 杨间"
+    - "CHAR-002: 王珊珊"
+    - "CHAR-003: 张伟"
+    - "CHAR-004: 周正"
+    - "CHAR-005: 方镜"
+    - "CHAR-006: 刘小雨"
+    - "CHAR-007: 王小明"
+    - "CHAR-008: 李阳"
+    - "CHAR-009: 柳三"
+    - "CHAR-010: 李军"
+    - "CHAR-011: 童倩"
+    - "CHAR-012: 江艳"
+    - "CHAR-013: 孙瑞"
+    - "CHAR-014: 冯全"
+    - "CHAR-015: 叶真"
+    - "CHAR-016: 张羡光"
+    - "CHAR-017: 何月莲"
+    - "CHAR-018: 王察灵"
+    - "CHAR-019: 鬼童"
+    - "CHAR-020: 苗小善"
+    - "CHAR-021: 曹延华"
+    - "CHAR-022: 熊文文"
+analysis_lens:
+  path: "analysis-lens.md"
+  status: "ready"
+confirmation:
+  date: "2026-12-01"
+  coverage_mode: "全文拆解，直至拆解完成"
+  lens_confirmed: true
+  character_sync: "同步拆角色（已建 22 份全本单人角色卡 CHAR-001..CHAR-022）"
+progress:
+  planned_segments: 525
+  planned_batches: 53
+  completed_segments: 525
+  completed_batches: 53
+  completed_stages: 11
+  topic_sections: 8
+  synchronized_character_cards: 22
+  formal_non_whitespace_chars: 5352126
+  last_segment: "segment-525"
+  last_batch: "A53"
+  catalog_units: 1684
+final_review:
+  status: "ready"
+  path: "book-analysis-review.md"
+  validation: "final-validation.json"
+  review_policy: "供用户整体审核"
+next_action:
+  type: "review_completed_analysis"
+  target: "book-analysis-review.md"

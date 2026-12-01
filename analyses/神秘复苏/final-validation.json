@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "validated_at": "2026-12-01T04:03:57.983442+00:00",
+  "scope": "《神秘复苏》本地全文及其完整拆书工作区（525段/53批/11阶段/22同步角色卡/8专题小节/BookGraph/SQLite索引）",
+  "source": {
+    "original_matches_snapshot": true,
+    "sha256": "b592fb8fa9dce954a047eda696df8a54aa50ba69da52bdf758d6affcb401e9d9",
+    "bytes": 17212086,
+    "unicode_chars": 6621910,
+    "non_whitespace_chars": 5352126,
+    "lines": 320774,
+    "catalog_units": 1684,
+    "numbered_headings": 1604,
+    "author_notices": 79,
+    "front_matter": 1
+  },
+  "coverage": {
+    "range": [
+      0,
+      6621910
+    ],
+    "contiguous": true,
+    "segmented_notes": 525,
+    "completed_batches": 53,
+    "stage_reviews": 11,
+    "topic_sections": 8,
+    "synchronized_character_cards": 22,
+    "preview_windows": 7,
+    "preview_non_whitespace_chars": 21565,
+    "preview_overlap_counted_once": true
+  },
+  "evidence": {
+    "defined_claims": 545,
+    "segment_claims": 525,
+    "cross_segment_claims": 20,
+    "unresolved_claim_references": []
+  },
+  "navigation": {
+    "markdown_files_checked": 630,
+    "local_link_occurrences_checked": 7617,
+    "broken_links": []
+  },
+  "retrieval": {
+    "integrity": "ok",
+    "foreign_keys": "ok",
+    "source_files_indexed": 0,
+    "indexed_documents": 571,
+    "chunks": 3539,
+    "nodes": 63,
+    "edges": 94,
+    "unresolved_graph_endpoints": [],
+    "unresolved_graph_evidence": [],
+    "probes": [
+      {
+        "query": "王珊珊 七分钟 杨戬",
+        "ok": true,
+        "preview": [
+          "## 伏笔与交接",
+          "",
+          "- 来源：`notes/segment-525.md` · 第1566-1567章"
+        ]
+      },
+      {
+        "query": "王小明 人皮纸 执法",
+        "ok": true,
+        "preview": [
+          "## segment-397｜杨间赴大京市与病危王小明作执法队长及人皮纸交易，暂缓答复先往查高明之死",
+          "",
+          "- 来源：`notes/segment-397.md` · 第1201-1203章"
+        ]
+      },
+      {
+        "query": "鬼湖 沈林 记忆",
+        "ok": true,
+        "preview": [
+          "## segment-353｜队长联手清湖面而沈林涉险反遭驾驭，鬼湖源头追杀高一杨间撞上记忆恶犬防火墙",
+          "",
+          "- 来源：`notes/segment-353.md` · 第1070-1072章"
+        ]
+      },
+      {
+        "query": "neighbors CHAR-001",
+        "ok": true,
+        "preview": [
+          "{",
+          "  \"start\": \"CHAR-001\",",
+          "  \"depth\": 1,"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "analysis_state": "complete",
+    "human_approval": "供用户审核"
+  }
+}

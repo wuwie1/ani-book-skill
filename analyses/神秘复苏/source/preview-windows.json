@@ -1,0 +1,72 @@
+[
+  {
+    "id": "P01",
+    "label": "书名简介与第一章论坛鬼故事、第二章开篇",
+    "line_start": 6,
+    "line_end": 200,
+    "char_start": 170,
+    "char_end": 4612,
+    "non_whitespace_chars": 3682,
+    "role": "lens_preread_only"
+  },
+  {
+    "id": "P02",
+    "label": "第十至十一章：鬼域脱困、救王珊珊与鬼眼复苏代价",
+    "line_start": 1712,
+    "line_end": 2036,
+    "char_start": 34223,
+    "char_end": 40132,
+    "non_whitespace_chars": 4619,
+    "role": "lens_preread_only"
+  },
+  {
+    "id": "P03",
+    "label": "第一百零一章：黄岗村借人皮纸吞鬼与争夺平衡主导权",
+    "line_start": 17934,
+    "line_end": 18110,
+    "char_start": 340237,
+    "char_end": 343305,
+    "non_whitespace_chars": 2362,
+    "role": "lens_preread_only"
+  },
+  {
+    "id": "P04",
+    "label": "第六百七十二章：除灵社手摇放映机死亡预言赌局",
+    "line_start": 124944,
+    "line_end": 125100,
+    "char_start": 2604541,
+    "char_end": 2607778,
+    "non_whitespace_chars": 2611,
+    "role": "lens_preread_only"
+  },
+  {
+    "id": "P05",
+    "label": "第一千七十四章：鬼湖源头沉船与队长级失能危机",
+    "line_start": 224460,
+    "line_end": 224560,
+    "char_start": 4515670,
+    "char_end": 4517681,
+    "non_whitespace_chars": 1609,
+    "role": "lens_preread_only"
+  },
+  {
+    "id": "P06",
+    "label": "第一千五百六十四章：金光登神清剿大昌市厉鬼",
+    "line_start": 320164,
+    "line_end": 320230,
+    "char_start": 6603546,
+    "char_end": 6605248,
+    "non_whitespace_chars": 1436,
+    "role": "lens_preread_only"
+  },
+  {
+    "id": "P07",
+    "label": "第一千五百六十六至一千五百六十七章：张伟离世、苗小善重逢与王珊珊终局试探",
+    "line_start": 320570,
+    "line_end": 320769,
+    "char_start": 6615710,
+    "char_end": 6621752,
+    "non_whitespace_chars": 5246,
+    "role": "lens_preread_only"
+  }
+]
