@@ -155,9 +155,30 @@
 
 ---
 
+## 结构化结论
+
+```yaml
+section: sections/overview.md
+coverage: full (segment-001..segment-634, A01-A64, S01-S13, 6,050,191 non-whitespace chars, incl. epilogue)
+core_promise: 跌落谷底的萧炎在退婚与三年之约倒计时下凭药老传承、炼药稀缺副职与焚诀异火融合双轨越阶，在逐级扩容舞台打破轻视、兑现护亲救师承诺，终登炎帝并破开斗帝位面
+tri_axis_engine:
+  expectation_reversal: 公开受辱与期限誓约起爆 -> 七级扩容公证高台与旁观名宿阶梯改判兑现制度特权
+  dual_track_progression: 斗气境界 x 炼药师品阶 x 二十三异火图鉴/佛怒火莲交叉杠杆 -> 终局归宗陀舍古帝帝炎规则
+  debt_driven_map_shift: 退婚雪耻(S01-03) -> 药老沉睡与被掳救师债(S02-10) -> 魔毒斑与妖火死限(S06-12) -> 救父护族与救世(S11-13)
+three_act_structure:
+  - act_1_northwest: S01-S06 (segment-001..300, 乌坦废柴 -> 一国炎盟盟主, 埋救师救父与残图长线)
+  - act_2_zhongzhou: S07-S10 (segment-301..500, 丹会五色丹雷夺魁 -> 亡魂山脉救师与星陨阁半圣塑躯闭环)
+  - act_3_ancient_clans: S11-S13 (segment-501..634, 天墓换血立天府联盟 -> 双帝自燃封魔、故人巡礼与五帝破空)
+key_strengths: [期限誓约与公开见证高黏性正反馈, 斗气x炼药x异火三维可信越阶账本, 护亲救师债务换挡防换图空心化, 师徒反哺弧与18条主干伏笔高回收率]
+drift_and_risks: [S07后换图打脸与半息卡点救场模板固化, S11-S13密室血池双修速成致斗尊半圣贬值与炼药后勤化, 围观震惊词簇通胀, 早期高辨识度配角与女性角色中后期边缘化]
+claim_ids: [CLAIM-0635, CLAIM-0636, CLAIM-0637]
+```
+
+---
+
 ## 十、导航
 
 - **其余 7 个专题小节**：[情节与结构](plot-structure.md) · [世界观与体系设定](worldbuilding.md) · [人物系统与群像](character-system.md) · [文风与叙事技法](style-technique.md) · [主题与价值母题](themes.md) · [全书时间线](timeline.md) · [市场亮点与卖点](market-highlights.md)
-- **全书总控与专项审计**：[全书复盘与总评](../book-analysis-review.md) · [可复用创作机制卡](../pattern-cards.md) · [核心承诺与伏笔终审](../promise-final-audit.md) · [不确定性与争议台账](../uncertainty-ledger.md)
+- **全书总控与专项审计**：[全书复盘与总评](../book-analysis-review.md) · [可复用创作机制卡](../pattern-cards.md) · [机制卡登记](../pattern-cards.yaml) · [文笔样例登记](../style-exemplars.yaml) · [核心承诺与伏笔终审](../promise-final-audit.md) · [不确定性与争议台账](../uncertainty-ledger.md)
 - **前置基准与底本校勘**：[拆解透镜](../analysis-lens.md) · [底本校勘说明](../source-quality-review.md)
 - **13 份全本阶段复盘**：[S01 (A01–A05)](stage-A01-A05.md) · [S02 (A06–A10)](stage-A06-A10.md) · [S03 (A11–A15)](stage-A11-A15.md) · [S04 (A16–A20)](stage-A16-A20.md) · [S05 (A21–A25)](stage-A21-A25.md) · [S06 (A26–A30)](stage-A26-A30.md) · [S07 (A31–A35)](stage-A31-A35.md) · [S08 (A36–A40)](stage-A36-A40.md) · [S09 (A41–A45)](stage-A41-A45.md) · [S10 (A46–A50)](stage-A46-A50.md) · [S11 (A51–A55)](stage-A51-A55.md) · [S12 (A56–A60)](stage-A56-A60.md) · [S13 (A61–A64)](stage-A61-A64.md)

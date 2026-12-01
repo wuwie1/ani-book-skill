@@ -1,6 +1,6 @@
 # 时间线｜三块钟分别怎样走
 
-<!-- retrieval-meta: {"dimensions":["timeline","progression","relationships"],"claim_ids":["CLAIM-0626","CLAIM-0630","CLAIM-0638"]} -->
+<!-- retrieval-meta: {"dimensions":["timeline","progression","relationships"],"characters":["叶凡","姜太虚","许琼","庞博","盖九幽","无始大帝"],"claim_ids":["CLAIM-0626","CLAIM-0630","CLAIM-0634","CLAIM-0638"]} -->
 
 叶凡经历的岁月、故乡实际等待的年月、古史遗迹经过的时间，经常在同一章交会。下列顺序按本地底本排列；年数只记人物陈述、叙述交代和能定位的时间跳跃，不用章数反推年表。
 
@@ -18,3 +18,27 @@
 | ⑩ 红尘九世与全军过门 | 漫长晚年中，叶凡斩去圣血、走完九世，后来者也有自己的成道路。故旧有的封在源中，有的只剩短暂痕迹。四位红尘仙与后辈分守不同地方，天庭才过得去。 | 第1820章交代四十万年斩尽圣血。最后几章被看作同代会面的角色实际跨过了几代人的寿数。终章迎接众人的紫衣故人，与此前妻女先行相接。[相似的花](../notes/segment-620.md) · [新一代](../notes/segment-622.md) · [跨进仙域](../notes/segment-623.md) |
 
 **倒叙中最易混淆的两处。** 妖皇的故乡见闻属于遗物留下的往事；叶凡在乱古神木与金海中所见属于一种可能的将来。两段都能推动他现在的决定，不能因都被写给读者看，就把它们记成叶凡已经历的当代战果。[玉匣与帝血](../notes/segment-479.md) · [醒回金海](../notes/segment-580.md)
+
+## 时间流速跳变与跨度风险压测
+
+1. **四档时间流速的陡峭拉升（`fact / high`）**：全书前五百章（①–③）以**月、年**为单位推进（燕地三年、火域三月、四极半年寿限）；中段（④–⑦）切换为**十年级**跨度（紫微星路十二年、回地球后返北斗十四年缺席、神魔岭同修三十年）；黑暗动乱后（⑧）首次跃迁至**三百年**沉眠断代；成帝至大结局（⑨–⑩，仅占最后十余段笔记）则骤然拉升至**万岁、十二万年、四十万年乃至七十余万年**的纪元级跨度（[segment-617](../notes/segment-617.md)–[segment-623](../notes/segment-623.md)）。
+2. **超长跨度不失真的两道锚栓与风险边界（`inference / high`）**：
+   - **锚栓**：每逢时间急剧加速，原文必插入一桩按“凡人或单世尺度”计时的微观事件校准体感——三百年苏醒先写白夜祖孙一碗热汤（[segment-552](../notes/segment-552.md)）；万年尺度先写涂天只要半年伴孙儿、叶凡一万二千岁生第一缕白发（[segment-614](../notes/segment-614.md)、[segment-617](../notes/segment-617.md)）；八世红尘大梦写与凡女晨溪白头偕老的一生（[segment-622](../notes/segment-622.md)）。
+   - **跨度风险与边界**：末十章以极短篇幅横跨数十万年，虽用“神源封存—大世短暂出源叙旧再封”合理解释了庞博、叶瞳等旧友何以能活到终章（CLAIM-0634），但第四世至第九世间的数次新帝更迭（如谛缺、弑神帝、王波）难免压缩为快进纪要（`inference / medium`，见 [segment-620](../notes/segment-620.md)–[segment-621](../notes/segment-621.md)）。此外，神话、太古、荒古三大纪元的精确年数在人物口述间偶有概数弹性，分析时应以事件先后顺序为准，不可强拼硬性公元式年表。
+
+## 结构化结论
+
+```yaml
+section: timeline
+coverage: full
+three_clocks:
+  - protagonist_cultivation_clock: 从三年苦修、三十年闭关、三百年沉眠跃迁至四十万年斩圣血与九世红尘仙
+  - mortal_home_clock: 按自然生老不可逆流逝（彩云差半日、父母晚三年、涂天留半年）
+  - ancient_history_clock: 神话—太古—荒古遗存逐层解封，至奇异世界与内棺合流
+pace_acceleration_tiers: [months_years, decades, three_centuries, hundreds_of_millennia]
+non_linear_traps:
+  - 妖皇墓野花影像属既往遗存回溯，非当世重演（fact/high, segment-479）
+  - 乱古神木金海灭庭属未发生之可能未来，经后续部署改写（fact/high, segment-580, U09）
+risks:
+  - 终局十余章跨越数十万年导致部分新帝世代呈纪要式快进，依赖神源封存机制维持旧部连续性（inference/medium）
+```

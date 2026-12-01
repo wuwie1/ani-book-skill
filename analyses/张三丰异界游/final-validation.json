@@ -121,5 +121,34 @@
     "耶哈德与耶和华、耶稣分人",
     "女娲、第三分身、神圣天使的终局分别核对"
   ],
-  "usage_correction": "production/token-usage-corrections.json"
+  "usage_correction": "production/token-usage-corrections.json",
+  "upgraded_validation": {
+    "status": "passed",
+    "validated_at": "2026-12-01T10:22:41.367182+00:00",
+    "source_fingerprint": "sha256:97b73749544e3029028de13d4c489e60b0a2bbfd1711427cb2da63f7768fa115",
+    "snapshot_match": true,
+    "formal_notes": 390,
+    "synchronized_character_cards": 12,
+    "structured_topic_sections": 8,
+    "pattern_cards_usable": 8,
+    "pattern_registry_sha256": "d6f5c4b3354f531edc58b9d2bf0c91f0a4a045ceffbff6fd5e86a30b4f25ae3f",
+    "style_exemplars_valid": true,
+    "style_exemplars_count": 12,
+    "defined_claims": 1406,
+    "unresolved_claim_references": [],
+    "markdown_files_checked": 471,
+    "local_links_checked": 2158,
+    "broken_links": [],
+    "segment_link_mismatches": [],
+    "retrieval": {
+      "integrity": "ok",
+      "foreign_keys": "ok",
+      "source_files_indexed": 0,
+      "indexed_documents": 423,
+      "chunks": 2989,
+      "character_chunks": 84,
+      "graph_nodes": 765,
+      "graph_edges": 364
+    }
+  }
 }

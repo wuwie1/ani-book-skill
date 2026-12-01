@@ -1,6 +1,6 @@
 # 《遮天》总览｜能打开一扇门，能带谁走
 
-<!-- retrieval-meta: {"dimensions":["overview","plot","worldbuilding","promise"],"characters":["叶凡","庞博","姜太虚","姬紫月","许琼"],"claim_ids":["CLAIM-0624","CLAIM-0625","CLAIM-0626"]} -->
+<!-- retrieval-meta: {"dimensions":["overview","plot","worldbuilding","promise"],"characters":["叶凡","庞博","姜太虚","姬紫月","许琼","狠人大帝","无始大帝","盖九幽"],"claim_ids":["CLAIM-0624","CLAIM-0625","CLAIM-0626","CLAIM-0628","CLAIM-0634","CLAIM-0638"]} -->
 
 叶凡赶了二十多年路，终于能把北斗的宝物带回地球。许琼带他去看父母最后住过的房间，告诉他两位老人三年前已经过世。读者追了几百章的归乡，在这里既成功又失约。理解这个差额，也就能理解为什么结尾要花笔墨写一群已经老到不能作战的天兵怎样过门。[小店里的归乡愿](../notes/segment-022.md) · [许琼带路](../notes/segment-326.md) · [墓园起源、众人过门](../notes/segment-623.md)
 
@@ -16,4 +16,27 @@
 
 **读起来较吃力的地方。** 神城和星路都使用过观众估价、对手加码、强援再来的段落。换了一个出手的人却没有改变目标时，追读更依赖读者是否享受竞胜本身。反过来，猜错一次会有后果，或者人物把赢得的时间交给别人，同样的篇幅就有了落点。喜欢考古式悬念、长线人物重逢与修行规则的读者，能从后两类段落收获更多。这里讨论阅读体验，只凭文本无法推算读者留存。[星峰加码](../notes/segment-046.md) · [古路上的资格](../notes/segment-437.md) · [有人用寿命换坐标](../notes/segment-485.md)
 
-[全书复盘与导航](../book-analysis-review.md)汇集阶段报告。[覆盖地图](../coverage-map.md)给出本地底本的实际范围。[伏笔回收表](../promise-final-audit.md)可区分已经兑现的承诺与结局仍留给读者的疑问。
+## 覆盖诚实度与跨尺度压测边界
+
+- **覆盖与底本实况（`fact / high`）**：本拆书按冻结快照 `source/遮天.txt`（`sha256:02c930de...fa908`）物理原序逐段读完 **623 段、1,835 个目录单元、6,391,330 非空白字符**（`coverage: full`，无未读缺口）。底本自带的跳号、重号（如两处标第1350章、第882章后误标第483章）、无号重叙及末尾站点附文均按原位核验登记于[底本说明](../source-quality-review.md)，不以臆测校勘涂改原貌。
+- **反例压力测试（`inference / high`）**：全书“强者为众人开路”的主线受三重硬反例约束而未滑向廉价大团圆：① **时间反例**——叶凡跨星成功仍晚于父母寿终三年（[segment-326](../notes/segment-326.md)），盖九幽一滴血终究消散（[segment-623](../notes/segment-623.md)）；② **意愿反例**——安妙依拒代护、北斗居民拒强迁、晨溪拒入天庭（[segment-272](../notes/segment-272.md)、[segment-538](../notes/segment-538.md)、[segment-622](../notes/segment-622.md)）；③ **个人包办反例**——叶凡晚年曾试图一人顶开万道助众人集体成帝而受天罚挫败，证明终局群帝并起与举教过门必须依赖神源封存、三鼎让道与四位红尘仙协同（CLAIM-0639，[segment-612](../notes/segment-612.md)、[segment-623](../notes/segment-623.md)）。
+
+[全书复盘与导航](../book-analysis-review.md)汇集阶段报告、12张[人物角色卡](character-system.md#十二张核心人物角色卡导航矩阵)与8张[标准机制卡](../pattern-cards.md)。[覆盖地图](../coverage-map.md)给出本地底本的实际范围。[伏笔回收表](../promise-final-audit.md)可区分已经兑现的承诺与结局仍留给读者的疑问。
+
+## 结构化结论
+
+```yaml
+section: overview
+coverage: full
+source_fingerprint: "sha256:02c930de1e948c06e4225dea5b6b7d5f7404c00f77f81ef818e3460a531fa908"
+segments_covered: "segment-001 to segment-623 (623/623)"
+one_line_pitch: 现代青年叶凡自九龙拉棺入北斗，打破圣体断路、历经故人迟到与动乱血火，终以红尘九世携衰老旧部共渡仙域的长篇仙侠群像。
+core_reader_promise: 看叶凡从需要他人护道走到能为众人开路，古史与岁月不断检验他究竟能带谁同行。
+strengths:
+  - 护道因果跨代换手，配角与后辈各自保有独立意愿与历史账本（inference/high）
+  - 九龙铜棺、无始下落等万古悬念通过实物证据分层核验回收（fact/high）
+  - 宇宙极道奇观与故居孤坟的人情微澜形成强张力互补（inference/high）
+weaknesses_and_limits:
+  - 神城围观估价与星空古路轮番试招在目标未变时易生竞胜重复（inference/medium）
+  - 底本存在重号、合章与成段重叙噪音，且部分转世/去向（如寇晓晓、青帝入光道）原文保持开放留白（fact/high）
+```

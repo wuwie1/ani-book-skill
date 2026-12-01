@@ -76,6 +76,16 @@
 
 ---
 
+## 连起来读才看得清的细节回响（微距精读）
+
+五百多万字读下来，真正让人心里发沉的往往不是几层鬼域的对撞，而是作者把几件极寻常的小事留了上千章，等换了处境再拿出来——不需要一句抒情，时间与非人化的分量自己就落了下来（对应原书句段坐标见[文笔样例登记（style-exemplars.yaml）](style-exemplars.yaml)）：
+
+- **从“三块钱火腿肠与路边蛋炒饭”到“停电网吧的四小时游戏”。** 福仁商场男厕隔间里，杨间刚摸清转身必死的规律，随手掏出一根早点摊三块钱买的双汇火腿肠堵住江艳的胡思乱想；住进观江小区后，他怀里揣着过亿身家和必死倒计时，夜里还是去街边吃一盘蛋炒饭、羡慕张伟套着纸袋打游戏的没心没肺。那时食物和游戏证明他还贪恋活人的热闹。等他历经红木凳失温、鬼湖换血钉死旧躯，嘴里再尝不出味道；到第 1566 章，八十岁的张伟油尽灯枯，杨间睁开鬼眼在积灰断电的废弃网吧里变出满座假食客，陪发小热热闹闹双排了四个小时。张伟一咽气，屏幕熄灭、吧台重结蛛网——当年顺手递出去的是活人烟火，六十年后拼尽神通搭出来的只是一场送死人的幻景。[男厕里的火腿肠](notes/segment-012.md) · [街边蛋炒饭](notes/segment-048.md) · [狗血换蛋炒饭](notes/segment-085.md) · [停电网吧的四小时](notes/segment-525.md)
+- **从“高三课堂的名字与总部匿名改名”到“六十年后小庙呼名”。** 第 3 章晚自习，王老师点名喝斥掀翻课椅的杨间，那时名字只是少年在教室里的座位；中段被方世明凭真名加照片两剪断首后，杨间站在天台上逼王小明让步，转头托刘小雨在保密档案里悄悄把名字改掉——改名起初只是防人暗算的保命手段。谁也没想到，一千章后他在七中操场解体融身铸成金像，王珊珊在小庙里哭着连喊“杨间”却毫无动静，直到记者贺峰扑在刘小雨卧室被浓雾吞没的墙面上认出满墙涂写的“杨戬（底本异文作杨戳）”并喊出口，漫天金光才破雾降临。当年用来藏起凡人行踪的假名，最后成了唤醒神明的唯一口令；而那个没人再能喊醒的旧名字，反倒成了“原来的杨间还在不在”的第一道铁证。[晚自习点名](notes/segment-001.md) · [鬼剪刀断首](notes/segment-162.md) · [匿名改名](notes/segment-174.md) · [小庙呼旧名不应](notes/segment-523.md) · [摸墙喊出真名](notes/segment-524.md)
+- **人皮纸第一句话，从第 1 章卷首一直走到第 1567 章王珊珊掌心。** 全书开篇，那张褐黄色皮纸反复浮出同一行字：「我叫杨间，当你看到这句话的时候我已经死了。」在前面一千五百章里，读者和杨间都把它当成每次绝境求生前的固定开场白——七中吞鬼眼、黄岗村借纸吞鬼、鬼差里拿同归于尽逼它改口，每一次杨间都觉得自己赢过了这句判词。直到全书最后一章，守了小庙六十年的王珊珊放下擦金像的抹布，当面重提这第一句话，再添上她与鬼童朝夕相处最熟的气息，平静地请眼前人杀了她、把她和变形金像一起埋在庙底，免得“一尊完美的神留下破绽”。门关上七分钟后，只有杨间一个人走出来说“她想留在这里”。走了五百多万字，开篇第一句才真正亮出底牌——它从来不是吓唬少年的怪谈引子，而是留到最后替全书结账的墓志铭。[卷首首句与七中初见](notes/segment-001.md) · [黄岗村交易](notes/segment-026.md) · [王小明揭破皮纸本质](notes/segment-407.md) · [小庙七分钟](notes/segment-525.md)
+
+---
+
 ## 四、人物格局与同步角色卡导览
 
 全书人物网络并非围绕主角单向陪衬，而是严密锚定在「**核心异化主体—理念与路线对手—团队与体制群像—普通故人与时间见证者**」四重坐标系中（全书人物关系与阵营演进总论见[人物系统与群像](sections/character-system.md)）。本次全本拆解同步维护了 **22 张全周期追踪角色卡**（均覆盖 `full` 范围）：
@@ -153,7 +163,7 @@
 | **全书 8 篇专题小节** | [全书总览](sections/overview.md) · [情节与结构](sections/plot-structure.md) · [世界观与灵异规则](sections/worldbuilding.md) · [人物系统与群像](sections/character-system.md) · [文风与叙事技法](sections/style-technique.md) · [主题与代价母题](sections/themes.md) · [全书时间线](sections/timeline.md) · [市场亮点与卖点](sections/market-highlights.md) |
 | **11 份全本阶段复盘（S01–S11）** | [S01 (A01–A05)](sections/stage-A01-A05.md) · [S02 (A06–A10)](sections/stage-A06-A10.md) · [S03 (A11–A15)](sections/stage-A11-A15.md) · [S04 (A16–A20)](sections/stage-A16-A20.md) · [S05 (A21–A25)](sections/stage-A21-A25.md) · [S06 (A26–A30)](sections/stage-A26-A30.md) · [S07 (A31–A35)](sections/stage-A31-A35.md) · [S08 (A36–A40)](sections/stage-A36-A40.md) · [S09 (A41–A45)](sections/stage-A41-A45.md) · [S10 (A46–A50)](sections/stage-A46-A50.md) · [S11 (A51–A53)](sections/stage-A51-A53.md) |
 | **同步角色卡（22 张）** | 主角与载体：[杨间](characters/CHAR-001.md) · [鬼童](characters/CHAR-019.md)；故人与锚点：[王珊珊](characters/CHAR-002.md) · [张伟](characters/CHAR-003.md) · [刘小雨](characters/CHAR-006.md) · [江艳](characters/CHAR-012.md) · [苗小善](characters/CHAR-020.md)；对手与对照：[王小明](characters/CHAR-007.md) · [张羡光](characters/CHAR-016.md) · [孙瑞](characters/CHAR-013.md) · [叶真](characters/CHAR-015.md) · [王察灵](characters/CHAR-018.md) · [方镜](characters/CHAR-005.md)；队友与体制：[李阳](characters/CHAR-008.md) · [柳三](characters/CHAR-009.md) · [李军](characters/CHAR-010.md) · [童倩](characters/CHAR-011.md) · [冯全](characters/CHAR-014.md) · [何月莲](characters/CHAR-017.md) · [曹延华](characters/CHAR-021.md) · [熊文文](characters/CHAR-022.md) · [周正](characters/CHAR-004.md) |
-| **伏笔、未决与机制提炼** | [18 条伏笔与承诺终审](promise-final-audit.md) · [12 条未决与辨误账本](uncertainty-ledger.md) · [9 张可迁移机制卡](pattern-cards.md) · [拆解透镜](analysis-lens.md) |
+| **伏笔、未决与机制提炼** | [18 条伏笔与承诺终审](promise-final-audit.md) · [12 条未决与辨误账本](uncertainty-ledger.md) · [9 张可迁移机制卡](pattern-cards.md) · [机制卡登记（pattern-cards.yaml）](pattern-cards.yaml) · [文笔样例登记（style-exemplars.yaml）](style-exemplars.yaml) · [拆解透镜](analysis-lens.md) |
 | **分批索引、证据与底本校核** | [53 批全本分批目录](batch-plan.md) · [全书证据账本](evidence-ledger.md) · [覆盖地图](coverage-map.md) · [来源清单](source-manifest.md) · [底本校勘说明](source-quality-review.md) · [章节原题与坐标](source/chapter-catalog.json) · [底本瑕疵机器明细](source/source-anomalies.json) |
 
 ### 3. 推荐下一步

@@ -39,6 +39,12 @@ artifacts:
   pattern_candidates:
     path: pattern-cards.md
     status: ready
+  pattern_registry:
+    path: pattern-cards.yaml
+    status: ready
+  style_exemplars:
+    path: style-exemplars.yaml
+    status: ready
   sampling:
     path: sampling-register.yaml
     status: ready
@@ -89,8 +95,20 @@ artifacts:
     status: ready
     label: 全量阅读登记
 character_sync:
-  status: 'off'
-  targets: []
+  status: 'on'
+  targets:
+  - CHAR-001
+  - CHAR-002
+  - CHAR-003
+  - CHAR-004
+  - CHAR-005
+  - CHAR-006
+  - CHAR-007
+  - CHAR-008
+  - CHAR-009
+  - CHAR-010
+  - CHAR-011
+  - CHAR-012
 analysis_lens:
   path: analysis-lens.md
   status: ready

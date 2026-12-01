@@ -1,6 +1,6 @@
 # 追读动力｜读者在等哪一种回报
 
-<!-- retrieval-meta: {"dimensions":["market","reader_promise","plot"],"claim_ids":["CLAIM-0624","CLAIM-0636","CLAIM-0637"]} -->
+<!-- retrieval-meta: {"dimensions":["market","reader_promise","plot"],"characters":["叶凡","姜太虚","姬紫月","盖九幽","华云飞"],"claim_ids":["CLAIM-0624","CLAIM-0626","CLAIM-0636","CLAIM-0637","CLAIM-0638"]} -->
 
 以下读感均从章节实际安排推断。底本没有订阅、留存或读者调查数据。
 
@@ -14,3 +14,30 @@
 | 动乱到末章 | 前代群像能否相会？主角强到极处时，早年许过的愿还剩哪些能做到？ | 动乱里前辈递火、赴死，三百年之隔让弟子接手。飞仙星先送两人过门，最后才送整支队伍。读者若期待人人复归，结局会留下真实的缺口；若期待旧关系得到交代，缺口本身也是回报的一部分。[前辈终战](../notes/segment-550.md) · [后辈代战](../notes/segment-556.md) · [两人先走](../notes/segment-605.md) · [众人过门](../notes/segment-623.md) |
 
 最能把两种读者兴趣接在一起的是**有第二个用途的胜利**。神药能助破关，迟一步也只能带到墓前；秘术能用来战斗，也能传给想自己试的孩子。读者为一个即时结果翻页，得到结果后还有一个关于具体人物的问题，从而有理由记住上一卷。[赶不上送药](../notes/segment-178.md) · [孩子自己求学](../notes/segment-256.md) · [带回故乡的珍物](../notes/segment-326.md)
+
+## 爽点循环机制映射与连载疲劳风险点
+
+1. **三层复合爽点循环（`inference / high`，对应 [pattern-cards.md](../pattern-cards.md)）**：
+   - **短周期（3–5章）认知差兑现**：依托 `PATTERN-004`（丹炉内外错判、[segment-029](../notes/segment-029.md)）与神城切石估价反转（[segment-119](../notes/segment-119.md)–[segment-120](../notes/segment-120.md)），让读者提前握有底牌，看行家凭经验自我打脸，提供高频连载翻页快感。
+   - **中周期（30–80章）证物与破限兑现**：依托 `PATTERN-003`（一物一问）与 `CLAIM-0627`（分步验收突破），每破一关（如四极、斩道、入圣）既打出越阶威慑，又立刻亮出下一道真实隐患（道伤、金乌先成帝），防止升级后瞬间索然无味。
+   - **长周期（跨数百章）情义换手与悲欣交响**：依托 `PATTERN-001`（护道换手）、`PATTERN-002`（双期限）与 `PATTERN-008`（壮举后的孤坟），用姜太虚续路、父母晚三年、盖九幽逆返青春与墓园老兵过门，把商业爽文升格为令读者多年复读的长线群像史诗（`hypothesis / medium`，CLAIM-0637）。
+2. **潜在流失点与受众匹配边界（`inference / medium`）**：
+   - **围观震惊复沓风险**：北域赌石中段及星空古路前五十关，多次沿用“路人轻视—展示战力—宿老惊呼圣体不可敌”的三段式旁观反应，对熟悉套路的读者易产生边际效用递减。
+   - **跨体系支线跳脱风险**：永恒星域（机甲、战舰、基因进化液，[segment-391](../notes/segment-391.md)–[segment-400](../notes/segment-400.md)）画风突变，偏好纯粹古典仙侠氛围的读者在此段易感疏离。
+   - **结局遗憾阈值**：追求“全员无伤复活爽感”的读者会对父母早逝、安妙依念散、盖九幽消散感到意难平；而看重命运分量与逻辑自洽的读者，恰恰将这份不肯随意涂抹的缺口视为全书最高商业口碑壁垒。
+
+## 结构化结论
+
+```yaml
+section: market_highlights
+coverage: full
+evidence_basis: text_structure_inference_only (no external subscription/retention data)
+hook_architecture:
+  opening_dual_hook: 航空观测九龙拉棺奇观钩 + 同学聚会现实处境钩（segment-001 to 002）
+  short_loop: 场内外认知差反转（丹炉炼药、源术切石，PATTERN-004）
+  mid_loop: 分步破关验收与古史证物阶段揭秘（PATTERN-003, CLAIM-0627）
+  long_loop: 战利品的“第二用途”与跨百章护道换手/归乡双钟结算（CLAIM-0637, PATTERN-001, PATTERN-002）
+fatigue_and_churn_risks:
+  - 路人轻视到震惊的围观议论在神城与古路部分段落重复度偏高（inference/medium）
+  - 永恒星域科技修真支线存在短期题材画风违和风险（inference/medium）
+```

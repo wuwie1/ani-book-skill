@@ -60,6 +60,12 @@ artifacts:
   patterns:
     path: pattern-cards.md
     status: ready
+  pattern_registry:
+    path: pattern-cards.yaml
+    status: ready
+  style_exemplars:
+    path: style-exemplars.yaml
+    status: ready
   foreshadowing:
     path: promise-final-audit.md
     status: ready
@@ -85,15 +91,27 @@ artifacts:
     path: production/token-usage-review.md
     status: ready
 character_sync:
-  status: 'off'
-  targets: []
+  status: "on"
+  targets:
+  - CHAR-001
+  - CHAR-002
+  - CHAR-003
+  - CHAR-004
+  - CHAR-005
+  - CHAR-006
+  - CHAR-007
+  - CHAR-008
+  - CHAR-009
+  - CHAR-010
+  - CHAR-011
+  - CHAR-012
 analysis_lens:
   path: analysis-lens.md
   status: ready
 confirmation:
   date: '2026-11-24'
   scope_and_lens: 按推荐方向，全文逐段拆
-  character_handling: 人物进入关系总表
+  character_handling: 人物进入关系总表，并于 2026-12-01 补建 12 张核心角色卡
 progress:
   planned_segments: 623
   planned_batches: 63
@@ -104,6 +122,7 @@ progress:
   last_batch: A63
   completed_stages: 13
   topic_sections: 8
+  synchronized_character_cards: 12
   catalog_units: 1835
   semantic_union_non_whitespace_chars: 6391330
 next_action:

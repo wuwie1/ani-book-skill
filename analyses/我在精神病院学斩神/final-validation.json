@@ -360,5 +360,34 @@
     "538": "https://fanqienovel.com/reader/7047390584285331981",
     "1257": "https://fanqienovel.com/reader/7142121931515363854",
     "1510": "https://fanqienovel.com/reader/7175890086448333368"
+  },
+  "upgraded_validation": {
+    "status": "passed",
+    "validated_at": "2026-12-01T10:22:39.106128+00:00",
+    "source_fingerprint": "sha256:7657e4a174a1a8e6382e739ce3b4c4464cd486d9e9419371bce10d46cc10a9bc",
+    "snapshot_match": true,
+    "formal_notes": 419,
+    "synchronized_character_cards": 12,
+    "structured_topic_sections": 8,
+    "pattern_cards_usable": 10,
+    "pattern_registry_sha256": "a4127812d2e2e5bcaef17e06aa99b0467ff8204a1bd873d2a5ac1b3191c4bc27",
+    "style_exemplars_valid": true,
+    "style_exemplars_count": 12,
+    "defined_claims": 72,
+    "unresolved_claim_references": [],
+    "markdown_files_checked": 463,
+    "local_links_checked": 3397,
+    "broken_links": [],
+    "segment_link_mismatches": [],
+    "retrieval": {
+      "integrity": "ok",
+      "foreign_keys": "ok",
+      "source_files_indexed": 0,
+      "indexed_documents": 446,
+      "chunks": 615,
+      "character_chunks": 84,
+      "graph_nodes": 53,
+      "graph_edges": 51
+    }
   }
 }

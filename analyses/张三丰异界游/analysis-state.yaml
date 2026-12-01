@@ -65,6 +65,12 @@ artifacts:
   patterns:
     path: pattern-cards.md
     status: ready
+  pattern_registry:
+    path: pattern-cards.yaml
+    status: ready
+  style_exemplars:
+    path: style-exemplars.yaml
+    status: ready
   batches:
     path: batch-plan.md
     status: ready
@@ -72,8 +78,56 @@ artifacts:
     path: coverage-map.md
     status: ready
 character_sync:
-  status: 'off'
-  targets: []
+  status: 'on'
+  targets:
+  - id: CHAR-001
+    name: 张三丰 / 龙青天
+    path: characters/CHAR-001.md
+    status: ready
+  - id: CHAR-002
+    name: 仙雅
+    path: characters/CHAR-002.md
+    status: ready
+  - id: CHAR-003
+    name: 雅典娜 / 西芮娜
+    path: characters/CHAR-003.md
+    status: ready
+  - id: CHAR-004
+    name: 忘忧
+    path: characters/CHAR-004.md
+    status: ready
+  - id: CHAR-005
+    name: 欧阳若兰
+    path: characters/CHAR-005.md
+    status: ready
+  - id: CHAR-006
+    name: 七公主 / 洁西卡·卡森
+    path: characters/CHAR-006.md
+    status: ready
+  - id: CHAR-007
+    name: 克丽丝提娜
+    path: characters/CHAR-007.md
+    status: ready
+  - id: CHAR-008
+    name: 盖次·皮尔
+    path: characters/CHAR-008.md
+    status: ready
+  - id: CHAR-009
+    name: 伊丽雅
+    path: characters/CHAR-009.md
+    status: ready
+  - id: CHAR-010
+    name: 鸿钧
+    path: characters/CHAR-010.md
+    status: ready
+  - id: CHAR-011
+    name: 女娲
+    path: characters/CHAR-011.md
+    status: ready
+  - id: CHAR-012
+    name: 神圣天使（神天使与圣天使）
+    path: characters/CHAR-012.md
+    status: ready
 analysis_lens:
   path: analysis-lens.md
   status: ready

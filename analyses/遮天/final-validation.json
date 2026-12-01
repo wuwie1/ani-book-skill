@@ -86,5 +86,34 @@
     "analysis_state": "complete",
     "worker_reading": "001–056 主会话；其余由三位 Codex 子代理分段完成。",
     "human_approval": "供用户审核"
+  },
+  "upgraded_validation": {
+    "status": "passed",
+    "validated_at": "2026-12-01T10:22:38.382950+00:00",
+    "source_fingerprint": "sha256:02c930de1e948c06e4225dea5b6b7d5f7404c00f77f81ef818e3460a531fa908",
+    "snapshot_match": true,
+    "formal_notes": 623,
+    "synchronized_character_cards": 12,
+    "structured_topic_sections": 8,
+    "pattern_cards_usable": 8,
+    "pattern_registry_sha256": "173f9b46aa94ef36b1efa38f53bc316286ca66426106485ff863488924fa7985",
+    "style_exemplars_valid": true,
+    "style_exemplars_count": 12,
+    "defined_claims": 640,
+    "unresolved_claim_references": [],
+    "markdown_files_checked": 732,
+    "local_links_checked": 6580,
+    "broken_links": [],
+    "segment_link_mismatches": [],
+    "retrieval": {
+      "integrity": "ok",
+      "foreign_keys": "ok",
+      "source_files_indexed": 0,
+      "indexed_documents": 661,
+      "chunks": 2074,
+      "character_chunks": 84,
+      "graph_nodes": 44,
+      "graph_edges": 60
+    }
   }
 }

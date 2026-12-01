@@ -1,0 +1,269 @@
+schema_version: 1
+source:
+  fingerprint: sha256:97b73749544e3029028de13d4c489e60b0a2bbfd1711427cb2da63f7768fa115
+  scope: 以本文件全文为目标，分批分析结构、设定与重要伏笔
+  coverage: full
+cards:
+  - id: PATTERN-001
+    title: 把跨体系优势接成可量产的工序链
+    status: ready
+    scope: 第3–869节（segment-002–segment-380）
+    core_promise: 跨体系知识与本地异质资源逐环咬合，转化为可持续复用的装备、产能与势力底盘
+    stimulus_object: 单凭个人修为无法跨越的身体限制、材料瓶颈、制造工期或贸易准入门槛
+    viewing_position: 第一人称知晓跨体系改造原理，同时观察旁人从轻视样品到见证规模化实战的认知反转
+    psychological_progression: 识别差异—样品试制—引入专业伙伴与渠道补齐接口—规模化量产解锁更高战略主动权
+    return_attachment: 早期试作品或旧投资在后段大战中再度登场立功，形成长程积累回甘
+    problem: 异界知识若无需载体与工序直接秒杀强敌，会导致金手指悬浮并迅速贬值
+    mechanism: 剥夺主角直接兑现所需的材料、工匠或渠道条件，迫使其先造有缺陷的样品打动互补合作方，经契约分成建起常备产线
+    prerequisites:
+      - 明确设定原料纯度、工匠工时、能源恢复与流通成本
+      - 合作方具备独立专业判断与利益诉求而非免费工具
+    payoff: 读者同时获得内行改写规则的智识快感与从图纸到军团的清晰因果链
+    failure_modes:
+      - 一句话略过试错损耗、工期与供应链
+      - 把特权仙宝或显赫家世包装成普遍可复制的白手起家
+    forbidden_elements:
+      - 道术伪装魔法与混天凌金莲昊天剑组合
+      - 猎鹰水晶球雷达及矮人地精亡灵骨工设定
+      - 天空之城与灵魂神树联产桥段
+    evidence:
+      - path: notes/segment-002.md
+        sha256: eb20ea354451ce6e009c421fe690508266a742f1d538bf88052d78f6210decf2
+        anchor: 因果链与兑现
+      - path: notes/segment-316.md
+        sha256: 975b801d2ae3f82fb25506fe23de58c57d4150dd41eb09b2185e8896def5255e
+        anchor: 事件与状态
+      - path: notes/segment-380.md
+        sha256: 0a50c8e509b26ab3e9e9139592158d50cfe553aaa358ced9afabac4dab747edc
+        anchor: 因果链与边界
+
+  - id: PATTERN-002
+    title: 让旧优势被对手拆解，倒逼下一轮组织重组
+    status: ready
+    scope: 第265–886节（segment-082–segment-387）
+    core_promise: 对手会观察战报、模仿工艺与针对布防，迫使主角不断迭代组织形态与战术组合
+    stimulus_object: 主角上一阶段屡试不爽并已公开暴露的王牌战术、垄断装备或舆论手段
+    viewing_position: 先随主角预设稳赢方案，再在实战交锋中目睹旧招受挫并观察对手的针对性克制逻辑
+    psychological_progression: 沿用旧招自信—遭遇克制或仿制受挫—复盘既有配置盲区—重组兵种与产线重夺主动
+    return_attachment: 旧优势退为常规牵制手段并与新战法组成立体战术库，沉淀团队成长厚度
+    problem: 主角长期靠同一套绝招单向收割木桩敌人，易引发中后期审美疲劳与敌人降智感
+    mechanism: 主角优势公开大胜后，让新对手针对其物理或制度前提实施布防或低配量产仿制，逼主角改组指挥链或技术路线否则亏损
+    prerequisites:
+      - 前期致胜手段留有可被观察的客观生效条件（地形、士气、稀有矿材）
+      - 对手具备基本情报收集能力与承受学习成本的资源底座
+    payoff: 保住主角高智商魅力的同时维持真实胜负悬念，使每卷破局都有新棋感
+    failure_modes:
+      - 对手无情报来源却全知免疫主角底牌
+      - 主角零试错零代价瞬间反套娃
+    forbidden_elements:
+      - 欧阳若兰筑土台护粮与认长辈破性别流言桥段
+      - 天使灰白治疗石像鬼月产十万对耗设定
+      - 七公主神天使军团游斗毁灭虫族细节
+    evidence:
+      - path: notes/segment-146.md
+        sha256: 522ae66c4b60e689b2ebc9f119c4f31b32096971bf705a5b73ecd1d20ea41e28
+        anchor: 联军与己方状态核明
+      - path: notes/segment-315.md
+        sha256: 743771a0e5dc584ea5b33b6e659526a0de5af1f213e4d36617360ff0c11e6a2d
+        anchor: 事实与新增状态
+      - path: notes/segment-383.md
+        sha256: bea8f0a286bf4278387687cbf1e8c217c04f3c5d14d99b3eb3328b29d91b5fe3
+        anchor: 实际战事与限制
+
+  - id: PATTERN-003
+    title: 每次胜利改变责任单位与治理边界
+    status: ready
+    scope: 第165–888节（segment-049–segment-389）
+    core_promise: 战场胜利带来待消化的疆域、降军与设施，将个人冒险自然推升为更高维的治理与争霸
+    stimulus_object: 大胜后涌入的战俘人口、巨型战争平台、无主军职或跨族盟约包袱
+    viewing_position: 紧接战后清点现场，同步呈现丰厚战利品与紧随其后的粮饷、能源、合法性及分权压力
+    psychological_progression: 夺取战果狂喜—直面占有不等于可用的治理赤字—委任专才与确立合法名分—控制单位跃升并触发高层冲突
+    return_attachment: 早中期班底随治理架构扩大各自接管核心模块，构成稳固扩张的家业共同体
+    problem: 换地图即清空旧人脉从零打怪会导致长篇割裂，或把占城收军写成无成本自动满忠诚
+    mechanism: 为阶段大胜绑定安置、供能与合法性门槛，迫使主角通过制度授权、专业分工与名分建构消化战果，逐级放大责任单位
+    prerequisites:
+      - 严格区分签订合同或夺取底座与实际形成战力的时间差
+      - 配角具备接管内政、城防或军团的独立专业能力
+    payoff: 赋予长篇极强的领主养成纵深，使下一阶段地图升级成为消化前次战果的必然延伸
+    failure_modes:
+      - 降军纳头便拜永不叛乱、占城次日自动满产
+      - 将强迫控制与栽赃夺权美化为无代价理想经营
+    forbidden_elements:
+      - 博拉姿领地与天空之城思托尼亚专名
+      - 操控耶哈德尸身当众传位并栽赃雷雨桥段
+      - 亡灵骨工匿名十年租借细节
+    evidence:
+      - path: notes/segment-098.md
+        sha256: d92d5cd2816713129d82c9efff3e7c59465fe8673fd125da165a7ec4b4b539e8
+        anchor: 资源/组织因果与限制
+      - path: notes/segment-235.md
+        sha256: 39681c6e4b91964a940d3b34a7101e1d66b1415b3461298ba4cda2852b5297c7
+        anchor: 天空城补足上一段能源与管理的真实缺口
+      - path: notes/segment-296.md
+        sha256: ae79e3f3bd6957f0b76534b60baacf82a801edb0aa6eb80d7d653ad65914722d
+        anchor: 事件与状态
+
+  - id: PATTERN-004
+    title: 让真实关系与自主意愿改写资源最优解
+    status: ready
+    scope: 第1节–后记（segment-001–segment-390）
+    core_promise: 精于算计的主角愿为亲友道义放弃利益最优解，核心伙伴亦能凭独立意志拒绝安排并改写战略
+    stimulus_object: 资源安全最优方案（弃卒保帅、撤回卧底、包办前途）与亲情情义、伙伴自主抱负的冲突
+    viewing_position: 聚焦利益账本与情感羁绊碰撞时的争执、妥协与冒险决断，看清经营扩张的价值归宿
+    psychological_progression: 算清低成本最优路径—遭遇亲友危难或伙伴拒绝—主动承担高昂风险修改计划—在共担代价中深化羁绊
+    return_attachment: 伙伴因拥有拒绝权与独立人格而鲜活，重逢、护短与战后团聚获得超越资产清点的情感分量
+    problem: 经营流主角易退化为冷血算盘，配角与伴侣易沦为毫无主见的顺从挂件
+    mechanism: 在关键节点设置利益最优解与关系选择的分岔口，让主角为护人押上底牌，或让伙伴拒绝温室保护倒逼主角重配资源
+    prerequisites:
+      - 关系对象拥有独立过往、专业能力与不可替代的价值底线
+      - 放弃资源最优解会带来真实的风险暴露或资产折损
+    payoff: 为庞大的资源与军团数字注入情感锚点，使智谋经营与人物弧光彼此增幅
+    failure_modes:
+      - 标榜尊重实则配角永远言听计从
+      - 用事后温情洗白先前的强制控制或剥夺知情权
+    forbidden_elements:
+      - 原作多妻后宫构型与灵魂奴役契约
+      - 雅典娜拒归潜伏天界及女娲求斩具体设定
+      - 神圣天使子宫印记转生桥段
+    evidence:
+      - path: notes/segment-046.md
+        sha256: e43ca69aa8c9da16dbba7def6075c30fe9dbab68972a261633a4cec6f22fee23
+        anchor: 事实、选择与状态
+      - path: notes/segment-295.md
+        sha256: 035fb0ba744a9ea9271347f3e5663944d6f326603e231aaaefac26d0e8313662
+        anchor: 事件与状态
+      - path: notes/segment-364.md
+        sha256: e4314f34ec8d1413708acb8c3ce88e5f7b7214f8caddb9d35e85398d7c8d7113
+        anchor: 事实、报告及推断
+
+  - id: PATTERN-005
+    title: 长线失联与旧异常的后揭须同时交付机制与代价
+    status: ready
+    scope: 第298节–后记（segment-098–segment-390）
+    core_promise: 受限视角下的长期失联与反常举动在后段获得严密机制解释，且揭秘后仍保留硬约束不沦为免战外挂
+    stimulus_object: 第一人称视角无法即时获知的反常现象（分身失联、盟友当众敌视辱骂、强敌临战神秘微笑）
+    viewing_position: 异常发生时与主角同步困惑误判，直至踏入信息封锁区或触发时间节点才同步揭开幕后拼图
+    psychological_progression: 目睹异常生疑—受信息屏障阻隔按不利局面承压应对—触发钥匙揭晓幕后机制—恍然大悟同时直面新限制
+    return_attachment: 横跨百章的离散线索与早期旧址在收官阶段拧成严密闭环，兑现长篇结构回甘
+    problem: 受限视角易违规开全知剧透，或把长线伏笔回收写成终场凭空降神一键平推
+    mechanism: 埋设时并置可见异常与物理/规则信息屏障；后揭时交代完整因果，同时附加天劫、生疏或追踪等新约束迫使角色继续临场破局
+    prerequisites:
+      - 前文异常与信息隔绝屏障均已真实落笔留痕
+      - 严禁为强凑闭环替未交代角色编造分魂复活
+    payoff: 兼具悬疑解谜的智识通透感与终局决战依然紧绷的戏剧张力
+    failure_modes:
+      - 前文无铺垫却在绝境宣布百年前早留后手
+      - 后揭力量出场即满级无损秒杀终敌
+    forbidden_elements:
+      - 天火井吸走第三分身遇女娲镜合修设定
+      - 地精暗号引导旧都取多份记忆水晶备份桥段
+      - 神圣天使战前神秘微笑配子宫印记转生
+    evidence:
+      - path: notes/segment-352.md
+        sha256: 1dce79b12ca2a072903c0e1fceba0bb15cdc179cad1a89dd5da612a1c6c665bd
+        anchor: 事件与状态
+      - path: notes/segment-389.md
+        sha256: 8106b08be2e741b7e32c17986857543a5a9ab693be96291f61eab45436be8d67
+        anchor: 火井/失身长期伏笔明确后揭
+      - path: notes/segment-390.md
+        sha256: 9118433c65698f0e006d19531eb648357f93b585630480f93ff96b780ec4fb34
+        anchor: 事件与事实
+
+  - id: PATTERN-006
+    title: 终极胜利要求主动舍弃长期积累的家园与分身
+    status: ready
+    scope: 第867节–后记（segment-380–segment-390）
+    core_promise: 长期经营的家业与军团先在终战发挥关键作用，再于超越常规上限的浩劫前主动割舍以换取救世终胜
+    stimulus_object: 远超战前情报的灭世兵力与群吞暴涨的终极强敌，常规线性累加已无法取胜
+    viewing_position: 先全景见证军工同盟辉煌奏效，再直击毁家断臂与挥剑送别恩师的悲痛，最后回落劫后家庭笑闹
+    psychological_progression: 积累兑现自豪—常规战力触顶绝望—征得共识主动毁家断臂并承受殉道牺牲—带真实残损回归幸存人间
+    return_attachment: 尾声以世俗家庭喜剧承接幸存温暖，使舍弃外物家业落回守护苍生与亲人的价值闭环
+    problem: 经营文终局若平推则无高潮，若全盘无效则否定前文数百万字积累
+    mechanism: 按“经营成果先歼灭主力—敌方异变击穿常规上限—经共识主动献祭家园与分身完成终击—保留战后伤残与局部恢复”三阶收官
+    prerequisites:
+      - 被舍弃的家园、基地与牺牲者已在前文建立扎实价值与情感分量
+      - 弃家与牺牲决策须经共同所有者或当事者知情同意
+    payoff: 融合史诗军团战震撼、悲剧牺牲崇高感与劫后人间烟火的松弛抚慰
+    failure_modes:
+      - 前脚壮烈毁家牺牲，后脚时光倒流全员满血复活
+      - 未经盟友同意独断拿他人家园作饵却自诩大义
+    forbidden_elements:
+      - 太阳火球撞毁三防御星与诱饵星碎灭虫军桥段
+      - 女娲蛇绕求斩与昊天神剑一剑斩三星设定
+      - 狗蛋傻丫赐名尾声原句
+    evidence:
+      - path: notes/segment-387.md
+        sha256: 47a856a055a0bc690011eb16a28f5207ffae912b247cb2aba5350e99a8046eab
+        anchor: 事件与状态
+      - path: notes/segment-389.md
+        sha256: 8106b08be2e741b7e32c17986857543a5a9ab693be96291f61eab45436be8d67
+        anchor: 最终胜利并非无条件升级
+      - path: notes/segment-390.md
+        sha256: 9118433c65698f0e006d19531eb648357f93b585630480f93ff96b780ec4fb34
+        anchor: 事件与事实
+
+  - id: PATTERN-007
+    title: 跨体系技术转译的“情报—样品—工匠—制度”四阶门槛
+    status: ready
+    scope: 第3–869节（segment-002–segment-380）
+    core_promise: 高阶知识或重宝落入当前环境必须逐道攻克材料降维、工匠排期、实战磨合与技术验真四关才能成军
+    stimulus_object: 跨界超前配方、越级仙丹重宝、异族图纸或盟友移交的残缺技术载体
+    viewing_position: 深入炼金工坊、军费账本与试阵校场，审视“拥有宝物图纸”到“形成可靠战力”之间的工程摩擦
+    psychological_progression: 得宝或获图纸兴奋—实测遇过载或无经验受挫—折效降维适配并签约熟练工匠与专家验真—建成高壁垒体系产能
+    return_attachment: 为闯关而结交的工匠族群、技术顾问与租借制度持续沉淀为后续更大工程的基础设施
+    problem: 拿到图纸即瞬间满编成军、吞下越级神药即无损飞升，会彻底消解种田与炼器的工程实感
+    mechanism: 依次设置样品纯度/反炼降维关、工匠记忆与工时排期关、空白战力实战磨合关、外部技术交叉验真与租约锁定关
+    prerequisites:
+      - 严禁将合同预订或理论产能等同于当场交货
+      - 允许样品试爆风险、反炼折损及新军试阵落败真实发生
+    payoff: 赋予奇幻经营极强的物质可信度，让技术攻关本身具备堪比大战的解谜张力
+    failure_modes:
+      - 万能面板一键无损合成跳过全部中间摩擦
+      - 前文刚写工匠矿产稀缺，决战却凭空刷出神装大军
+    forbidden_elements:
+      - 反炼宙斯金苹果成十二粒花生丹细节
+      - 孙悟空十六分身击碎千头次神冰龙试阵桥段
+      - 耶哈德残魂补齐灵魂融合三处缺漏提示设定
+    evidence:
+      - path: notes/segment-201.md
+        sha256: ff99cf4f83a7f1764636d5e767dcd7acf437e3898bd7c06906d6f1a368309176
+        anchor: 有顶级物资却吃不了：反炼丹以损失换当前适配
+      - path: notes/segment-373.md
+        sha256: 9e41cf7b1a32ffbcf06c04b157b6edb59c7c49a8545df6f5d9ae5f89d883bd36
+        anchor: 事实与战斗试验
+      - path: notes/segment-380.md
+        sha256: 0a50c8e509b26ab3e9e9139592158d50cfe553aaa358ced9afabac4dab747edc
+        anchor: 事件与实际状态
+
+  - id: PATTERN-008
+    title: 死敌在更高维灭世危机下的“有限信任停战与技术换盟”
+    status: ready
+    scope: 第803–869节（segment-351–segment-380）
+    core_promise: 积怨深重的宿敌在灭世大劫前不靠道德洗白，而是凭对等威慑、外交台阶与刚性互补分成结成有限信任同盟
+    stimulus_object: 任何一方单打独斗必灭的外部浩劫，与双方既有的扣人、杀徒、夺地旧仇同时摆上桌面
+    viewing_position: 置身闭门高层谈判桌与联合军工车间，观察双方表面搭台阶翻篇、桌下亮底牌算分成留心眼的博弈
+    psychological_progression: 死仇对抗惯性—灭世警讯与强者威慑迫停—借第三方背锅搭台阶履约销账—按互补短板分成联产并保留合理戒心
+    return_attachment: 旧仇经履约问罪体面收束而非强行失忆，使终战并肩死战与战后关系反转具备厚重说服力
+    problem: 外部大劫降临时让昔日死敌瞬间失忆洗白、无偿献出全部秘术，会导致阵营政治彻底失真
+    mechanism: 以对等实力威慑立界、将旧债归咎已死第三方给足台阶、围绕双方刚性技术短板敲定分成联产，同时保留技术验真与战损核算戒心
+    prerequisites:
+      - 灭世危机经多渠道交叉核实，非单方编造骗局
+      - 双方各握有对方短期无法替代的核心战力底座或工艺
+    payoff: 呈现真实老辣的阵营政治质感，让战前备战阶段依然充满利益交锋张力
+    failure_modes:
+      - 仅凭口头大义感化宿敌无偿交出看家底牌
+      - 大敌当前无脑内讧背刺导致全员降智团灭
+    forbidden_elements:
+      - 创世之光会谈归咎玉帝与两颗灵魂神树种子销账桥段
+      - 幽水神宫与天使军团四六分成融合战魂设定
+      - 鸿钧上门问罪后接受神圣天使三年光法疗毒细节
+    evidence:
+      - path: notes/segment-351.md
+        sha256: 607c9a1a59972798f78a6cf2115a626b4cefb770c03eece8d9c101e162d544fa
+        anchor: 事件与状态事实
+      - path: notes/segment-376.md
+        sha256: 4d9adc21aee401f71a2a13c64669711ac5bb6b51cc0a57537289ecf8989c3fb9
+        anchor: 事实与谈判变化
+      - path: notes/segment-380.md
+        sha256: 0a50c8e509b26ab3e9e9139592158d50cfe553aaa358ced9afabac4dab747edc
+        anchor: 事件与实际状态

@@ -94,5 +94,34 @@
   "review": {
     "analysis_state": "complete",
     "human_approval": "供用户审核"
+  },
+  "upgraded_validation": {
+    "status": "passed",
+    "validated_at": "2026-12-01T10:22:37.110845+00:00",
+    "source_fingerprint": "sha256:5f69566811242af854f7179aa727e23089bf3599d8f687226be27e77918d5d97",
+    "snapshot_match": true,
+    "formal_notes": 634,
+    "synchronized_character_cards": 22,
+    "structured_topic_sections": 8,
+    "pattern_cards_usable": 9,
+    "pattern_registry_sha256": "a86c1ea8d474022c8f0c8ceebb37f119a946bdb20a54e2a7ac305d2f1287df39",
+    "style_exemplars_valid": true,
+    "style_exemplars_count": 12,
+    "defined_claims": 654,
+    "unresolved_claim_references": [],
+    "markdown_files_checked": 752,
+    "local_links_checked": 9865,
+    "broken_links": [],
+    "segment_link_mismatches": [],
+    "retrieval": {
+      "integrity": "ok",
+      "foreign_keys": "ok",
+      "source_files_indexed": 0,
+      "indexed_documents": 682,
+      "chunks": 4205,
+      "character_chunks": 156,
+      "graph_nodes": 66,
+      "graph_edges": 99
+    }
   }
 }

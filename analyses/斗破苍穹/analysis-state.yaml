@@ -60,6 +60,12 @@ artifacts:
   patterns:
     path: "pattern-cards.md"
     status: "ready"
+  pattern_registry:
+    path: "pattern-cards.yaml"
+    status: "ready"
+  style_exemplars:
+    path: "style-exemplars.yaml"
+    status: "ready"
   foreshadowing:
     path: "promise-final-audit.md"
     status: "ready"

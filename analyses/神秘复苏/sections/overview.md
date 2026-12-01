@@ -137,12 +137,33 @@
 3. **持续去人性化的冷酷实用主义主角，靠什么维持读者的情绪代入与伦理认可？**
    拆解杨间“极窄行动底线（不滥杀平民、护短守诺）+ 凡人/故人见证视点（张伟、苗小善、王珊珊、贺峰）+ 同行悲剧光谱（王小明、童倩、曹洋、周登）”的三重情感锚定机制。
 4. **超长篇终局如何平衡“跨时代旧债回收”与“当代主角自主破局”？**
-   对比大洲市幽灵船战借秦老/张洞后手兜底（[segment-499](../notes/segment-499.md)–[segment-500](../notes/segment-500.md)）与 A53 借六十年故人凋零完成宿命回扣（[segment-521](../notes/segment-525.md)），界定宏观史诗收尾中“留白美学”与“悬置烂尾感”的边界。
+   对比大洲市幽灵船战借秦老/张洞后手兜底（[segment-499](../notes/segment-499.md)–[segment-500](../notes/segment-500.md)）与 A53 借六十年故人凋零完成宿命回扣（[segment-521](../notes/segment-521.md)–[segment-525](../notes/segment-525.md)），界定宏观史诗收尾中“留白美学”与“悬置烂尾感”的边界。
+
+---
+
+## 结构化结论
+
+```yaml
+section: sections/overview.md
+coverage: full (segment-001..segment-525, A01-A53, S01-S11, 5,352,126 non-whitespace chars)
+core_promise: 普通少年杨间在厉鬼不可杀、只按规律杀人的绝境世界里以鬼制鬼夺取平衡主导权，最终封绝灵异六十年却承受去人性化、故人老逝与身份存疑的残酷代价
+dual_engines:
+  operational_engine: 不可杀铁律 + 低容错规律试错 + 复苏倒计时下的借害制害平衡博弈
+  cost_destiny_engine: 肉身死机失温 -> 亲手钉死旧躯 -> 融公交焊死本体 -> 七中解体融鬼童与六十年人间时间错位
+macro_transitions:
+  - S01_S02: 脆平衡凡人试错 -> 空别墅自缢七日半鬼死机破门
+  - S03_S05: 单兵保命 -> 以鬼骗鬼、五至六层鬼域与跨势力独立定价
+  - S06_S09: 丧失活人心跳温度 -> 邮局/鬼湖/古宅多源并轨与六眼死机
+  - S10_S11: 队长群像折损单核托底 -> 封绝阴阳路六十年、呼真名苏醒与小庙七分钟留白
+key_strengths: [强约束规则智斗含金量, 不可逆异化代价账本与群像伦理对照, 不可靠媒介与千章跨度伏笔回收, 凡人日常视点映照人鬼尺度差]
+drift_and_risks: [S06后向多层重启与豁免叠甲漂移抬高认知负荷, S10队长密集战损并仰赖民国先辈后手兜底, S11末25段高速压缩致多条支线悬置, 早段市井爽感与后段肃杀末世存在基调落差]
+claim_ids: [CLAIM-0526, CLAIM-0527, CLAIM-0528]
+```
 
 ---
 
 ## 十、导航
 
 - **其余 7 个专题小节**：[情节与结构](plot-structure.md) · [世界观与灵异规则](worldbuilding.md) · [人物系统与群像](character-system.md) · [文风与叙事技法](style-technique.md) · [主题与代价母题](themes.md) · [全书时间线](timeline.md) · [市场亮点与卖点](market-highlights.md)
-- **全书总控与专项审计**：[全书复盘与总评](../book-analysis-review.md) · [可复用创作机制卡](../pattern-cards.md) · [核心承诺与伏笔终审](../promise-final-audit.md) · [不确定性与争议台账](../uncertainty-ledger.md)
+- **全书总控与专项审计**：[全书复盘与总评](../book-analysis-review.md) · [可复用创作机制卡](../pattern-cards.md) · [机制卡登记](../pattern-cards.yaml) · [文笔样例登记](../style-exemplars.yaml) · [核心承诺与伏笔终审](../promise-final-audit.md) · [不确定性与争议台账](../uncertainty-ledger.md)
 - **11 份全本阶段复盘**：[S01 (A01–A05)](stage-A01-A05.md) · [S02 (A06–A10)](stage-A06-A10.md) · [S03 (A11–A15)](stage-A11-A15.md) · [S04 (A16–A20)](stage-A16-A20.md) · [S05 (A21–A25)](stage-A21-A25.md) · [S06 (A26–A30)](stage-A26-A30.md) · [S07 (A31–A35)](stage-A31-A35.md) · [S08 (A36–A40)](stage-A36-A40.md) · [S09 (A41–A45)](stage-A41-A45.md) · [S10 (A46–A50)](stage-A46-A50.md) · [S11 (A51–A53)](stage-A51-A53.md)

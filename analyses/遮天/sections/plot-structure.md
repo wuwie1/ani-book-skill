@@ -1,6 +1,6 @@
 # 剧情结构｜每次换地图，谁还来得及赶到
 
-<!-- retrieval-meta: {"dimensions":["plot","progression","cliffhanger"],"claim_ids":["CLAIM-0624","CLAIM-0627","CLAIM-0632"]} -->
+<!-- retrieval-meta: {"dimensions":["plot","progression","cliffhanger"],"characters":["叶凡","庞博","姜太虚","姬紫月","盖九幽","无始大帝"],"claim_ids":["CLAIM-0624","CLAIM-0627","CLAIM-0628","CLAIM-0632","CLAIM-0638","CLAIM-0639"]} -->
 
 小说起初给读者一个比主角先知道的谜，再给主角一个无从延期的愿望。九龙拉棺究竟驶向哪里，可以慢慢查。父母能等多久，却不随叶凡功法进境而增加。这两种不同的期限，让寻找回程和追索仙路能互相推动，也能在归乡那一刻彼此冲突。[先看见巨棺的人](../notes/segment-001.md) · [归家之愿](../notes/segment-022.md) · [回到故居](../notes/segment-326.md)
 
@@ -17,3 +17,29 @@
 ## 两次高潮为什么用不同写法
 
 黑暗动乱把胜负拆成“多争一刻、少死一些、该由谁回家”。姬子把姬皓月送回有孩子等他的地方；姜太虚把最后一线生机留给姜逸飞。叶凡在这样的分工中还有自己补不上的缺口。结尾把视点反过来，叶凡已能撑住通道，读者看的却是几代士兵怎样护送老兵通过。前一次把损失分清，后一次让幸存者逐个过去，才保得住彼此的重量。[姬家父子](../notes/segment-546.md) · [姜家妻儿](../notes/segment-547.md) · [前辈的代价](../notes/segment-550.md) · [老兵过门](../notes/segment-623.md)
+
+## 三尺度运转规律与结构反例压测
+
+1. **章级—阶段级—全书级的嵌套推进（`inference / high`）**：
+   - **章级引擎**：常以“规则/判断错位”起步（旁人按常理估价或封炉），中盘用实物或地形改写交战条件，章末停在“前局已破但新代价/新目击刚浮现”的一拍（如破四极后道图压顶 [segment-141](../notes/segment-141.md)，或打退强敌后见孤坟 [segment-290](../notes/segment-290.md)）。
+   - **卷/阶段级切换**：全书 7 次大换地图从不靠“旧地图无敌后无聊飞升”，而是由**双期限错位或旧债牵引**驱动——去北域是为筹源破圣体死局，去紫微与中州祖庙是为抢在父母老去前寻地球星标，踏星空古路是因北斗仙路未至而需自证己道，化天庭为整散结合是受金海灭庭预景警示（[segment-580](../notes/segment-580.md)、[segment-591](../notes/segment-591.md)）。
+   - **全书级收束**：以“三次成仙路尝试”构成严密的递进验证——第一次北斗仙路（第1578–1587章，时间地点皆错，沦为至尊收割众生的黑暗动乱，[segment-542](../notes/segment-542.md)）；第二次飞仙星仙路（第1768章，真门暂开但至尊环伺，仅能推紫月母女先入而叶凡留守天庭，[segment-605](../notes/segment-605.md)）；第三次红尘仙合力跨双门（第1822章，先入奇异世界会师无始诛天皇、再携段德破帝尊开真仙域，[segment-623](../notes/segment-623.md)，`fact / high`）。
+2. **结构松散区与反例边界（`inference / medium`）**：永恒星域支线（[segment-389](../notes/segment-389.md)–[segment-405](../notes/segment-405.md)，机甲与进化液体系）在初期一度偏离北斗故人主线，阅读黏性短暂下降；直至梵族觊觎圣体初代金血、南妖识海路线引出远征北斗舰队，将该支线的药液与敌军重新倒灌回天庭保卫战（[segment-402](../notes/segment-402.md)–[segment-409](../notes/segment-409.md)），才修复了主线因果闭环。此外，叶凡第1789章尝试独自顶开万道助同代集体成帝失败（CLAIM-0639，[segment-612](../notes/segment-612.md)），从结构上否定了“一人成帝即可无代价包办全员升格”的捷径。
+
+## 结构化结论
+
+```yaml
+section: plot_structure
+coverage: full
+macro_engine:
+  long_mystery: 九龙拉棺来历与真假仙域验证（跨第1章至第1822章）
+  urgent_clock: 地球父母与红尘故人不可延期的自然寿限（第72章立愿，第935章迟到三年）
+major_turns: 7
+immortal_road_triad:
+  - attempt_1_beidou: 节点错误引发黑暗动乱，前辈燃命换取后世三百年喘息（fact/high）
+  - attempt_2_feixian: 局部真门开启，送妻女先渡、主角留守天庭制造两界悬念（fact/high）
+  - attempt_3_dual_gates: 红尘九世圆满后过奇异世界会师无始、诛天皇帝尊、四仙开真仙门（fact/high）
+structural_risks:
+  - 永恒星域科技修真段初期与故人主线耦合偏弱，靠进化液组方与远征北斗回收（inference/medium）
+  - 古路中段城关试炼存在单元闯关重复感，至帝坟救庞博与神魔岭守阵重拾情感高潮（inference/medium）
+```

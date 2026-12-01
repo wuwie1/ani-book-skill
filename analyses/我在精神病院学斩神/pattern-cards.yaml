@@ -1,0 +1,350 @@
+schema_version: 1
+source:
+  fingerprint: sha256:7657e4a174a1a8e6382e739ce3b4c4464cd486d9e9419371bce10d46cc10a9bc
+  scope: 用户确认全文拆解，涵盖整个本地快照，附文与重复目录单列。
+  coverage: full
+cards:
+- id: PATTERN-001
+  title: 让迟到的原因重估眼前照顾
+  status: ready
+  scope: 第4章、第104章、第239章、第1055-1059章、第1274-1275章
+  core_promise: 有人在受困者看不见处提前付出，或把寻常共同经历留作危机中彼此认出的凭据
+  stimulus_object: 预判自己会被孤立、被交易或正处于敌我监视对峙中的受照顾者
+  viewing_position: 读者先与当事者同步经历反常善意或收手，再借一句补白或旧物重提看清幕后成本
+  psychological_progression: 戒备疏离→对反常接纳或留手的疑惑→获知幕后付出或认出旧暗语时的震动与笃定
+  return_attachment: 依恋落在已发生的家计劳动、留护具分寸或共享日常记忆上，而非口头抒情
+  problem: 正面平铺关怀或阵营信任容易流于口号，缺乏认知重估与回味空间
+  mechanism: 将接纳结果或异常收手前置呈现，把幕后付出或早期日常暗语延后一步揭示以改写前文分量
+  prerequisites:
+  - 前置的热情或留手在表面情境中自然可信
+  - 后置补出的原因有可核对的行动成本或前文已落笔的共同经历
+  payoff: 读者在事实重估的一瞬同时获得解惑惊喜与被具体关照的情绪共振
+  failure_modes:
+  - 代价仅靠旁人反复口头吹捧认证，沦为旁白宣传
+  - 把带明确功利企图的施予一概美化为无私关怀
+  - 暗语未在早段自然使用，临场硬塞成作者通行证
+  forbidden_elements:
+  - 姨妈送鸡蛋拜托同学的具体桥段
+  - 百里胖胖赠名表与留护腕的道具组合
+  - 绿色彼岸花花语跨卷互认及原作专名台词
+  evidence:
+  - path: notes/segment-001.md
+    sha256: b67d67e5b07c844a93cd375be575a96bd4483afe3e7be3239848ab25da80df2c
+    anchor: 为什么有效（可回查的推断）
+  - path: notes/segment-003.md
+    sha256: b7780ab494c72853eb02ec69b1f9f1416f458b24d1f8b4af5e9de219d03c02aa
+    anchor: 效果解释
+  - path: notes/segment-060.md
+    sha256: 99fa8ca32849f3eb9f6cac4b401c651ba4fb641e843b58ddb1245d652d00ea84
+  - path: notes/segment-225.md
+    sha256: a81c5de9f359814e63c0635fa11750df41f0fc2b3b98e6f5336606b3685192f2
+  - path: notes/segment-269.md
+    sha256: 03a2a62ccf997708f3e2fccf7777185afbfb930525e684d3d84a34f77e18f050
+- id: PATTERN-002
+  title: 用支持的成本与安全边界区分关系
+  status: ready
+  scope: 第5-7章、第100-104章
+  core_promise: 关系真伪不由口头承诺决定，而由高压下各自承担的成本与对安全边界的尊重来区分
+  stimulus_object: 处于承诺压力测试、同伴负伤或自身力量临近失控阈值的行动者
+  viewing_position: 读者同时掌握现场真实风险等级（有无兜底保障）与各角色在可退条件下的取舍
+  psychological_progression: 听见口头表态或嘴硬嫌弃→遭遇火力或失控临界点→从言行反差中辨清关系深浅
+  return_attachment: 由冒代价折返救援、允许体面退出与事后递食物的不同尺度共同建立信任
+  problem: 群像关系容易写成无脑陪死或突兀背叛的二元脸谱，缺乏衡量关系分寸的标尺
+  mechanism: 先界定风险等级与可退保障，再用折返救人、守界停手、事后照拂与临危推人的梯度区分关系
+  prerequisites:
+  - 预先交代清楚现场属于有兜底考核还是致命求生
+  - 角色退出、折返或阻人的后果可被读者准确计价
+  payoff: 读者通过清晰的言行与成本比较获得识人快感，理解嘴硬与守界背后的善意
+  failure_modes:
+  - 隐去安全接应前提导致正常退出被读成冷血抛弃
+  - 每个嘴硬角色都重复证言加折返的单一模板
+  - 将致命求生中的害人与安全训练中的分开混为一谈
+  forbidden_elements:
+  - 集训营无人机描边射击与扛人钻灌木林桥段
+  - 暗巷逃生用书包砸向盲眼同学的具体情节
+  - 原作特定角色姓名、禁墟名称与原句表达
+  evidence:
+  - path: notes/segment-002.md
+    sha256: 056a71363d7757eccd6a1529b03caf5ce8e241e2f7b48bccbd0513e8799a529d
+    anchor: 效果解释与反例
+  - path: notes/segment-003.md
+    sha256: b7780ab494c72853eb02ec69b1f9f1416f458b24d1f8b4af5e9de219d03c02aa
+    anchor: 效果解释
+- id: PATTERN-003
+  title: 把能力优势拆成当前可行动的窄条件
+  status: ready
+  scope: 第7-10章、第865-874章、第1843-1845章
+  core_promise: 在阶位或规则压制下靠拆解局部可执行条件夺回行动权，交付独立的破局回报
+  stimulus_object: 视野受限、空间被封锁或陷入异常规则且硬实力处于劣势的主角
+  viewing_position: 读者可先知外部威胁数量，再紧贴主角受限感知看其利用手边窄条件逐拍试错
+  psychological_progression: 压制下的窒息感→抓住单一窄条件撬开缺口→局部奏效却伴随物理惯性与新险情的再紧绷
+  return_attachment: 局部自救成立后再接入同伴复核或前辈救援，使个人狠劲与团队托举互不抢戏
+  problem: 开挂秒杀让危机廉价，纯靠对手降智又破坏战斗与规则博弈的公平感
+  mechanism: 将能力拆为感知半径、地形、器物、控制时长与体力负荷五个窄条件，每次动作只改写一个局部条件并保留物理后果
+  prerequisites:
+  - 能力边界、空间距离与工具状态在出招前或同步交代清晰
+  - 敌方受创后的物理惯性与剩余威胁持续生效
+  payoff: 攻防与试错链条步步可复盘，兼具智斗狠劲与紧迫悬念
+  failure_modes:
+  - 把突发外挂觉醒硬包装成纯逻辑推理胜利
+  - 临时无限补加未铺垫的新限制强行拖回合
+  - 省略空间位置与身体负荷导致动作变成抽象报招名
+  forbidden_elements:
+  - 方圆十米无死角透视感知与半截导盲杖刺右眼
+  - 六翼炽天使神威震慑及渔村红光、南极剑痕数轴原设定
+  - 原作专名、标志性反制动作序列与原句表达
+  evidence:
+  - path: notes/segment-002.md
+    sha256: 056a71363d7757eccd6a1529b03caf5ce8e241e2f7b48bccbd0513e8799a529d
+    anchor: 逐章观察与可核对动作
+  - path: notes/segment-189.md
+    sha256: 1428d35beba8f9fd6e13643e1be87ffb9a6cd93c2d1408b1c364804d28cead8c
+- id: PATTERN-004
+  title: 每次换线改变一种知情位置
+  status: ready
+  scope: 第1-3章、第300-303章、第700-703章、第2001-2003章
+  core_promise: 每次视角切换都重排场内外知情差，让悬疑校正、误认张力或援军期待持续推进
+  stimulus_object: 处于伪装潜入、外部监视、敌我误认或绝境待援中的多方人物
+  viewing_position: 在读者与主角同知、读者领先看穿场内单方误认、读者先知援军将至而等待响应之间切换
+  psychological_progression: 局部视角判断→切线补入另一方目标或误读→重估即将发生的交锋或会合性质
+  return_attachment: 切向幕后照看者或各地动身的伙伴时，使被支持感在正式碰面前先行成立
+  problem: 多视角切换容易退化为原地重复同一惊叹或无信息增量的平行流水账
+  mechanism: 为每次切线绑定一项新增事实与一项被改写的当前判断，明确选择让读者领先、同步或落后
+  prerequisites:
+  - 各分线的时间先后、空间方位与角色信息上限交代清楚
+  - 切线后能生成具体的新问题、误认反讽或倒计时期待
+  payoff: 持续制造信息错位悬念与多地并肩响应的累积情绪高潮
+  failure_modes:
+  - 换视角只重复上一场的惊讶而无净变化
+  - 单人同步探索已足够悬疑时强行切碎镜头分散焦点
+  forbidden_elements:
+  - 卫冬伞兵身份误认携刀主角与小浣熊触警报桥段
+  - 斋戒所监控切线与病院诸神推门阵容
+  - 原作卧底序列、神系名称与台词
+  evidence:
+  - path: notes/segment-001.md
+    sha256: b67d67e5b07c844a93cd375be575a96bd4483afe3e7be3239848ab25da80df2c
+    anchor: 事实节点与具体写法
+  - path: notes/segment-005.md
+    sha256: d428d14ac1c6d3dd96c408395f738279bdd3300e0d45857512615feb285cee66
+    anchor: 章级事实、叙述与责任
+  - path: notes/segment-006.md
+    sha256: f13490eb985d505483ca616a3219d8739faddd567514e4910adc1ca5244537b3
+    anchor: 效果、关系与反例
+  - path: notes/segment-010.md
+    sha256: e996251cac72d43085e91651021d373e9b5c50b9d39c01ef93b792a1b72dbecf
+    anchor: 效果与限制
+- id: PATTERN-005
+  title: 支持既创造行动条件，也尊重停止/完成的边界
+  status: ready
+  scope: 第102-104章、第433-437章、第581-586章、第1400-1403章、第1602-1603章、第2018-2020章
+  core_promise: 并肩支持负责打开通道与兜住底线，同时把核心决定权与收尾动作交还当事者本人
+  stimulus_object: 背负家族清算、私仇、亲人看管困境或终局使命但外围受阻的当事角色
+  viewing_position: 读者先看支持者如何分担外围火力或制度责任，再看当事者亲自做出取舍并完成最后一击
+  psychological_progression: 被困或被代做决定的憋闷→同伴清出通道并退后半步→当事者亲手完结责任的尊严满足
+  return_attachment: 由信任对方能独立完成与确认身后有人兜底共同构成平等伙伴关系
+  problem: 强援或主角过度包办会剥夺配角能动性，或把替人做主写成单向控制
+  mechanism: 将行动拆为通道层与决断层，支持者分担外围危险并提供有限窗口，核心执念与停手边界留给当事者自决
+  prerequisites:
+  - 预先厘清风险上限、合规条件（如限寿或看管职责）与退出路径
+  - 最后一击或关键同意与当事者的个人弧线直接绑定
+  payoff: 兼具团队护短燃感与受助者独立人格高光
+  failure_modes:
+  - 以保护之名隐瞒真实风险、剥夺当事者同意权
+  - 强者全程代打使当事者沦为旁观挂件
+  - 无视制度与伦理前提盲目放任危险亲属同行
+  forbidden_elements:
+  - 百里庄园电梯开门万物缴械与王墟限寿保释剧情
+  - 叶梵换躯交还选择权及高维圣约送人机制
+  - 原作专名、复仇对象与原句表达
+  evidence:
+  - path: notes/segment-003.md
+    sha256: b7780ab494c72853eb02ec69b1f9f1416f458b24d1f8b4af5e9de219d03c02aa
+    anchor: 效果解释
+  - path: notes/segment-008.md
+    sha256: 47dd5aa84a4d925fb09f3196a92c3212ce2f04e67313edb7984d0a822d015670
+    anchor: 效果、代价与反例
+  - path: notes/segment-009.md
+    sha256: 3e16b02589fb00c25c36f33c151656dcff6a3dff5755fced0524eb8b52530525
+    anchor: 解释与反例
+  - path: notes/segment-012.md
+    sha256: 6022a5d980ad74c7c2efc9d75ecf2c50ceafe575dd71b2e71ec1621ef98090f8
+    anchor: 效果与反例
+- id: PATTERN-006
+  title: 用物件/身体/资源记录支持的成本
+  status: ready
+  scope: 第2/4章、第1202章、第1513-1516章、第1602章、第1800-1803章、第2019/2021章
+  core_promise: 关照通过可核对的家计、器物、座次、让利或身体损耗先被看见，再命名感情
+  stimulus_object: 处于拮据日常、病弱残障、失控隔离或囚笼绝境中的受助者
+  viewing_position: 镜头先落在使用者手中的器物磨损、位置距离与身体痕迹上，让读者自行核算付出分量
+  psychological_progression: 观察具体物件或身体动作→识别背后的工时、痛楚或让渡→建立扎实的情感信服
+  return_attachment: 从生活开销、陪护座次、改装轮椅到绝境供血，按不同成本梯度锚定关系厚度
+  problem: 只靠口头表白或旁白抒情写关心，人物关系悬浮且容易同质化
+  mechanism: 为每次支持匹配契合情境尺度的物质、空间位置或身体损耗载体，先呈现使用后果再补充情感解释
+  prerequisites:
+  - 付出载体直接对应受助者眼前的实际困难
+  - 区分日常劳作、职权让渡与生命损耗的不同量级，不滥用极端自残
+  payoff: 无需旁白按头催泪，读者凭具体细节即可确认情谊重量
+  failure_modes:
+  - 成本只在旁白宣告却不改变任何人物选择或状态
+  - 把畏惧权势的恭维或机构监控误写成温情关怀
+  - 不分轻重每次都靠流血自残拔高情绪
+  forbidden_elements:
+  - 买花生油与送鸡蛋、疯王王座旁小马扎、改装战术轮椅撞墙
+  - 凤凰血囚割腕供血及星空摘烟头等原作标志细节组合
+  - 原作人物专名与原句表达
+  evidence:
+  - path: notes/segment-001.md
+    sha256: b67d67e5b07c844a93cd375be575a96bd4483afe3e7be3239848ab25da80df2c
+    anchor: 事实节点与具体写法
+  - path: notes/segment-007.md
+    sha256: b2bf91fa366f849debf576255594d0cd2fa3a17bedecc5d88e8daefad29578ff
+    anchor: 效果推断与压力测试
+  - path: notes/segment-011.md
+    sha256: b06e1abbef8afe8f1e082cc2b4c37d95c8de030c92d68cb38a037f71e00dc415
+    anchor: 效果推断、反例与表达差异
+  - path: notes/segment-317.md
+    sha256: 0190ed241f71bff20f1e55e5f9f4c97c7c191a7affcb350b11839aec0f9ed246
+- id: PATTERN-007
+  title: 完成一层责任，再缩小尺度收情绪
+  status: ready
+  scope: 第10-11章、第980-981章、第1202章、第1603章、第2020-2021章
+  core_promise: 大战或高压博弈完成阶段责任后，将镜头缩回窄小生活现场，确认守护的具体落点
+  stimulus_object: 刚经历生死搏杀、重大会议交锋或终局决战的人物与高紧绷度读者
+  viewing_position: 从神威对撞或全局调度的大远景，逐级收缩到餐桌、车旁、空舞厅或一扇门前
+  psychological_progression: 决战屏息紧绷→核心责任结算后的释然→在日常饮食、私下致歉或门前留白中沉淀余韵
+  return_attachment: 用一杯牛奶、一支兑现旧约的舞或厨房与门前重逢，把宏大胜负还原为可触摸的人间连接
+  problem: 大高潮后直接切新地图或堆砌总结易致情绪断崖，危机未解时乱插日常又会泄掉生死张力
+  mechanism: 先明确结算本层胜负与代价（含不同对象的复归条件差异），再缩小空间尺度处理一件日常小事或窄悬念
+  prerequisites:
+  - 当前阶段的主要责任与代价已经交代清楚，不靠含糊留白逃避主线解答
+  - 窄场景中的日常动作与刚结束的危机存在因果或情感反差
+  payoff: 形成紧绷后落地的呼吸感与长尾余味，稳住长篇连载的情绪节奏
+  failure_modes:
+  - 动作后果尚未结算就强插笑点卸掉真实风险
+  - 主线悬而未决却用空洞抒情或故弄玄虚停笔
+  - 无差别复活冲淡前文离别的不可逆重量
+  forbidden_elements:
+  - 第六病房离院、第五宇宙重演与沧南育身复归设定
+  - 刀中世界独舞空厅、和平事务所玻璃倒影与末页欢迎声
+  - 原作专名、重聚人物顺序与标志台词
+  evidence:
+  - path: notes/segment-002.md
+    sha256: 056a71363d7757eccd6a1529b03caf5ce8e241e2f7b48bccbd0513e8799a529d
+    anchor: 逐章观察与可核对动作
+  - path: notes/segment-007.md
+    sha256: b2bf91fa366f849debf576255594d0cd2fa3a17bedecc5d88e8daefad29578ff
+    anchor: 场景顺序、对白与知情位置
+  - path: notes/segment-009.md
+    sha256: 3e16b02589fb00c25c36f33c151656dcff6a3dff5755fced0524eb8b52530525
+    anchor: 事实与写法分工
+  - path: notes/segment-012.md
+    sha256: 6022a5d980ad74c7c2efc9d75ecf2c50ceafe575dd71b2e71ec1621ef98090f8
+    anchor: 章级事实与写法
+- id: PATTERN-008
+  title: 把早期托付交给后来者完成
+  status: ready
+  scope: 第28-32章、第132章、第1075-1079章、第1625-1718章、第1889-1995章、第2020-2021章
+  core_promise: 初代承担者的牺牲通过岗位、器物或约定移交后来者，在新冲突中由继任者做出自主决定
+  stimulus_object: 接过前人刀剑、建制或保护诺言并在新处境下面临排序两难的继任者
+  viewing_position: 读者跨卷追踪初代立约、中途擦拭校准与终局异位护人的完整传递链，从后来者身上认出前人
+  psychological_progression: 初见牺牲的痛惜亏欠→中盘能否守住初衷的悬念→终局继任者挡在下一代身前时的跨卷共振
+  return_attachment: 依恋从怀念单一逝者扩展为对一条有人不断接棒的共同职责链的认同
+  problem: 早期高光角色退场后容易彻底断线，或后期只靠重复闪回消费旧悲剧
+  mechanism: 让初代选择留下可复用的岗位、器物或约定，中段用于校准决策，末段让继任者面对新对象独立完成闭环
+  prerequisites:
+  - 初代牺牲、中段交接与末段兑现各自具备独立的当场回报
+  - 明确交接中移交了什么选择权、改写了哪条规则以及保留允许拒绝继承的余地
+  payoff: 获得跨越百万字尺度的史诗回响，使首卷微光在终卷收束为完整闭环
+  failure_modes:
+  - 继任者缺乏自身两难选择，仅机械复述前人原话
+  - 每次触发旧信物都无条件召唤同一套外援失去边界
+  forbidden_elements:
+  - 赵空城直刀与十年守城之约、挡在赵正斌身前的父子闭环
+  - 西汉镇邪司秘簿、乌泉血击东皇钟触发第三圣约
+  - 原作师徒族谱、守夜名号与终页出场顺序
+  evidence:
+  - path: notes/segment-018.md
+    sha256: 8b623fbdd196b40961840f869227c570b42de11eac0beb0f5d83c3e666236b7c
+  - path: notes/segment-039.md
+    sha256: 640de81b6b7fc847d6d74d8fa75960cf2fce8a7bf6ae1dee2e613aab17eace56
+  - path: notes/segment-229.md
+    sha256: 9a325960bc9cd5fe371cbc65b408138a4b653e7235a3482055674fb168952074
+  - path: notes/segment-349.md
+    sha256: 9d42fa31a8b8e3df02fa7c2acd6a30b002671047511a337b6ac15ac120cc88a0
+  - path: notes/segment-414.md
+    sha256: 886402924e4671aa64cc1fe563e6955fd15388cf3621d8dfb2e7b3f4bd734084
+  - path: notes/segment-012.md
+    sha256: 6022a5d980ad74c7c2efc9d75ecf2c50ceafe575dd71b2e71ec1621ef98090f8
+    anchor: 章级事实与写法
+- id: PATTERN-009
+  title: 让公共见证既能聚拢行动也能传递恐惧
+  status: ready
+  scope: 第240-254章、第1669-1673章、第1904-1977章
+  core_promise: 隐秘守护走向公众视野时，公共传播渠道既是凝聚协作的纽带，也是敌我争夺恐慌的真实战场
+  stimulus_object: 初次直面超凡危机的普通民众、避难家庭与兼顾战线和人心的守护者
+  viewing_position: 在直播公开画面、避难所家庭逃生视角与镜头拍不到的重伤实情之间交叉对照
+  psychological_progression: 隐秘揭开的震撼与安心→敌方借直播放大破口引发恐慌→民众见强者尽力后主动互助及守方反设伏的提气
+  return_attachment: 把抽象众生落实到具体门户预案、逃难母子与主动迈出避难所的普通人选择上
+  problem: 公开超凡战局时常把民众写成只会刷屏喊口号的背景板，忽视信息公开的恐慌反噬
+  mechanism: 为同一公共渠道同时设计可信疏导动作与破口恐慌反噬，再由基层行动者与战术诱敌重夺渠道主动权
+  prerequisites:
+  - 明确普通人赖以判断的证据来源、镜头盲区与地面疏散承接上限
+  - 公开画面不能替代一对一安抚与基层实际救援执行
+  payoff: 兼具暗夜守城终见天日的公共荣光与信息心理战的真实质感
+  failure_modes:
+  - 仅靠整齐弹幕赞叹充当公共视角，无具体民众行动与代价
+  - 反派放着公开传播渠道不用，使公共见证沦为单向庆功宴
+  forbidden_elements:
+  - 克系神战全国直播弹幕、胡嘉入梦曲解梦魇
+  - 像素避难所春联图案、北滨避难所破口与祖阵诱混沌入局
+  - 原作专名、城市地名与台词
+  evidence:
+  - path: notes/segment-397.md
+    sha256: e43d0a3b7622266cda59b8dee66f7c882abab07bbafeb73d6a12e8370ad6d4ae
+  - path: notes/segment-399.md
+    sha256: 416c08365561b5565556e2e2ede5f74ee0b0b4fbc90d8d047999a85a44fface3
+  - path: notes/segment-401.md
+    sha256: 5c329cbbfd356482fff5779597f9b7ac1020f4e25972e8d63c6dc12fbe3b6414
+  - path: notes/segment-403.md
+    sha256: d26f84b784a60779cb54261a527cd2459aba27d1b88677d7516faad7b605d999
+  - path: notes/segment-407.md
+    sha256: eb7499216490331d271b9b9e2cb62918e3ba6846a04a0940c688548804ec1ca0
+  - path: notes/segment-411.md
+    sha256: cf15890ca2b9d7c4b2c747b9239651389cdf07b1ff93c998b354ca4988bbb23d
+- id: PATTERN-010
+  title: 保留兑现代价，再提前布置有限补偿
+  status: ready
+  scope: 第880-889章、第1502-1506章、第1598-1604章、第1962-2001章
+  core_promise: 高代价底牌必须当场真付账并改变战局，后续仅能通过第三方提前保存的独立资源获得有边界补偿
+  stimulus_object: 为争一线生机主动承受折寿、失忆、废旧身或限剑代价的行动者
+  viewing_position: 读者先核实代价已真实发作且无法原路撤回，再见证另一条预先铺设的保管链归还有限结果
+  psychological_progression: 掀底牌时的决绝→代价当场生效（白发、失忆、提前退场）的刺痛→借外部独立样本补回关键环时的信服释然
+  return_attachment: 补偿来自同伴或盟友提前留存的后手而非系统免费回档，使代价与情谊同时保值
+  problem: 长篇后期动辄燃烧寿命或记忆却转头无损复原，导致一切代价承诺彻底破产
+  mechanism: 将即时战果、不可逆原损与第三方预存的有限补偿拆成三本独立账目分开结算，保留部分永久损失作信用锚点
+  prerequisites:
+  - 补偿载体在早中段已承担过独立叙事功能，保管人有明确触发条件
+  - 把短暂具现、恢复记忆与真实重逢严格区分，不搞一键全员复活
+  payoff: 既守住规则硬约束与悲剧分量，又交付严丝合缝的跨卷伏笔回收
+  failure_modes:
+  - 补偿道具仅在需要恢复那章凭空出现
+  - 死亡、折寿与失忆统一无损复位，抹平前文全部牺牲
+  forbidden_elements:
+  - 王之星币七分钟具现与抹忆、宿命和尚既定之果与外部记忆样本
+  - 王面时间回溯折寿白发、鸿蒙灵胎换身与沧南魂魄育身链
+  - 原作专名、器物名称与原句表达
+  evidence:
+  - path: notes/segment-189.md
+    sha256: 1428d35beba8f9fd6e13643e1be87ffb9a6cd93c2d1408b1c364804d28cead8c
+  - path: notes/segment-315.md
+    sha256: f497d41506982219161af35560f05448606438dc9b0c829bca02cfe051f77354
+  - path: notes/segment-335.md
+    sha256: c1a2e8a677fd16a45c1d5ef7dbcf405e01d4367e6b3947467767466a6003c63d
+  - path: notes/segment-408.md
+    sha256: c227df838950d3f3d23d3171dee8599f982a0fd31c3855129fbd870a6d2b556f
+  - path: notes/segment-415.md
+    sha256: 881613d092b873b0d8fa5ee9ebbfe84db4ec1c06fe49d00b837f4677c3e4b419
+  - path: notes/segment-010.md
+    sha256: e996251cac72d43085e91651021d373e9b5c50b9d39c01ef93b792a1b72dbecf
+    anchor: 复核补记

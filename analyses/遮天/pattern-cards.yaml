@@ -1,0 +1,303 @@
+schema_version: 1
+source:
+  fingerprint: "sha256:02c930de1e948c06e4225dea5b6b7d5f7404c00f77f81ef818e3460a531fa908"
+  scope: "用户确认全文逐段拆，含附文的来源类型核对。"
+  coverage: full
+cards:
+  - id: PATTERN-001
+    title: 援手要能换手
+    status: ready
+    scope: "第35–1626章（segment-011 至 segment-556）"
+    core_promise: 看昔日需他人护道续命的弱者长成引路人，并把独立出战权交还后辈。
+    stimulus_object: 门槛不公、断路绝境与前人耗损自身筹码替弱者争得的一线资格。
+    viewing_position: 先亲历前人代付代价，成长后退居托底位目送后辈独立应战。
+    psychological_progression: 受惠亏欠→砥砺承责→主动传火→放手成全后辈尊严。
+    return_attachment: 借跨代复现替弱者留位置的动作确认传承纽带，而不绑定盲从义务。
+    problem: 老辈无限救场或主角包办一切，导致配角与后辈沦为无行动力的背景板。
+    mechanism: 先让前人为受限主角付出可计量的具体代价开门，主角长成后再向新人传火，并在危机中把不可替代的迎战权交还已长成的后辈。
+    prerequisites:
+      - 首次援手付出的代价具体可核验
+      - 受助者修成区别于前人的独立能力
+      - 后辈拥有属于自己的守护目标与荣誉理由
+    payoff: 读者既获得跨卷因果回响，又亲眼验证传承链条长出了新一代脊梁。
+    failure_modes:
+      - 师长每次都在最后一刻赶来清场剥夺弟子决断
+      - 将施恩写成终身道德绑架式的单向依附
+      - 后辈只是主角招式与性格的低配复刻
+    forbidden_elements:
+      - 灵墟洞天玉牌与荒古圣体四极道图专名
+      - 神王九朵心血与神之序曲续路桥段
+      - 幼年圣体杨熙代师迎战霸王的具体情节与原句
+    evidence:
+      - path: notes/segment-011.md
+        sha256: "502a6cb05092ebd21920b8130e1a87557fbfc682f028be4b7da98cb16360c2dc"
+        anchor: "结构与设定"
+      - path: notes/segment-142.md
+        sha256: "fee1f242cc958e16770c601abb6fba063f2a49bb0fbba41c98c1dadf40711625"
+        anchor: "结构与设定"
+      - path: notes/segment-456.md
+        sha256: "5cb873804c591298c26ea08ef92e85aaa1f36bad0b2fca6d76fa0b133477ee1b"
+        anchor: "结构与设定"
+      - path: notes/segment-556.md
+        sha256: "f08e4473c3ff7480c8be7baccd58938c0cf41a54a308fda9d94234ff3be0c3f6"
+        anchor: "结构与设定"
+
+  - id: PATTERN-002
+    title: 给一个长线愿望两种期限
+    status: ready
+    scope: "第72–1797章（segment-022 至 segment-614）"
+    core_promise: 跨界伟力与凡人自然寿限正面碰撞，检验强者究竟能否赶上故人的一生。
+    stimulus_object: 远方亲人自然流逝的寿命与主角不断逼近却无法跳步的归途。
+    viewing_position: 随主角一路攒够返乡把握推开家门，再由留守第三方平静告知时间差额。
+    psychological_progression: 早年立愿→筹备笃定→抵门情怯→闻讯迟到失重→致谢留守者并护持生者。
+    return_attachment: 承认已错过的年岁不可追回，向代为照料者道谢并将留药封源落到尚存故人身上。
+    problem: 长篇修行跨度漫长，若故乡亲友永远静止等待主角归来，时间与离别便失去真实重量。
+    mechanism: 把长线愿望拆成随实力推进的空间抵达条件与按自然寿命倒数的对象存活期限两只钟，在成功抵达一刻揭晓时间差，并赋予留守者独立人生。
+    prerequisites:
+      - 长线愿望在早期日常场景中具体立下
+      - 留守故人拥有合乎常理的生老与独立生活权利
+      - 迟到之后仍留有主角可执行的善后与移情护持动作
+    payoff: 在空间达成与时间错位的张力中产出深沉人生悲欣感，支撑后续护人动机。
+    failure_modes:
+      - 每次迟到都靠奇药强行逆转生死抹平代价
+      - 把留守亲友写成没有自身生活轨迹的静态计时器
+      - 所有等待线一律写死导致读者预期麻木
+    forbidden_elements:
+      - 清风镇祖孙让饭与五色祭坛返地球专名
+      - 许琼等两年后成家并接父母同住十年的具体设定
+      - 父母早逝三年及涂天只留半年伴孙的原桥段
+    evidence:
+      - path: notes/segment-022.md
+        sha256: "6d5594c0fc48aebd4703b3d668bc23f73048a5808d98d54a0ac50b7c7ef3929d"
+        anchor: "结构与设定"
+      - path: notes/segment-325.md
+        sha256: "b118e9b32742d041482193f9d1cc761d39c7c7aab95c273f561d2fa9b0640f18"
+        anchor: "结构与设定"
+      - path: notes/segment-326.md
+        sha256: "b307d570f3f46d9a634bb6dbfb1d6741c4ccea8ade0946453ac428aa5a73d7fe"
+        anchor: "结构与设定"
+      - path: notes/segment-614.md
+        sha256: "8f75785c3712909d6bc9d8413d93a17bc958689c6d76c0161b5a7af6027c89fa"
+        anchor: "结构与设定"
+
+  - id: PATTERN-003
+    title: 一件证物，一次只能回答一个问题
+    status: ready
+    scope: "第124–1822章（segment-040 至 segment-623）"
+    core_promise: 让当事人在生死求存中亲手把古史传闻逐层核验为可行动的事实。
+    stimulus_object: 承载跨卷谜团的核心遗物、古殿残痕或前人道影。
+    viewing_position: 受限于主角当前站位与能力，每次只触及证物的一个可验证切面。
+    psychological_progression: 传说分歧→局部验真脱困→排除旧误判→终局重访完成问题升维。
+    return_attachment: 每次局部核验均转化为当下走哪扇门活命或下一步修补何处的具体行动。
+    problem: 宏大古史设定在开篇易写成全知说明书泄底，或空抛专名悬置到结局毫无阶段推进。
+    mechanism: 先借传闻列出竞争性解释，主角每次接触证物只凭物理痕迹回答一个足够支持当前脱困的问题并排除一项误读，待实力匹配后再揭示深层用途。
+    prerequisites:
+      - 核心证物具备跨阶段重现的物理连续性
+      - 每次局部确定性都能直接改变人物当场选择
+      - 允许第一批见证者基于有限信息得出合理误判
+    payoff: 兼得阶段性求真解谜满足感与跨越全书伏笔回收的纵深感。
+    failure_modes:
+      - 借全知长者之口一次性讲清全部古史底牌
+      - 证物反复出场却没有带来新排除项或新行动空间
+    forbidden_elements:
+      - 九龙拉棺内棺补仙域小世界的专有设定
+      - 青铜仙殿血字与妖皇墓银龙化血桥段
+      - 无始钟魂与奇异世界对峙的原作专名
+    evidence:
+      - path: notes/segment-040.md
+        sha256: "2a5b9e7d8760804c146406dd2008e5ff1189aa0a04668d7f0fe6884cb3430a76"
+        anchor: "结构与设定"
+      - path: notes/segment-041.md
+        sha256: "20f3a111b07ab3db4f87646569389c9ebce905bd5a2a0714ebcc952928fd7e6b"
+        anchor: "结构与设定"
+      - path: notes/segment-479.md
+        sha256: "724aabf86de12d256f6adfbab0b5f4f8fdbd9dfa0dee5c2aeb8a6a5445c57863"
+        anchor: "结构与设定"
+      - path: notes/segment-623.md
+        sha256: "e58ce54bf79b8a739911a3911bf1280bcd0326eca7221874ff2d05081d089ad2"
+        anchor: "结构与设定"
+
+  - id: PATTERN-004
+    title: 让错误解释也能准确预测下一声响
+    status: ready
+    scope: "第92–145章（segment-028 至 segment-048）"
+    core_promise: 读者手握内外双重视角优势，看专业行家凭自身经验一步步把反杀送上门。
+    stimulus_object: 封闭屏障内外共享却可作相反解读的声、光、气味或异象信号。
+    viewing_position: 读者内外全知切换，屏障外对手处于经验丰富却缺失内部核心变量的位置。
+    psychological_progression: 绝境被困→暗中反炼资源→旁观外敌凭经验自我报喜→开盖一刻反转兑现。
+    return_attachment: 在不可推迟的开盖检验点一次性结算主角进阶与施害者自食其果。
+    problem: 绝境破关或反杀若只写主角单线苦修，过程缺乏外部倒计时与认知碰撞张力。
+    mechanism: 用屏障隔开主角与资深对手，让主角在内部吸收资源引发的外部物理迹象恰好契合对手专业经验中的成功征兆，直至固定检验时刻揭晓真相。
+    prerequisites:
+      - 错判者拥有合理的专业经验可依而非强行降智
+      - 内外传导的物理信号具备严密的双重解释空间
+      - 存在不可拖延的开盖或揭幕对账时刻
+    payoff: 将枯燥的蓄力过程转化为层层加码的戏剧反讽与揭幕爽感。
+    failure_modes:
+      - 外部对手毫无专业依据地盲目自大
+      - 双关拉扯过长却迟迟不进入开盖检验消耗耐心
+    forbidden_elements:
+      - 韩长老青铜药鼎封炼活人药引桥段
+      - 九叶凤凰神草药香内敛与苦海海响的原作比喻组合
+    evidence:
+      - path: notes/segment-028.md
+        sha256: "0e8fdcfe7fd80e9a1f2bcc6c2022a9983c457094977aaa98cde4a6dee5a52afb"
+        anchor: "结构与设定"
+      - path: notes/segment-029.md
+        sha256: "cfd8095e40ac096d520dff06c6f899ffb66dd03045db1eef10030b940099de34"
+        anchor: "结构与设定"
+      - path: notes/segment-048.md
+        sha256: "e063ba871b04c599b9f8ab8d8ad619b60607722b73a2a48c931bc499329c8c8d"
+        anchor: "结构与设定"
+
+  - id: PATTERN-005
+    title: 把通关写成一组别人也能用的条件
+    status: ready
+    scope: "第632–1822章（segment-222 至 segment-623）"
+    core_promise: 主角的绝顶能力转化为同伴与老弱也能踩着通过的公共路径，让群像同行可核验。
+    stimulus_object: 单人武力无法同时兼顾全员生还的复合杀阵、撤退走廊或跨界双门。
+    viewing_position: 由主角探路定标切向全队分工接力、簇拥无战力老者过关的全景视角。
+    psychological_progression: 主角涉险试步→输出可复用路径→同伴守阵断后→全员按分工共渡关口。
+    return_attachment: 将通关结果倒推归功于每个承担具体节点的同伴，保留老弱成员的在场尊严。
+    problem: 长篇后期主角战力独大，容易使配角与旧部在决战中沦为毫无因果作用的累赘。
+    mechanism: 把通关条件拆成空间或时间上互斥的多道环节（勘路画图、密道领撤、外围护法、分镇两界断点），让不同能力层级的同伴各解决一个真实难处。
+    prerequisites:
+      - 关卡规则限制单人无法包办全部空间或时间节点
+      - 队伍成员的能力或知情差异恰好对应具体难处
+      - 被护送的老弱角色具有前期积累的情感与历史分量
+    payoff: 团队胜利因果严密，实现“不丢下衰老旧部”的群像兑现。
+    failure_modes:
+      - 为凑分工强行削弱主角常识或制造伪障碍
+      - 决战临时塞入无前史铺垫的名字凑数领功
+    forbidden_elements:
+      - 源天纹绘秦岭八条生路与姬家撤退路线
+      - 神魔岭三十年护阵与天庭墓园神源老兵过仙门桥段
+    evidence:
+      - path: notes/segment-222.md
+        sha256: "c6d29b826cdfb58c2ec2fce362cf4044156bf121e4b3b933f51bad0766bacc30"
+        anchor: "结构与设定"
+      - path: notes/segment-227.md
+        sha256: "af6707e4a1e9d27660d3393cf6184a27246555e7f57afc82b40f09f3473db5bb"
+        anchor: "结构与设定"
+      - path: notes/segment-500.md
+        sha256: "26a1a154ce5015a7e66807c5365c3b7a42c8e379ffbd37373d71c2ef75aa605b"
+        anchor: "结构与设定"
+      - path: notes/segment-501.md
+        sha256: "83898d2735f2c0c2c49d17eebbc9a4e49097e2efcb3e4ae3d77ec8bfca70bbdf"
+        anchor: "结构与设定"
+      - path: notes/segment-623.md
+        sha256: "e58ce54bf79b8a739911a3911bf1280bcd0326eca7221874ff2d05081d089ad2"
+        anchor: "结构与设定"
+
+  - id: PATTERN-006
+    title: 让被保护的人亲自报一次价
+    status: ready
+    scope: "第130–1571章（segment-043 至 segment-538）"
+    core_promise: 守护关系须经受被保护者独立意志的检验，保留其亲自偿情与说不的权利。
+    stimulus_object: 同一笔救命债或庇护安排中，家族/强者代开的价码与当事人真实意愿的冲突。
+    viewing_position: 并置上位集团的功利结算/强制保护与当事人私下行动或当面质问。
+    psychological_progression: 受困受护→看清上位者算计→亲自报出偿情条件或拒斥控制→建立对等关系。
+    return_attachment: 借当事人自主破例相助或保护者闻怨停手，划定有尊严的关系边界。
+    problem: 被保护角色极易沦为世家交易筹码或对主角唯命是从的依附性花瓶。
+    mechanism: 让权力方与被保护者本人对同一桩救援开出截然不同的结算方式，赋予被保护者用独家筹码偿情或当面拒绝越界安排的行动权。
+    prerequisites:
+      - 被保护者握有至少一项可自主支配的情报、技艺或表态权
+      - 家族/组织利益与当事人个人情义存在明确分歧
+    payoff: 剥离家法算计与个人真情，塑造出有棱角、可对等对话的同行关系。
+    failure_modes:
+      - 角色口头宣称独立却从无违逆上位安排的实际行动
+      - 主角强行越界控制他人后作者强行让对方感恩认同
+    forbidden_elements:
+      - 姬紫月私授大虚空术与姬家追索桥段
+      - 伊轻舞元神植印质问与北斗强迁凡民停手情节
+    evidence:
+      - path: notes/segment-043.md
+        sha256: "7ce8cae7456afdeebea7667be1c12759646f0e2d4e587ec7c90e618d443c6b6e"
+        anchor: "结构与设定"
+      - path: notes/segment-051.md
+        sha256: "8058b931b81dbcfabbd9e115f8e98f23a3f4cf14754638c673b2b301f89e14d9"
+        anchor: "结构与设定"
+      - path: notes/segment-238.md
+        sha256: "c9948a856cb254376b25899b01b712e5091f69810890e906ac87359c8c466484"
+        anchor: "结构与设定"
+      - path: notes/segment-253.md
+        sha256: "22e0651b26d935607b287da7ec29deb083e8ed167c258c4e2eecc17d194b580e"
+        anchor: "结构与设定"
+      - path: notes/segment-538.md
+        sha256: "de3ff8b3478448abf9b95b6f962c0147da274ab82aa49fd9d5f7ece90cc5a736"
+        anchor: "结构与设定"
+
+  - id: PATTERN-007
+    title: 挽回一人以前，先写清究竟留下了什么
+    status: ready
+    scope: "第168–1822章（segment-056 至 segment-623）"
+    core_promise: 即便在长生世界，沉眠可醒、半躯可养与真死难回依然边界分明。
+    stimulus_object: 离别或大战后留下的不同等级生命遗存（旧衣、冰封活人、半躯灵识、孤血、相似后人）。
+    viewing_position: 见证者逐一核验遗存物实况，在漫长岁月中接受不同档位给出的生还或永别结果。
+    psychological_progression: 噩耗惊疑→勘验遗存定档→岁月温养等待→可救者重逢、孤血消散与新缘另立。
+    return_attachment: 严格按前置遗存状态兑现重逢或送别，不以主角无敌涂抹已发生的死亡损失。
+    problem: 长篇后期战力登顶后若随意复活亡者，会彻底摧毁前文牺牲场景的真实感与催泪信用。
+    mechanism: 在战损发生时预先写清遗存物的物理与神识状态档位，结局仅允许存有活体或灵识半躯者复出，仅留孤血或散念者如期消散，相似后人按独立个体建立新关系。
+    prerequisites:
+      - 角色退场时其遗存状态已有明确可查的文本交待
+      - 至少保留一桩任凭主角登顶也无法挽回的真死缺口
+      - 相似后人与故人之间做过明确的灵魂/身份区分
+    payoff: 让幸存重逢具备扎实说服力，同时守住悲剧人物谢幕的千钧重量。
+    failure_modes:
+      - 结局临时吃书强行让形神俱灭者满血复活
+      - 把长相相似的后人直接抹除独立人格当成亡者替身
+    forbidden_elements:
+      - 火域衣冠冢、涂飞玄冰封存与三座神源古庙设定
+      - 姜太虚姬子半躯出源、盖九幽一滴血消散与寇晓晓仙玲珑桥段
+    evidence:
+      - path: notes/segment-056.md
+        sha256: "cdbfef377dd711779e6cde7e305970001f13e347c02edbcf9d990415fbfec619"
+        anchor: "结构与设定"
+      - path: notes/segment-519.md
+        sha256: "46a87e851c7e19ee33ecdc5a48ce4da55a794d3d4c71d8c2c02c473249f3c96e"
+        anchor: "结构与设定"
+      - path: notes/segment-615.md
+        sha256: "371a349416f5f07564ac99963b2c950e71cf5ddf6eb984f106816840d7d82e69"
+        anchor: "结构与设定"
+      - path: notes/segment-620.md
+        sha256: "5df1ae708f8607fd0702c60903b835df049a83596b8fce5745c008edd97dc605"
+        anchor: "结构与设定"
+      - path: notes/segment-623.md
+        sha256: "e58ce54bf79b8a739911a3911bf1280bcd0326eca7221874ff2d05081d089ad2"
+        anchor: "结构与设定"
+
+  - id: PATTERN-008
+    title: 给壮举留一个不肯被抵销的小场面
+    status: ready
+    scope: "第158–1606章（segment-053 至 segment-550）"
+    core_promise: 宏大公共胜利不能冲抵具体故人的私人缺席，给盛世留一处安静的人间疼痛。
+    stimulus_object: 公共大捷后主角前去履约归还的旧物，与故人早已立起的安静孤坟。
+    viewing_position: 镜头从万族瞩目的盛大谈判场骤然收窄至仅一人守夜的荒野墓前。
+    psychological_progression: 公共博弈获胜→携信物欣然寻访→猝见孤坟失语→撤去神通静守一夜至天明。
+    return_attachment: 不造新敌泄愤转移视线，只以一夜静默守墓承认公共功业代签不了私人遗憾。
+    problem: 大高潮获胜后若只剩喧嚣庆功或立刻跳出更强反派，叙事会失去情绪纵深与呼吸感。
+    mechanism: 在主角赢得全局性壮举后，紧接安排其去兑现一桩微末时的私人诺言或归还借物，却撞见曾在低谷关心他的故人已抱憾离世，用极简留白守夜收束。
+    prerequisites:
+      - 逝者生前有过独立鲜活的选择与一句令人记住的叮嘱
+      - 公共大胜与私人失去分属两条独立因果账本
+      - 墓前场景主动克制打斗与口号，保留安静留白
+    payoff: 以极小篇幅在宏大史诗中锚定深沉苍凉的人情质感，令读者久久难忘。
+    failure_modes:
+      - 临时编造无前史铺垫的工具人惨死强行煽情
+      - 把墓前哀思立刻滑向喊口号灭门报仇的常规爽点
+    forbidden_elements:
+      - 万族大会后归还妖族圣壳与秦瑶孤坟守夜桥段
+      - 火域前临别叮嘱的原句表达
+    evidence:
+      - path: notes/segment-053.md
+        sha256: "2535eb3b6e63457aa0ea59f2f9e18fc90d47050d0867ea7b93f45a0278795e86"
+        anchor: "结构与设定"
+      - path: notes/segment-290.md
+        sha256: "f4aa35599fad5fbcd20dbc1f0c64c01acd6d2e94965cdce9e111f1fcb41cdf3a"
+        anchor: "结构与设定"
+      - path: notes/segment-291.md
+        sha256: "915669dbc089611d2e3c17c5f9f3fd121218312cd1a01a67c34b6c49b14d1fda"
+        anchor: "结构与设定"
+      - path: notes/segment-550.md
+        sha256: "d90a9e6454934af26041f8d3f73f45cc48734913e84fc50939b6eba6cab75f27"
+        anchor: "结构与设定"
