@@ -1,0 +1,86 @@
+[
+  {
+    "id": "P01",
+    "unit_id": 1,
+    "volume": 1,
+    "label": "第一卷第1章 牢狱之灾：现代警校穿越开篇与轻喜吐槽画风",
+    "line_start": 9,
+    "line_end": 190,
+    "char_start": 163,
+    "char_end": 3163,
+    "non_whitespace_chars": 2456,
+    "role": "lens_preread_only"
+  },
+  {
+    "id": "P02",
+    "unit_id": 3,
+    "volume": 1,
+    "label": "第一卷第3章 仙侠世界一样能推理：税银案卡壳与司天监/打更人体系初露",
+    "line_start": 349,
+    "line_end": 550,
+    "char_start": 6095,
+    "char_end": 9818,
+    "non_whitespace_chars": 3119,
+    "role": "lens_preread_only"
+  },
+  {
+    "id": "P03",
+    "unit_id": 118,
+    "volume": 1,
+    "label": "第一卷第117章 桑泊底下的封印物：一日破案口碑跃迁与五百年前武宗篡位大坑",
+    "line_start": 21055,
+    "line_end": 21282,
+    "char_start": 381177,
+    "char_end": 385669,
+    "non_whitespace_chars": 3810,
+    "role": "lens_preread_only"
+  },
+  {
+    "id": "P04",
+    "unit_id": 392,
+    "volume": 2,
+    "label": "第二卷第147章 回京：王妃轻喜日常反差与地书碎片互动",
+    "line_start": 92431,
+    "line_end": 92944,
+    "char_start": 1741985,
+    "char_end": 1751925,
+    "non_whitespace_chars": 8400,
+    "role": "lens_preread_only"
+  },
+  {
+    "id": "P05",
+    "unit_id": 489,
+    "volume": 2,
+    "label": "第二卷第241章 魏渊的往事：楚州案剥官、魏渊殉国后许七安玉阳关振军心",
+    "line_start": 121962,
+    "line_end": 122621,
+    "char_start": 2319787,
+    "char_end": 2331326,
+    "non_whitespace_chars": 9561,
+    "role": "lens_preread_only"
+  },
+  {
+    "id": "P06",
+    "unit_id": 947,
+    "volume": 5,
+    "label": "第五卷第113章 监正的身份：多体系超凡混战（神殊/佛陀/孙玄机傀儡）",
+    "line_start": 264622,
+    "line_end": 264903,
+    "char_start": 4646830,
+    "char_end": 4651770,
+    "non_whitespace_chars": 4096,
+    "role": "lens_preread_only"
+  },
+  {
+    "id": "P07",
+    "unit_id": 955,
+    "volume": 5,
+    "label": "第五卷第121章 绝世武神：监正清光融不灭符文登顶武神、大劫定后回归勾栏听曲",
+    "line_start": 267036,
+    "line_end": 267835,
+    "char_start": 4688704,
+    "char_end": 4700788,
+    "non_whitespace_chars": 9686,
+    "role": "lens_preread_only"
+  }
+]

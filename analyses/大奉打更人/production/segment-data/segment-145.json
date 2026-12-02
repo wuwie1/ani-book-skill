@@ -1,0 +1,59 @@
+{
+  "segment_id": "segment-145",
+  "index": 145,
+  "batch_id": "A15",
+  "claim_id": "CLAIM-0145",
+  "meta": {
+    "segment_id": "segment-145",
+    "index": 145,
+    "batch_id": "A15",
+    "volumes": [
+      2
+    ],
+    "unit_start": 391,
+    "unit_end": 391,
+    "unit_count": 1,
+    "narrative_units": 0,
+    "chapter_start": null,
+    "chapter_end": null,
+    "line_start": 91719,
+    "line_end": 92430,
+    "char_start": 1734616,
+    "char_end": 1741985,
+    "non_whitespace_chars": 5235,
+    "titles": [
+      "百盟感谢章"
+    ]
+  },
+  "analysis": {
+    "chapters": [],
+    "character_updates": [],
+    "characters": [],
+    "claim": {
+      "confidence": "high",
+      "kind": "fact",
+      "scope_boundary": "仅依据 segment-145 原文（L91719-92430）的作者单章内容，不包含任何正文叙事文本。",
+      "short_evidence": [
+        "百盟感谢章: 第一次百盟/112位盟主",
+        "追到现在140万",
+        "姐姐和妖二代老读者",
+        "众筹单章404申诉数月",
+        "今天可能没有下一章"
+      ],
+      "statement": "本段为作者在《大奉打更人》连载至140万字时发布的「百盟感谢章」，逐一答谢112位盟主并回顾前作读者群与众筹单章审核经历，未推进小说正文。"
+    },
+    "dimensions": [
+      "作者单章",
+      "读者社群与市场信号"
+    ],
+    "headline": "百盟感谢单章：连载140万字百盟节点与核心读者生态自述",
+    "lens_case_and_breakthrough": "本段未移动",
+    "lens_comedy_persona_and_chivalry": "本段未移动",
+    "lens_rank_artifacts_and_chessboard": "本段未移动",
+    "lens_volume_shift_and_foreshadowing": "剧情伏笔与卷级转向本段未移动；本段集中体现作者创作自述信号：连载至约140万字首次收获百盟（文中实列112位盟主及两个白银盟），提及前作《姐姐》《妖二代》老读者与「海鲜商人」书友群生态、众筹白银盟单章曾被屏蔽数月并经反复申诉方得解封，以及因熬夜撰写五千字感谢章导致当晚可能缺更一章的创作节奏信号。",
+    "open_questions": [],
+    "segment_id": "segment-145",
+    "source_notes": "本段无正文章节（待覆盖列表为空），全文为作者单章「百盟感谢章」（L91719-92430），属副文本感谢与创作自述，故 chapters、characters、character_updates 均留空。文中提及「小母马力压角色榜」「裱裱」「秦宝宝」「二手逼王杨千幻」等均系读者对角色打榜或ID调侃，非正文章节剧情。",
+    "style_and_market_signals": "作者以轻松调侃、网感极强的口吻（「海鲜商人」「水群」「车技」「奥利给」）逐一点评112位盟主，强化高黏性读者社群氛围；文中直接反映书友为角色（「小母马」「裱裱」）打榜白银盟的消费热度和「数万人正版追更」「140万字节点百盟」的强劲市场表现。"
+  }
+}

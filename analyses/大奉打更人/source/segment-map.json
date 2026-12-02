@@ -1,0 +1,8876 @@
+[
+  {
+    "segment_id": "segment-001",
+    "index": 1,
+    "batch_id": "A01",
+    "volumes": [
+      1
+    ],
+    "unit_start": 0,
+    "unit_end": 4,
+    "unit_count": 5,
+    "narrative_units": 4,
+    "chapter_start": 1,
+    "chapter_end": 4,
+    "line_start": 1,
+    "line_end": 694,
+    "char_start": 0,
+    "char_end": 12261,
+    "non_whitespace_chars": 10203,
+    "titles": [
+      "前置声明与书名",
+      "第一章 牢狱之灾",
+      "第二章 妖物作祟",
+      "第三章 仙侠世界一样能推理",
+      "第四章 是时候表演真正的技术了"
+    ]
+  },
+  {
+    "segment_id": "segment-002",
+    "index": 2,
+    "batch_id": "A01",
+    "volumes": [
+      1
+    ],
+    "unit_start": 5,
+    "unit_end": 8,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 5,
+    "chapter_end": 8,
+    "line_start": 695,
+    "line_end": 1346,
+    "char_start": 12261,
+    "char_end": 24242,
+    "non_whitespace_chars": 10033,
+    "titles": [
+      "第五章 解开谜题",
+      "第六章 懵逼的二叔",
+      "第七章 这个妹妹好漂亮",
+      "第八章 妹子，你偷看为兄做啥"
+    ]
+  },
+  {
+    "segment_id": "segment-003",
+    "index": 3,
+    "batch_id": "A01",
+    "volumes": [
+      1
+    ],
+    "unit_start": 9,
+    "unit_end": 12,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 9,
+    "chapter_end": 12,
+    "line_start": 1347,
+    "line_end": 2076,
+    "char_start": 24242,
+    "char_end": 36751,
+    "non_whitespace_chars": 10327,
+    "titles": [
+      "第九章 暴走的婶婶",
+      "第十章 县衙命案",
+      "第十一章 摸鱼",
+      "第十二章 一顿操作猛如虎"
+    ]
+  },
+  {
+    "segment_id": "segment-004",
+    "index": 4,
+    "batch_id": "A01",
+    "volumes": [
+      1
+    ],
+    "unit_start": 13,
+    "unit_end": 16,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 13,
+    "chapter_end": 16,
+    "line_start": 2077,
+    "line_end": 2650,
+    "char_start": 36751,
+    "char_end": 47912,
+    "non_whitespace_chars": 9447,
+    "titles": [
+      "第十三章 审问",
+      "第十四章 心理博弈",
+      "第十五章 古往今来人类不变的劣根",
+      "第十六章 许七安的日记"
+    ]
+  },
+  {
+    "segment_id": "segment-005",
+    "index": 5,
+    "batch_id": "A01",
+    "volumes": [
+      1
+    ],
+    "unit_start": 17,
+    "unit_end": 20,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 17,
+    "chapter_end": 20,
+    "line_start": 2651,
+    "line_end": 3332,
+    "char_start": 47912,
+    "char_end": 60254,
+    "non_whitespace_chars": 10304,
+    "titles": [
+      "第十七章 日常怼婶婶",
+      "第十八章 带着妹子逛街去",
+      "第十九章 送行诗",
+      "第二十章 半阙七律惊大儒"
+    ]
+  },
+  {
+    "segment_id": "segment-006",
+    "index": 6,
+    "batch_id": "A01",
+    "volumes": [
+      1
+    ],
+    "unit_start": 21,
+    "unit_end": 24,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 21,
+    "chapter_end": 24,
+    "line_start": 3333,
+    "line_end": 4010,
+    "char_start": 60254,
+    "char_end": 72486,
+    "non_whitespace_chars": 10206,
+    "titles": [
+      "第二十一章 自古恶霸多嚣张",
+      "第二十二章 教公子一个道理",
+      "第二十三章 刑部缉拿人犯",
+      "第二十四章 蓝皮书"
+    ]
+  },
+  {
+    "segment_id": "segment-007",
+    "index": 7,
+    "batch_id": "A01",
+    "volumes": [
+      1
+    ],
+    "unit_start": 25,
+    "unit_end": 28,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 25,
+    "chapter_end": 28,
+    "line_start": 4011,
+    "line_end": 4622,
+    "char_start": 72486,
+    "char_end": 83160,
+    "non_whitespace_chars": 8846,
+    "titles": [
+      "第二十五章 救兵",
+      "第二十六章 德行",
+      "第二十七章 提人（第一更）",
+      "第二十八章 拍死我这只蝼蚁（第二更）"
+    ]
+  },
+  {
+    "segment_id": "segment-008",
+    "index": 8,
+    "batch_id": "A01",
+    "volumes": [
+      1
+    ],
+    "unit_start": 29,
+    "unit_end": 32,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 29,
+    "chapter_end": 32,
+    "line_start": 4623,
+    "line_end": 5248,
+    "char_start": 83160,
+    "char_end": 94868,
+    "non_whitespace_chars": 9839,
+    "titles": [
+      "第二十九章 辞旧，大哥待你不薄（为盟主李佩云加更）",
+      "第三十章 化学课",
+      "第三十一章 这不是薅羊毛，这是等价交换",
+      "第三十二章"
+    ]
+  },
+  {
+    "segment_id": "segment-009",
+    "index": 9,
+    "batch_id": "A01",
+    "volumes": [
+      1
+    ],
+    "unit_start": 33,
+    "unit_end": 36,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 33,
+    "chapter_end": 36,
+    "line_start": 5249,
+    "line_end": 5916,
+    "char_start": 94868,
+    "char_end": 107846,
+    "non_whitespace_chars": 10982,
+    "titles": [
+      "第三十三章 我站在，烈烈风中",
+      "第三十四章 许玲月：这辈子要好好报答大哥",
+      "第三十五章 书房议事",
+      "第三十六章 捣蛋鬼"
+    ]
+  },
+  {
+    "segment_id": "segment-010",
+    "index": 10,
+    "batch_id": "A01",
+    "volumes": [
+      1
+    ],
+    "unit_start": 37,
+    "unit_end": 40,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 37,
+    "chapter_end": 40,
+    "line_start": 5917,
+    "line_end": 6546,
+    "char_start": 107846,
+    "char_end": 119526,
+    "non_whitespace_chars": 9798,
+    "titles": [
+      "第三十七章 劝学",
+      "第三十八章 诗成",
+      "第三十九章 那许平志不当人子",
+      "第四十章 争斗"
+    ]
+  },
+  {
+    "segment_id": "segment-011",
+    "index": 11,
+    "batch_id": "A02",
+    "volumes": [
+      1
+    ],
+    "unit_start": 41,
+    "unit_end": 44,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 41,
+    "chapter_end": 44,
+    "line_start": 6547,
+    "line_end": 7144,
+    "char_start": 119526,
+    "char_end": 131483,
+    "non_whitespace_chars": 10171,
+    "titles": [
+      "第四十一章 一个胥吏的诗才",
+      "第四十二章 亚圣和他的妻子",
+      "第四十三章 题字",
+      "第四十四章 逃之夭夭"
+    ]
+  },
+  {
+    "segment_id": "segment-012",
+    "index": 12,
+    "batch_id": "A02",
+    "volumes": [
+      1
+    ],
+    "unit_start": 45,
+    "unit_end": 48,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 45,
+    "chapter_end": 48,
+    "line_start": 7145,
+    "line_end": 7832,
+    "char_start": 131483,
+    "char_end": 143353,
+    "non_whitespace_chars": 9814,
+    "titles": [
+      "第四十五章 大哥真讨厌",
+      "第四十六章 买首饰",
+      "第四十七章 日常气婶婶",
+      "第四十八章 婶婶：哼，小王八蛋还算有良心"
+    ]
+  },
+  {
+    "segment_id": "segment-013",
+    "index": 13,
+    "batch_id": "A02",
+    "volumes": [
+      1
+    ],
+    "unit_start": 49,
+    "unit_end": 52,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 49,
+    "chapter_end": 52,
+    "line_start": 7833,
+    "line_end": 8506,
+    "char_start": 143353,
+    "char_end": 156035,
+    "non_whitespace_chars": 10668,
+    "titles": [
+      "第四十九章 社会性死亡",
+      "第五十章 投壶",
+      "第五十一章 打茶围",
+      "第五十二章 一家人就是要整整齐齐"
+    ]
+  },
+  {
+    "segment_id": "segment-014",
+    "index": 14,
+    "batch_id": "A02",
+    "volumes": [
+      1
+    ],
+    "unit_start": 53,
+    "unit_end": 56,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 53,
+    "chapter_end": 56,
+    "line_start": 8507,
+    "line_end": 9104,
+    "char_start": 156035,
+    "char_end": 167192,
+    "non_whitespace_chars": 9371,
+    "titles": [
+      "第五十三章 我抄诗是为了交易，才不是低俗的装逼",
+      "第五十四章 截胡",
+      "第五十五章 计划初成",
+      "第五十六章 计划的核心（感谢“咸鱼不想说话”大佬的盟主）"
+    ]
+  },
+  {
+    "segment_id": "segment-015",
+    "index": 15,
+    "batch_id": "A02",
+    "volumes": [
+      1
+    ],
+    "unit_start": 57,
+    "unit_end": 59,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 57,
+    "chapter_end": 59,
+    "line_start": 9105,
+    "line_end": 9662,
+    "char_start": 167192,
+    "char_end": 177589,
+    "non_whitespace_chars": 8729,
+    "titles": [
+      "第五十七章 绑架",
+      "第五十八章 flag",
+      "第五十九章 这个孩子太难了，我不会教"
+    ]
+  },
+  {
+    "segment_id": "segment-016",
+    "index": 16,
+    "batch_id": "A02",
+    "volumes": [
+      1
+    ],
+    "unit_start": 60,
+    "unit_end": 63,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 60,
+    "chapter_end": 63,
+    "line_start": 9663,
+    "line_end": 10354,
+    "char_start": 177589,
+    "char_end": 190116,
+    "non_whitespace_chars": 10459,
+    "titles": [
+      "第六十章 打更人上门",
+      "第六十一章 铁证如山",
+      "第六十二章 资质测试",
+      "第六十三章 许七安：我还有抢救的机会"
+    ]
+  },
+  {
+    "segment_id": "segment-017",
+    "index": 17,
+    "batch_id": "A02",
+    "volumes": [
+      1
+    ],
+    "unit_start": 64,
+    "unit_end": 67,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 64,
+    "chapter_end": 67,
+    "line_start": 10355,
+    "line_end": 11044,
+    "char_start": 190116,
+    "char_end": 202303,
+    "non_whitespace_chars": 10125,
+    "titles": [
+      "第六十四章 各大修行体系",
+      "第六十五章 绝世天才？！",
+      "第六十六章 突发任务",
+      "第六十七章 案件分析"
+    ]
+  },
+  {
+    "segment_id": "segment-018",
+    "index": 18,
+    "batch_id": "A02",
+    "volumes": [
+      1
+    ],
+    "unit_start": 68,
+    "unit_end": 70,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 68,
+    "chapter_end": 70,
+    "line_start": 11045,
+    "line_end": 11698,
+    "char_start": 202303,
+    "char_end": 213447,
+    "non_whitespace_chars": 9188,
+    "titles": [
+      "第六十八章 矿",
+      "第六十九章 神来之笔的射击",
+      "第七十章 许七安：我要去教坊司一雪前耻"
+    ]
+  },
+  {
+    "segment_id": "segment-019",
+    "index": 19,
+    "batch_id": "A02",
+    "volumes": [
+      1
+    ],
+    "unit_start": 71,
+    "unit_end": 73,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 71,
+    "chapter_end": 73,
+    "line_start": 11699,
+    "line_end": 12416,
+    "char_start": 213447,
+    "char_end": 226155,
+    "non_whitespace_chars": 10560,
+    "titles": [
+      "第七十一章 诡异的信息（为盟主“诗修”加更）",
+      "第七十二章 道门地宗",
+      "第七十三章 惊悚"
+    ]
+  },
+  {
+    "segment_id": "segment-020",
+    "index": 20,
+    "batch_id": "A02",
+    "volumes": [
+      1
+    ],
+    "unit_start": 74,
+    "unit_end": 77,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 74,
+    "chapter_end": 77,
+    "line_start": 12417,
+    "line_end": 13164,
+    "char_start": 226155,
+    "char_end": 239248,
+    "non_whitespace_chars": 10857,
+    "titles": [
+      "第七十四章 只有勾栏听曲能抚慰我的心灵",
+      "第七十五章 枪意",
+      "第七十六章 夜会",
+      "第七十七章 在下陈近南"
+    ]
+  },
+  {
+    "segment_id": "segment-021",
+    "index": 21,
+    "batch_id": "A03",
+    "volumes": [
+      1
+    ],
+    "unit_start": 78,
+    "unit_end": 81,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 78,
+    "chapter_end": 81,
+    "line_start": 13165,
+    "line_end": 13820,
+    "char_start": 239248,
+    "char_end": 251034,
+    "non_whitespace_chars": 9826,
+    "titles": [
+      "第七十八章 互相试探",
+      "第七十九章 背靠组织的好处",
+      "第八十章 天地一刀斩",
+      "第八十一章 绿光代表着什么"
+    ]
+  },
+  {
+    "segment_id": "segment-022",
+    "index": 22,
+    "batch_id": "A03",
+    "volumes": [
+      1
+    ],
+    "unit_start": 82,
+    "unit_end": 85,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 82,
+    "chapter_end": 85,
+    "line_start": 13821,
+    "line_end": 14572,
+    "char_start": 251034,
+    "char_end": 264307,
+    "non_whitespace_chars": 11025,
+    "titles": [
+      "第八十二章 突发事件",
+      "第八十三章 救人方案",
+      "第八十四章 天地会终于有儒家学子",
+      "第八十五章 卑职有事禀告"
+    ]
+  },
+  {
+    "segment_id": "segment-023",
+    "index": 23,
+    "batch_id": "A03",
+    "volumes": [
+      1
+    ],
+    "unit_start": 86,
+    "unit_end": 89,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 86,
+    "chapter_end": 89,
+    "line_start": 14573,
+    "line_end": 15292,
+    "char_start": 264307,
+    "char_end": 277279,
+    "non_whitespace_chars": 10820,
+    "titles": [
+      "第八十六章 一个成熟的双面间谍",
+      "第八十七章 我只想当一个安静的美男子",
+      "第八十八章 放肆",
+      "第八十九章 此时无声胜有声"
+    ]
+  },
+  {
+    "segment_id": "segment-024",
+    "index": 24,
+    "batch_id": "A03",
+    "volumes": [
+      1
+    ],
+    "unit_start": 90,
+    "unit_end": 93,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 90,
+    "chapter_end": 93,
+    "line_start": 15293,
+    "line_end": 16050,
+    "char_start": 277279,
+    "char_end": 290766,
+    "non_whitespace_chars": 11221,
+    "titles": [
+      "第九十章 许公子开堂讲课",
+      "第九十一章 一字马",
+      "第九十二章 监正的礼物",
+      "第九十三章 三号不愧是读书人"
+    ]
+  },
+  {
+    "segment_id": "segment-025",
+    "index": 25,
+    "batch_id": "A03",
+    "volumes": [
+      1
+    ],
+    "unit_start": 94,
+    "unit_end": 97,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 94,
+    "chapter_end": 97,
+    "line_start": 16051,
+    "line_end": 16750,
+    "char_start": 290766,
+    "char_end": 303033,
+    "non_whitespace_chars": 10175,
+    "titles": [
+      "第九十四章 凶杀案",
+      "第九十五章 桑泊",
+      "第九十六章 祭祖大典",
+      "第九十七章 风云变色"
+    ]
+  },
+  {
+    "segment_id": "segment-026",
+    "index": 26,
+    "batch_id": "A03",
+    "volumes": [
+      1
+    ],
+    "unit_start": 98,
+    "unit_end": 101,
+    "unit_count": 4,
+    "narrative_units": 3,
+    "chapter_start": 98,
+    "chapter_end": 100,
+    "line_start": 16751,
+    "line_end": 17476,
+    "char_start": 303033,
+    "char_end": 316261,
+    "non_whitespace_chars": 11059,
+    "titles": [
+      "上架感言",
+      "第九十八章 不为人知的隐秘",
+      "第九十九章 信息共享",
+      "第一百章 我要包场"
+    ]
+  },
+  {
+    "segment_id": "segment-027",
+    "index": 27,
+    "batch_id": "A03",
+    "volumes": [
+      1
+    ],
+    "unit_start": 102,
+    "unit_end": 104,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 101,
+    "chapter_end": 103,
+    "line_start": 17477,
+    "line_end": 18246,
+    "char_start": 316261,
+    "char_end": 330017,
+    "non_whitespace_chars": 11452,
+    "titles": [
+      "第一百零一章 抄家",
+      "第一百零二章 高于生命的东西",
+      "第一百零三章 腰斩"
+    ]
+  },
+  {
+    "segment_id": "segment-028",
+    "index": 28,
+    "batch_id": "A03",
+    "volumes": [
+      1
+    ],
+    "unit_start": 105,
+    "unit_end": 107,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 104,
+    "chapter_end": 106,
+    "line_start": 18247,
+    "line_end": 18918,
+    "char_start": 330017,
+    "char_end": 342028,
+    "non_whitespace_chars": 10001,
+    "titles": [
+      "第一百零四章 许辞旧：卖身也要救大哥",
+      "第一百零五章 爆炸",
+      "第一百零六章 举荐"
+    ]
+  },
+  {
+    "segment_id": "segment-029",
+    "index": 29,
+    "batch_id": "A03",
+    "volumes": [
+      1
+    ],
+    "unit_start": 108,
+    "unit_end": 110,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 107,
+    "chapter_end": 109,
+    "line_start": 18919,
+    "line_end": 19602,
+    "char_start": 342028,
+    "char_end": 354679,
+    "non_whitespace_chars": 10605,
+    "titles": [
+      "第一百零七章 戴罪立功",
+      "第一百零八章 主办官",
+      "第一百零九章 刁难"
+    ]
+  },
+  {
+    "segment_id": "segment-030",
+    "index": 30,
+    "batch_id": "A03",
+    "volumes": [
+      1
+    ],
+    "unit_start": 111,
+    "unit_end": 113,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 110,
+    "chapter_end": 112,
+    "line_start": 19603,
+    "line_end": 20242,
+    "char_start": 354679,
+    "char_end": 366763,
+    "non_whitespace_chars": 10170,
+    "titles": [
+      "第一百一十章 刑部破不了的案，我来破",
+      "第一百一十一章 锁定嫌疑犯",
+      "第一百一十二章 线索断了"
+    ]
+  },
+  {
+    "segment_id": "segment-031",
+    "index": 31,
+    "batch_id": "A04",
+    "volumes": [
+      1
+    ],
+    "unit_start": 114,
+    "unit_end": 116,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 113,
+    "chapter_end": 115,
+    "line_start": 20243,
+    "line_end": 20836,
+    "char_start": 366763,
+    "char_end": 377534,
+    "non_whitespace_chars": 8995,
+    "titles": [
+      "第一百一十三章 心事",
+      "第一百一十四章 同时薅羊毛",
+      "第一百一十五章 五百年前的秘辛"
+    ]
+  },
+  {
+    "segment_id": "segment-032",
+    "index": 32,
+    "batch_id": "A04",
+    "volumes": [
+      1
+    ],
+    "unit_start": 117,
+    "unit_end": 119,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 116,
+    "chapter_end": 118,
+    "line_start": 20837,
+    "line_end": 21502,
+    "char_start": 377534,
+    "char_end": 389759,
+    "non_whitespace_chars": 10233,
+    "titles": [
+      "第一百一十六章 有惊无险",
+      "第一百一十七章 桑泊底下的封印物",
+      "第一百一十八章 灭口"
+    ]
+  },
+  {
+    "segment_id": "segment-033",
+    "index": 33,
+    "batch_id": "A04",
+    "volumes": [
+      1
+    ],
+    "unit_start": 120,
+    "unit_end": 122,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 119,
+    "chapter_end": 121,
+    "line_start": 21503,
+    "line_end": 22072,
+    "char_start": 389759,
+    "char_end": 401102,
+    "non_whitespace_chars": 9639,
+    "titles": [
+      "第一百一十九章 社交三要素",
+      "第一百二十章 即兴作诗",
+      "第一百二十一章 灵兽"
+    ]
+  },
+  {
+    "segment_id": "segment-034",
+    "index": 34,
+    "batch_id": "A04",
+    "volumes": [
+      1
+    ],
+    "unit_start": 123,
+    "unit_end": 125,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 122,
+    "chapter_end": 124,
+    "line_start": 22073,
+    "line_end": 22656,
+    "char_start": 401102,
+    "char_end": 412683,
+    "non_whitespace_chars": 9835,
+    "titles": [
+      "第一百二十二章 临安公主召见",
+      "第一百二十三章 桑泊案中牵扯的势力",
+      "第一百二十四章 青龙寺"
+    ]
+  },
+  {
+    "segment_id": "segment-035",
+    "index": 35,
+    "batch_id": "A04",
+    "volumes": [
+      1
+    ],
+    "unit_start": 126,
+    "unit_end": 128,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 125,
+    "chapter_end": 127,
+    "line_start": 22657,
+    "line_end": 23256,
+    "char_start": 412683,
+    "char_end": 424305,
+    "non_whitespace_chars": 9828,
+    "titles": [
+      "第一百二十五章 秘辛",
+      "第一百二十六章 长公主召唤",
+      "第一百二十七章 怀庆：我与临安你只能选一个"
+    ]
+  },
+  {
+    "segment_id": "segment-036",
+    "index": 36,
+    "batch_id": "A04",
+    "volumes": [
+      1
+    ],
+    "unit_start": 129,
+    "unit_end": 131,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 128,
+    "chapter_end": 130,
+    "line_start": 23257,
+    "line_end": 23944,
+    "char_start": 424305,
+    "char_end": 437528,
+    "non_whitespace_chars": 11165,
+    "titles": [
+      "第一百二十八章 左右逢源",
+      "第一百二十九章 恐惧（为盟主“男孩很想”加更）",
+      "第一百三十章 许七安：婶婶，你想用黄金打脸，还是绸缎打脸？"
+    ]
+  },
+  {
+    "segment_id": "segment-037",
+    "index": 37,
+    "batch_id": "A04",
+    "volumes": [
+      1
+    ],
+    "unit_start": 132,
+    "unit_end": 134,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 131,
+    "chapter_end": 133,
+    "line_start": 23945,
+    "line_end": 24500,
+    "char_start": 437528,
+    "char_end": 448216,
+    "non_whitespace_chars": 9026,
+    "titles": [
+      "第一百三十一章 一夜致富",
+      "第一百三十二章 夜谈（为盟主“A狼老师”加更）",
+      "第一百三十三章 蛊族"
+    ]
+  },
+  {
+    "segment_id": "segment-038",
+    "index": 38,
+    "batch_id": "A04",
+    "volumes": [
+      1
+    ],
+    "unit_start": 135,
+    "unit_end": 137,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 134,
+    "chapter_end": 136,
+    "line_start": 24501,
+    "line_end": 25108,
+    "char_start": 448216,
+    "char_end": 459754,
+    "non_whitespace_chars": 9720,
+    "titles": [
+      "第一百三十四章 塑料父子情",
+      "第一百三十五章 干尸",
+      "第一百三十六章 真相（为盟主“小海豚的翎小晨”加更）"
+    ]
+  },
+  {
+    "segment_id": "segment-039",
+    "index": 39,
+    "batch_id": "A04",
+    "volumes": [
+      1
+    ],
+    "unit_start": 138,
+    "unit_end": 140,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 137,
+    "chapter_end": 139,
+    "line_start": 25109,
+    "line_end": 25720,
+    "char_start": 459754,
+    "char_end": 471411,
+    "non_whitespace_chars": 9827,
+    "titles": [
+      "第一百三十六章 女子国师",
+      "第一百三十七章 誉王",
+      "第一百三十八章 下一个受害者（为盟主“小海豚的翎小晨”加更）"
+    ]
+  },
+  {
+    "segment_id": "segment-040",
+    "index": 40,
+    "batch_id": "A04",
+    "volumes": [
+      1
+    ],
+    "unit_start": 141,
+    "unit_end": 143,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 140,
+    "chapter_end": 142,
+    "line_start": 25721,
+    "line_end": 26320,
+    "char_start": 471411,
+    "char_end": 483171,
+    "non_whitespace_chars": 9965,
+    "titles": [
+      "第一百三十九章 恒慧现身",
+      "第一百四十章 沮丧的金锣们",
+      "第一百四十一章 问答"
+    ]
+  },
+  {
+    "segment_id": "segment-041",
+    "index": 41,
+    "batch_id": "A05",
+    "volumes": [
+      1
+    ],
+    "unit_start": 144,
+    "unit_end": 146,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 143,
+    "chapter_end": 145,
+    "line_start": 26321,
+    "line_end": 26978,
+    "char_start": 483171,
+    "char_end": 495827,
+    "non_whitespace_chars": 10688,
+    "titles": [
+      "第一百四十二章 九阴真经",
+      "第一百四十三章 女妖",
+      "第一百四十四章 杨千幻（为盟主“高山洋子”加更）"
+    ]
+  },
+  {
+    "segment_id": "segment-042",
+    "index": 42,
+    "batch_id": "A05",
+    "volumes": [
+      1
+    ],
+    "unit_start": 147,
+    "unit_end": 149,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 146,
+    "chapter_end": 148,
+    "line_start": 26979,
+    "line_end": 27560,
+    "char_start": 495827,
+    "char_end": 506962,
+    "non_whitespace_chars": 9395,
+    "titles": [
+      "第一百四十五章 吃了师兄",
+      "第一百四十六章 金莲道长的传书",
+      "第一百四十七章 故事（一）为盟主“Neil_LY”加更"
+    ]
+  },
+  {
+    "segment_id": "segment-043",
+    "index": 43,
+    "batch_id": "A05",
+    "volumes": [
+      1
+    ],
+    "unit_start": 150,
+    "unit_end": 153,
+    "unit_count": 4,
+    "narrative_units": 3,
+    "chapter_start": 149,
+    "chapter_end": 151,
+    "line_start": 27561,
+    "line_end": 28202,
+    "char_start": 506962,
+    "char_end": 519780,
+    "non_whitespace_chars": 10901,
+    "titles": [
+      "第一百四十八章 故事（二）",
+      "第一百四十九章 等待结果",
+      "第一百五十章 两封密信",
+      "写个总结"
+    ]
+  },
+  {
+    "segment_id": "segment-044",
+    "index": 44,
+    "batch_id": "A05",
+    "volumes": [
+      1
+    ],
+    "unit_start": 154,
+    "unit_end": 156,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 152,
+    "chapter_end": 154,
+    "line_start": 28203,
+    "line_end": 28786,
+    "char_start": 519780,
+    "char_end": 531700,
+    "non_whitespace_chars": 10174,
+    "titles": [
+      "第一百五十一章 申猴和守秘",
+      "第一百五十二章 审问恒远",
+      "第一百五十三章 三号人设坍塌？（为盟主“旺财i7”加更）"
+    ]
+  },
+  {
+    "segment_id": "segment-045",
+    "index": 45,
+    "batch_id": "A05",
+    "volumes": [
+      1
+    ],
+    "unit_start": 157,
+    "unit_end": 159,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 155,
+    "chapter_end": 157,
+    "line_start": 28787,
+    "line_end": 29328,
+    "char_start": 531700,
+    "char_end": 542467,
+    "non_whitespace_chars": 9146,
+    "titles": [
+      "第一百五十四章 千里之堤毁于蚁穴",
+      "第一百五十五章 女战神",
+      "第一百五十六章 水落石出（为盟主“醉仙落尘”加更）"
+    ]
+  },
+  {
+    "segment_id": "segment-046",
+    "index": 46,
+    "batch_id": "A05",
+    "volumes": [
+      1
+    ],
+    "unit_start": 160,
+    "unit_end": 162,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 158,
+    "chapter_end": 160,
+    "line_start": 29329,
+    "line_end": 29910,
+    "char_start": 542467,
+    "char_end": 554532,
+    "non_whitespace_chars": 10325,
+    "titles": [
+      "第一百五十七章 赠诗",
+      "第一百五十八章 钢铁直男李玉春",
+      "第一百五十九章 久违的日记（为盟主“咸鱼不想说话”加更）"
+    ]
+  },
+  {
+    "segment_id": "segment-047",
+    "index": 47,
+    "batch_id": "A05",
+    "volumes": [
+      1
+    ],
+    "unit_start": 163,
+    "unit_end": 165,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 161,
+    "chapter_end": 163,
+    "line_start": 29911,
+    "line_end": 30412,
+    "char_start": 554532,
+    "char_end": 565309,
+    "non_whitespace_chars": 9277,
+    "titles": [
+      "第一百六十章 买宅子",
+      "第一百六十一章 大威天龙",
+      "第一百六十二章 双规？"
+    ]
+  },
+  {
+    "segment_id": "segment-048",
+    "index": 48,
+    "batch_id": "A05",
+    "volumes": [
+      1
+    ],
+    "unit_start": 166,
+    "unit_end": 168,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 164,
+    "chapter_end": 166,
+    "line_start": 30413,
+    "line_end": 31012,
+    "char_start": 565309,
+    "char_end": 577757,
+    "non_whitespace_chars": 10654,
+    "titles": [
+      "第一百六十三章 大案",
+      "第一百六十四章 翻盘的契机（为盟主“SeanGhoust”加更）",
+      "第一百六十五章 没有破绽的许七安"
+    ]
+  },
+  {
+    "segment_id": "segment-049",
+    "index": 49,
+    "batch_id": "A05",
+    "volumes": [
+      1
+    ],
+    "unit_start": 169,
+    "unit_end": 171,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 167,
+    "chapter_end": 169,
+    "line_start": 31013,
+    "line_end": 31602,
+    "char_start": 577757,
+    "char_end": 589622,
+    "non_whitespace_chars": 10101,
+    "titles": [
+      "第一百六十六章 带妹子和婶婶看新宅",
+      "第一百六十七章 铃音啊，不要逼着大哥开车（为“_white_”加更）",
+      "第一百六十八章 简陋版鸡精的制作"
+    ]
+  },
+  {
+    "segment_id": "segment-050",
+    "index": 50,
+    "batch_id": "A05",
+    "volumes": [
+      1
+    ],
+    "unit_start": 172,
+    "unit_end": 174,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 170,
+    "chapter_end": 172,
+    "line_start": 31603,
+    "line_end": 32212,
+    "char_start": 589622,
+    "char_end": 601722,
+    "non_whitespace_chars": 10276,
+    "titles": [
+      "第一百六十九章 不借，滚...",
+      "第一百七十章 狮子吼",
+      "第一百七十一章 世间无我这般人"
+    ]
+  },
+  {
+    "segment_id": "segment-051",
+    "index": 51,
+    "batch_id": "A06",
+    "volumes": [
+      1
+    ],
+    "unit_start": 175,
+    "unit_end": 177,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 173,
+    "chapter_end": 175,
+    "line_start": 32213,
+    "line_end": 32830,
+    "char_start": 601722,
+    "char_end": 613636,
+    "non_whitespace_chars": 10065,
+    "titles": [
+      "第一百七十二章 宅子闹鬼 （为盟主“熿裘”加更）",
+      "第一百七十三章 身份暴露危机",
+      "第一百七十四章 鸡精"
+    ]
+  },
+  {
+    "segment_id": "segment-052",
+    "index": 52,
+    "batch_id": "A06",
+    "volumes": [
+      1
+    ],
+    "unit_start": 178,
+    "unit_end": 180,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 176,
+    "chapter_end": 178,
+    "line_start": 32831,
+    "line_end": 33416,
+    "char_start": 613636,
+    "char_end": 625501,
+    "non_whitespace_chars": 10113,
+    "titles": [
+      "第一百七十五章 讲故事",
+      "第一百七十六章 出差",
+      "第一百七十七章 做人要低调（为盟主“爱上fiji”加更）"
+    ]
+  },
+  {
+    "segment_id": "segment-053",
+    "index": 53,
+    "batch_id": "A06",
+    "volumes": [
+      1
+    ],
+    "unit_start": 181,
+    "unit_end": 183,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 179,
+    "chapter_end": 181,
+    "line_start": 33417,
+    "line_end": 34058,
+    "char_start": 625501,
+    "char_end": 637416,
+    "non_whitespace_chars": 9995,
+    "titles": [
+      "第一百七十八章 离京",
+      "第一百七十九章 许二郎：我没有家人",
+      "第一百八十章 群聊（为盟主“大哥带我飞”加更）"
+    ]
+  },
+  {
+    "segment_id": "segment-054",
+    "index": 54,
+    "batch_id": "A06",
+    "volumes": [
+      1
+    ],
+    "unit_start": 184,
+    "unit_end": 187,
+    "unit_count": 4,
+    "narrative_units": 3,
+    "chapter_start": 182,
+    "chapter_end": 184,
+    "line_start": 34059,
+    "line_end": 34666,
+    "char_start": 637416,
+    "char_end": 649981,
+    "non_whitespace_chars": 10750,
+    "titles": [
+      "第一百八十一章 一号的身份？",
+      "第一百八十二章 血光",
+      "第一百八十三章 查验趸船",
+      "月末总结"
+    ]
+  },
+  {
+    "segment_id": "segment-055",
+    "index": 55,
+    "batch_id": "A06",
+    "volumes": [
+      1
+    ],
+    "unit_start": 188,
+    "unit_end": 190,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 185,
+    "chapter_end": 187,
+    "line_start": 34667,
+    "line_end": 35224,
+    "char_start": 649981,
+    "char_end": 661384,
+    "non_whitespace_chars": 9735,
+    "titles": [
+      "第一百八十四章 监守自盗",
+      "第一百八十五章 推理（为盟主“西皮右”加更）",
+      "第一百八十六章 失之交臂"
+    ]
+  },
+  {
+    "segment_id": "segment-056",
+    "index": 56,
+    "batch_id": "A06",
+    "volumes": [
+      1
+    ],
+    "unit_start": 191,
+    "unit_end": 193,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 188,
+    "chapter_end": 190,
+    "line_start": 35225,
+    "line_end": 35804,
+    "char_start": 661384,
+    "char_end": 672923,
+    "non_whitespace_chars": 9805,
+    "titles": [
+      "第一百八十七章 青州故人？",
+      "第一百八十八章 这位小大人是...",
+      "第一百八十九章 一诗惊四座"
+    ]
+  },
+  {
+    "segment_id": "segment-057",
+    "index": 57,
+    "batch_id": "A06",
+    "volumes": [
+      1
+    ],
+    "unit_start": 194,
+    "unit_end": 196,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 191,
+    "chapter_end": 193,
+    "line_start": 35805,
+    "line_end": 36436,
+    "char_start": 672923,
+    "char_end": 685972,
+    "non_whitespace_chars": 11159,
+    "titles": [
+      "第一百九十章 许七安的七封信（为盟主“陨落星辰”加更）",
+      "第一百九十一章 杀敌",
+      "第一百九十二章 未亡人"
+    ]
+  },
+  {
+    "segment_id": "segment-058",
+    "index": 58,
+    "batch_id": "A06",
+    "volumes": [
+      1
+    ],
+    "unit_start": 197,
+    "unit_end": 199,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 194,
+    "chapter_end": 196,
+    "line_start": 36437,
+    "line_end": 37068,
+    "char_start": 685972,
+    "char_end": 698422,
+    "non_whitespace_chars": 10560,
+    "titles": [
+      "第一百九十二章 愚蠢的临安也是有用处的",
+      "第一百九十三章 这里是府衙",
+      "第一百九十四章 案情分析"
+    ]
+  },
+  {
+    "segment_id": "segment-059",
+    "index": 59,
+    "batch_id": "A06",
+    "volumes": [
+      1
+    ],
+    "unit_start": 200,
+    "unit_end": 202,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 197,
+    "chapter_end": 199,
+    "line_start": 37069,
+    "line_end": 37622,
+    "char_start": 698422,
+    "char_end": 708914,
+    "non_whitespace_chars": 8836,
+    "titles": [
+      "第一百九十五章 解开谜团（为盟主“诗修”加更）",
+      "第一百九十六章 又是一场头脑风暴",
+      "第一百九十七章 晚宴和枇杷"
+    ]
+  },
+  {
+    "segment_id": "segment-060",
+    "index": 60,
+    "batch_id": "A06",
+    "volumes": [
+      1
+    ],
+    "unit_start": 203,
+    "unit_end": 205,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 200,
+    "chapter_end": 202,
+    "line_start": 37623,
+    "line_end": 38176,
+    "char_start": 708914,
+    "char_end": 720894,
+    "non_whitespace_chars": 10324,
+    "titles": [
+      "第一百九十八章 二号的提问",
+      "第一百九十九章 四号：我已经推断出三号的真实身份",
+      "第两百章 勾引"
+    ]
+  },
+  {
+    "segment_id": "segment-061",
+    "index": 61,
+    "batch_id": "A07",
+    "volumes": [
+      1
+    ],
+    "unit_start": 206,
+    "unit_end": 208,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 203,
+    "chapter_end": 205,
+    "line_start": 38177,
+    "line_end": 38880,
+    "char_start": 720894,
+    "char_end": 734923,
+    "non_whitespace_chars": 11923,
+    "titles": [
+      "第两百零一章 呵，女人",
+      "第两百零二章 审问",
+      "第两百零三章 碑文余波"
+    ]
+  },
+  {
+    "segment_id": "segment-062",
+    "index": 62,
+    "batch_id": "A07",
+    "volumes": [
+      1
+    ],
+    "unit_start": 209,
+    "unit_end": 211,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 206,
+    "chapter_end": 208,
+    "line_start": 38881,
+    "line_end": 39618,
+    "char_start": 734923,
+    "char_end": 748924,
+    "non_whitespace_chars": 11793,
+    "titles": [
+      "第两百零四章 烂人",
+      "第四百零五章 许七安：公主们应该快收到我的暧昧短信了",
+      "第两百零六章 信"
+    ]
+  },
+  {
+    "segment_id": "segment-063",
+    "index": 63,
+    "batch_id": "A07",
+    "volumes": [
+      1
+    ],
+    "unit_start": 212,
+    "unit_end": 214,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 209,
+    "chapter_end": 211,
+    "line_start": 39619,
+    "line_end": 40354,
+    "char_start": 748924,
+    "char_end": 763141,
+    "non_whitespace_chars": 12015,
+    "titles": [
+      "第两百零七章 狗肉铺子",
+      "第两百零八章 解铃还须系铃人",
+      "第两百零九章 社会性死亡"
+    ]
+  },
+  {
+    "segment_id": "segment-064",
+    "index": 64,
+    "batch_id": "A07",
+    "volumes": [
+      1
+    ],
+    "unit_start": 215,
+    "unit_end": 217,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 212,
+    "chapter_end": 214,
+    "line_start": 40355,
+    "line_end": 41010,
+    "char_start": 763141,
+    "char_end": 775503,
+    "non_whitespace_chars": 10400,
+    "titles": [
+      "第两百一十章 返程",
+      "第两百一十一章 缉拿人犯",
+      "第两百一十二章 许七安：我没干"
+    ]
+  },
+  {
+    "segment_id": "segment-065",
+    "index": 65,
+    "batch_id": "A07",
+    "volumes": [
+      1
+    ],
+    "unit_start": 218,
+    "unit_end": 220,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 215,
+    "chapter_end": 217,
+    "line_start": 41011,
+    "line_end": 41592,
+    "char_start": 775503,
+    "char_end": 787183,
+    "non_whitespace_chars": 9919,
+    "titles": [
+      "第两百一十三章 惊愕",
+      "第两百一十四章 扑所迷离",
+      "第两百一十五章 梦境"
+    ]
+  },
+  {
+    "segment_id": "segment-066",
+    "index": 66,
+    "batch_id": "A07",
+    "volumes": [
+      1
+    ],
+    "unit_start": 221,
+    "unit_end": 223,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 218,
+    "chapter_end": 220,
+    "line_start": 41593,
+    "line_end": 42270,
+    "char_start": 787183,
+    "char_end": 800230,
+    "non_whitespace_chars": 11019,
+    "titles": [
+      "第两百一十六章 二号，干的漂亮",
+      "第两百一十七章 许七安：我爽了",
+      "第两百一十八章 人与人之间的信任"
+    ]
+  },
+  {
+    "segment_id": "segment-067",
+    "index": 67,
+    "batch_id": "A07",
+    "volumes": [
+      1
+    ],
+    "unit_start": 224,
+    "unit_end": 225,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 221,
+    "chapter_end": 222,
+    "line_start": 42271,
+    "line_end": 42882,
+    "char_start": 800230,
+    "char_end": 811736,
+    "non_whitespace_chars": 9674,
+    "titles": [
+      "第两百一十九章 本官许七安",
+      "第两百二十章 安抚和翻脸（大章）"
+    ]
+  },
+  {
+    "segment_id": "segment-068",
+    "index": 68,
+    "batch_id": "A07",
+    "volumes": [
+      1
+    ],
+    "unit_start": 226,
+    "unit_end": 228,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 223,
+    "chapter_end": 225,
+    "line_start": 42883,
+    "line_end": 43518,
+    "char_start": 811736,
+    "char_end": 823936,
+    "non_whitespace_chars": 10298,
+    "titles": [
+      "第两边二十一章 朝廷要犯",
+      "第两百二十二章 畏罪自杀",
+      "第两百二十三章 许七安的无奈之举"
+    ]
+  },
+  {
+    "segment_id": "segment-069",
+    "index": 69,
+    "batch_id": "A07",
+    "volumes": [
+      1
+    ],
+    "unit_start": 229,
+    "unit_end": 229,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 226,
+    "chapter_end": 226,
+    "line_start": 43519,
+    "line_end": 43838,
+    "char_start": 823936,
+    "char_end": 829527,
+    "non_whitespace_chars": 4633,
+    "titles": [
+      "第两百二十四章 梦巫现身"
+    ]
+  },
+  {
+    "segment_id": "segment-070",
+    "index": 70,
+    "batch_id": "A07",
+    "volumes": [
+      1
+    ],
+    "unit_start": 230,
+    "unit_end": 230,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 227,
+    "chapter_end": 227,
+    "line_start": 43839,
+    "line_end": 44452,
+    "char_start": 829527,
+    "char_end": 840420,
+    "non_whitespace_chars": 9053,
+    "titles": [
+      "第两百二十五章 许七安牺牲了（三章合一）"
+    ]
+  },
+  {
+    "segment_id": "segment-071",
+    "index": 71,
+    "batch_id": "A08",
+    "volumes": [
+      1
+    ],
+    "unit_start": 231,
+    "unit_end": 231,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 228,
+    "chapter_end": 228,
+    "line_start": 44453,
+    "line_end": 44978,
+    "char_start": 840420,
+    "char_end": 850170,
+    "non_whitespace_chars": 8174,
+    "titles": [
+      "第两百二十六章 春祭日复苏（8000字大章）"
+    ]
+  },
+  {
+    "segment_id": "segment-072",
+    "index": 72,
+    "batch_id": "A08",
+    "volumes": [
+      1
+    ],
+    "unit_start": 232,
+    "unit_end": 232,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 229,
+    "chapter_end": 229,
+    "line_start": 44979,
+    "line_end": 45336,
+    "char_start": 850170,
+    "char_end": 857489,
+    "non_whitespace_chars": 6247,
+    "titles": [
+      "第两百二十七章 备胎们的回信（为盟主“败笔的人生”加更）"
+    ]
+  },
+  {
+    "segment_id": "segment-073",
+    "index": 73,
+    "batch_id": "A08",
+    "volumes": [
+      1
+    ],
+    "unit_start": 233,
+    "unit_end": 233,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 230,
+    "chapter_end": 230,
+    "line_start": 45337,
+    "line_end": 45834,
+    "char_start": 857489,
+    "char_end": 867194,
+    "non_whitespace_chars": 8213,
+    "titles": [
+      "第两百二十八章 抚恤金"
+    ]
+  },
+  {
+    "segment_id": "segment-074",
+    "index": 74,
+    "batch_id": "A08",
+    "volumes": [
+      2
+    ],
+    "unit_start": 234,
+    "unit_end": 234,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 231,
+    "chapter_end": 231,
+    "line_start": 45835,
+    "line_end": 46216,
+    "char_start": 867194,
+    "char_end": 874367,
+    "non_whitespace_chars": 6029,
+    "titles": [
+      "第一章 监正的馈赠（大章求月票）"
+    ]
+  },
+  {
+    "segment_id": "segment-075",
+    "index": 75,
+    "batch_id": "A08",
+    "volumes": [
+      2
+    ],
+    "unit_start": 235,
+    "unit_end": 236,
+    "unit_count": 2,
+    "narrative_units": 1,
+    "chapter_start": 232,
+    "chapter_end": 232,
+    "line_start": 46217,
+    "line_end": 46954,
+    "char_start": 874367,
+    "char_end": 887218,
+    "non_whitespace_chars": 10642,
+    "titles": [
+      "第二章 诈尸（万字大章，求月票）",
+      "迟来的卷尾总结和更新问题。"
+    ]
+  },
+  {
+    "segment_id": "segment-076",
+    "index": 76,
+    "batch_id": "A08",
+    "volumes": [
+      2
+    ],
+    "unit_start": 237,
+    "unit_end": 238,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 233,
+    "chapter_end": 234,
+    "line_start": 46955,
+    "line_end": 47630,
+    "char_start": 887218,
+    "char_end": 899966,
+    "non_whitespace_chars": 10724,
+    "titles": [
+      "第三章 脱胎换骨",
+      "第四章 请陛下赐死"
+    ]
+  },
+  {
+    "segment_id": "segment-077",
+    "index": 77,
+    "batch_id": "A08",
+    "volumes": [
+      2
+    ],
+    "unit_start": 239,
+    "unit_end": 240,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 235,
+    "chapter_end": 236,
+    "line_start": 47631,
+    "line_end": 48262,
+    "char_start": 899966,
+    "char_end": 911463,
+    "non_whitespace_chars": 9605,
+    "titles": [
+      "第五章 恒远：三号，其实我早就知道你的真实身份了",
+      "第六章 验尸"
+    ]
+  },
+  {
+    "segment_id": "segment-078",
+    "index": 78,
+    "batch_id": "A08",
+    "volumes": [
+      2
+    ],
+    "unit_start": 241,
+    "unit_end": 242,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 237,
+    "chapter_end": 238,
+    "line_start": 48263,
+    "line_end": 49012,
+    "char_start": 911463,
+    "char_end": 924845,
+    "non_whitespace_chars": 11136,
+    "titles": [
+      "第七章 见太子",
+      "第八章 案发现场"
+    ]
+  },
+  {
+    "segment_id": "segment-079",
+    "index": 79,
+    "batch_id": "A08",
+    "volumes": [
+      2
+    ],
+    "unit_start": 243,
+    "unit_end": 244,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 239,
+    "chapter_end": 240,
+    "line_start": 49013,
+    "line_end": 49686,
+    "char_start": 924845,
+    "char_end": 937567,
+    "non_whitespace_chars": 10704,
+    "titles": [
+      "第九章 案件有了重大突破",
+      "第十章 许平志：你俩给我等着"
+    ]
+  },
+  {
+    "segment_id": "segment-080",
+    "index": 80,
+    "batch_id": "A08",
+    "volumes": [
+      2
+    ],
+    "unit_start": 245,
+    "unit_end": 246,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 241,
+    "chapter_end": 242,
+    "line_start": 49687,
+    "line_end": 50578,
+    "char_start": 937567,
+    "char_end": 952852,
+    "non_whitespace_chars": 12610,
+    "titles": [
+      "第十一章 许铃音的愤怒",
+      "第十二章 许铃音：大锅，我是你的小心肝吗（大章求月票）"
+    ]
+  },
+  {
+    "segment_id": "segment-081",
+    "index": 81,
+    "batch_id": "A09",
+    "volumes": [
+      2
+    ],
+    "unit_start": 247,
+    "unit_end": 248,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 243,
+    "chapter_end": 244,
+    "line_start": 50579,
+    "line_end": 51170,
+    "char_start": 952852,
+    "char_end": 963661,
+    "non_whitespace_chars": 9035,
+    "titles": [
+      "第十三章 魏渊的震惊",
+      "第十四章 女尸"
+    ]
+  },
+  {
+    "segment_id": "segment-082",
+    "index": 82,
+    "batch_id": "A09",
+    "volumes": [
+      2
+    ],
+    "unit_start": 249,
+    "unit_end": 250,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 245,
+    "chapter_end": 246,
+    "line_start": 51171,
+    "line_end": 51842,
+    "char_start": 963661,
+    "char_end": 976311,
+    "non_whitespace_chars": 10638,
+    "titles": [
+      "第十五章 黄小柔",
+      "第十六章 金莲道长：把许七安推出来背锅"
+    ]
+  },
+  {
+    "segment_id": "segment-083",
+    "index": 83,
+    "batch_id": "A09",
+    "volumes": [
+      2
+    ],
+    "unit_start": 251,
+    "unit_end": 252,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 247,
+    "chapter_end": 248,
+    "line_start": 51843,
+    "line_end": 52480,
+    "char_start": 976311,
+    "char_end": 988255,
+    "non_whitespace_chars": 10034,
+    "titles": [
+      "第十七章 心剑",
+      "第十八章 遇刺"
+    ]
+  },
+  {
+    "segment_id": "segment-084",
+    "index": 84,
+    "batch_id": "A09",
+    "volumes": [
+      2
+    ],
+    "unit_start": 253,
+    "unit_end": 254,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 249,
+    "chapter_end": 250,
+    "line_start": 52481,
+    "line_end": 53152,
+    "char_start": 988255,
+    "char_end": 1000485,
+    "non_whitespace_chars": 10216,
+    "titles": [
+      "第十九章 朝会",
+      "第二十章 头脑风暴"
+    ]
+  },
+  {
+    "segment_id": "segment-085",
+    "index": 85,
+    "batch_id": "A09",
+    "volumes": [
+      2
+    ],
+    "unit_start": 255,
+    "unit_end": 256,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 251,
+    "chapter_end": 252,
+    "line_start": 53153,
+    "line_end": 53712,
+    "char_start": 1000485,
+    "char_end": 1011831,
+    "non_whitespace_chars": 9670,
+    "titles": [
+      "第二十一章 医学常识",
+      "第二十二章 真相"
+    ]
+  },
+  {
+    "segment_id": "segment-086",
+    "index": 86,
+    "batch_id": "A09",
+    "volumes": [
+      2
+    ],
+    "unit_start": 257,
+    "unit_end": 258,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 253,
+    "chapter_end": 254,
+    "line_start": 53713,
+    "line_end": 54222,
+    "char_start": 1011831,
+    "char_end": 1021762,
+    "non_whitespace_chars": 8405,
+    "titles": [
+      "第二十三章 闭门羹",
+      "第二十四章 没有说谎"
+    ]
+  },
+  {
+    "segment_id": "segment-087",
+    "index": 87,
+    "batch_id": "A09",
+    "volumes": [
+      2
+    ],
+    "unit_start": 259,
+    "unit_end": 260,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 255,
+    "chapter_end": 256,
+    "line_start": 54223,
+    "line_end": 54816,
+    "char_start": 1021762,
+    "char_end": 1033539,
+    "non_whitespace_chars": 10000,
+    "titles": [
+      "第二十五章 坦诚布公",
+      "第二十六章：许七安：我又立功了"
+    ]
+  },
+  {
+    "segment_id": "segment-088",
+    "index": 88,
+    "batch_id": "A09",
+    "volumes": [
+      2
+    ],
+    "unit_start": 261,
+    "unit_end": 262,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 257,
+    "chapter_end": 258,
+    "line_start": 54817,
+    "line_end": 55352,
+    "char_start": 1033539,
+    "char_end": 1043840,
+    "non_whitespace_chars": 8697,
+    "titles": [
+      "第二十七章 问询",
+      "第二十八章 光宗耀祖"
+    ]
+  },
+  {
+    "segment_id": "segment-089",
+    "index": 89,
+    "batch_id": "A09",
+    "volumes": [
+      2
+    ],
+    "unit_start": 263,
+    "unit_end": 264,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 259,
+    "chapter_end": 260,
+    "line_start": 55353,
+    "line_end": 55948,
+    "char_start": 1043840,
+    "char_end": 1054527,
+    "non_whitespace_chars": 8903,
+    "titles": [
+      "第二十九章 离开京城",
+      "第三十章 预言师"
+    ]
+  },
+  {
+    "segment_id": "segment-090",
+    "index": 90,
+    "batch_id": "A09",
+    "volumes": [
+      2
+    ],
+    "unit_start": 265,
+    "unit_end": 266,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 261,
+    "chapter_end": 262,
+    "line_start": 55949,
+    "line_end": 56544,
+    "char_start": 1054527,
+    "char_end": 1065905,
+    "non_whitespace_chars": 9594,
+    "titles": [
+      "第三十一章 猜题",
+      "第三十二章 两首诗"
+    ]
+  },
+  {
+    "segment_id": "segment-091",
+    "index": 91,
+    "batch_id": "A10",
+    "volumes": [
+      2
+    ],
+    "unit_start": 267,
+    "unit_end": 269,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 263,
+    "chapter_end": 265,
+    "line_start": 56545,
+    "line_end": 57324,
+    "char_start": 1065905,
+    "char_end": 1080774,
+    "non_whitespace_chars": 12535,
+    "titles": [
+      "第三十三章 许新年：今天老是遇到神经病",
+      "第三十四章 四号：兄弟俩都一表人才",
+      "第三十五章 背锅侠"
+    ]
+  },
+  {
+    "segment_id": "segment-092",
+    "index": 92,
+    "batch_id": "A10",
+    "volumes": [
+      2
+    ],
+    "unit_start": 270,
+    "unit_end": 272,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 266,
+    "chapter_end": 268,
+    "line_start": 57325,
+    "line_end": 58096,
+    "char_start": 1080774,
+    "char_end": 1095220,
+    "non_whitespace_chars": 12136,
+    "titles": [
+      "第三十六章 楚元缜：需要我退避吗",
+      "第三十七章 许七安的绝学",
+      "第三十八章 五号的传书"
+    ]
+  },
+  {
+    "segment_id": "segment-093",
+    "index": 93,
+    "batch_id": "A10",
+    "volumes": [
+      2
+    ],
+    "unit_start": 273,
+    "unit_end": 274,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 269,
+    "chapter_end": 270,
+    "line_start": 58097,
+    "line_end": 58618,
+    "char_start": 1095220,
+    "char_end": 1104994,
+    "non_whitespace_chars": 8212,
+    "titles": [
+      "第三十九章 会试最后一场",
+      "第四十章 春闱结束"
+    ]
+  },
+  {
+    "segment_id": "segment-094",
+    "index": 94,
+    "batch_id": "A10",
+    "volumes": [
+      2
+    ],
+    "unit_start": 275,
+    "unit_end": 276,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 271,
+    "chapter_end": 272,
+    "line_start": 58619,
+    "line_end": 59238,
+    "char_start": 1104994,
+    "char_end": 1116586,
+    "non_whitespace_chars": 9736,
+    "titles": [
+      "第四十一章 临安公主性命危急",
+      "第四十二章 又捡荷包"
+    ]
+  },
+  {
+    "segment_id": "segment-095",
+    "index": 95,
+    "batch_id": "A10",
+    "volumes": [
+      2
+    ],
+    "unit_start": 277,
+    "unit_end": 279,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 273,
+    "chapter_end": 275,
+    "line_start": 59239,
+    "line_end": 60048,
+    "char_start": 1116586,
+    "char_end": 1130645,
+    "non_whitespace_chars": 11635,
+    "titles": [
+      "第四十三章 挑战银锣",
+      "第四十四章 女贼",
+      "第四十五章 另有其人"
+    ]
+  },
+  {
+    "segment_id": "segment-096",
+    "index": 96,
+    "batch_id": "A10",
+    "volumes": [
+      2
+    ],
+    "unit_start": 280,
+    "unit_end": 282,
+    "unit_count": 3,
+    "narrative_units": 2,
+    "chapter_start": 276,
+    "chapter_end": 277,
+    "line_start": 60049,
+    "line_end": 60712,
+    "char_start": 1130645,
+    "char_end": 1143063,
+    "non_whitespace_chars": 10433,
+    "titles": [
+      "愉快的单章时间。",
+      "第四十六章 赎人",
+      "第四十七章 工具人钟璃"
+    ]
+  },
+  {
+    "segment_id": "segment-097",
+    "index": 97,
+    "batch_id": "A10",
+    "volumes": [
+      2
+    ],
+    "unit_start": 283,
+    "unit_end": 284,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 278,
+    "chapter_end": 279,
+    "line_start": 60713,
+    "line_end": 61278,
+    "char_start": 1143063,
+    "char_end": 1153945,
+    "non_whitespace_chars": 9188,
+    "titles": [
+      "第四十八章 揭榜",
+      "第四十九章 舍不得砍你脑袋"
+    ]
+  },
+  {
+    "segment_id": "segment-098",
+    "index": 98,
+    "batch_id": "A10",
+    "volumes": [
+      2
+    ],
+    "unit_start": 285,
+    "unit_end": 288,
+    "unit_count": 4,
+    "narrative_units": 3,
+    "chapter_start": 280,
+    "chapter_end": 282,
+    "line_start": 61279,
+    "line_end": 62046,
+    "char_start": 1153945,
+    "char_end": 1167823,
+    "non_whitespace_chars": 11582,
+    "titles": [
+      "第五十章 诗",
+      "第五十一章 佛光",
+      "单章推书",
+      "第五十二章 李玉春的一生之敌"
+    ]
+  },
+  {
+    "segment_id": "segment-099",
+    "index": 99,
+    "batch_id": "A10",
+    "volumes": [
+      2
+    ],
+    "unit_start": 289,
+    "unit_end": 290,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 283,
+    "chapter_end": 284,
+    "line_start": 62047,
+    "line_end": 62732,
+    "char_start": 1167823,
+    "char_end": 1180196,
+    "non_whitespace_chars": 10319,
+    "titles": [
+      "第五十三章 大师您保重",
+      "第五十四章 问答"
+    ]
+  },
+  {
+    "segment_id": "segment-100",
+    "index": 100,
+    "batch_id": "A10",
+    "volumes": [
+      2
+    ],
+    "unit_start": 291,
+    "unit_end": 292,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 285,
+    "chapter_end": 286,
+    "line_start": 62733,
+    "line_end": 63458,
+    "char_start": 1180196,
+    "char_end": 1193869,
+    "non_whitespace_chars": 11499,
+    "titles": [
+      "第五十五章 金刚不败（感谢捞面姐姐的盟主）",
+      "第五十六章 佛门法相（六千字大章）"
+    ]
+  },
+  {
+    "segment_id": "segment-101",
+    "index": 101,
+    "batch_id": "A11",
+    "volumes": [
+      2
+    ],
+    "unit_start": 293,
+    "unit_end": 296,
+    "unit_count": 4,
+    "narrative_units": 3,
+    "chapter_start": 287,
+    "chapter_end": 289,
+    "line_start": 63459,
+    "line_end": 64116,
+    "char_start": 1193869,
+    "char_end": 1206534,
+    "non_whitespace_chars": 10704,
+    "titles": [
+      "第五十七章 金刚怒目法相",
+      "第五十八章 五百年前的交易",
+      "第五十八章 五百年前的交易",
+      "六点更新。"
+    ]
+  },
+  {
+    "segment_id": "segment-102",
+    "index": 102,
+    "batch_id": "A11",
+    "volumes": [
+      2
+    ],
+    "unit_start": 297,
+    "unit_end": 298,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 290,
+    "chapter_end": 291,
+    "line_start": 64117,
+    "line_end": 64696,
+    "char_start": 1206534,
+    "char_end": 1217312,
+    "non_whitespace_chars": 9042,
+    "titles": [
+      "第五十九章 借人",
+      "第六十章 这是亲戚家的孩子？"
+    ]
+  },
+  {
+    "segment_id": "segment-103",
+    "index": 103,
+    "batch_id": "A11",
+    "volumes": [
+      2
+    ],
+    "unit_start": 299,
+    "unit_end": 300,
+    "unit_count": 2,
+    "narrative_units": 1,
+    "chapter_start": 292,
+    "chapter_end": 292,
+    "line_start": 64697,
+    "line_end": 65134,
+    "char_start": 1217312,
+    "char_end": 1225205,
+    "non_whitespace_chars": 6588,
+    "titles": [
+      "第六十一章 高调入场（大章求订阅）",
+      "凌晨后更新，写个大章"
+    ]
+  },
+  {
+    "segment_id": "segment-104",
+    "index": 104,
+    "batch_id": "A11",
+    "volumes": [
+      2
+    ],
+    "unit_start": 301,
+    "unit_end": 301,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 293,
+    "chapter_end": 293,
+    "line_start": 65135,
+    "line_end": 65650,
+    "char_start": 1225205,
+    "char_end": 1234367,
+    "non_whitespace_chars": 7616,
+    "titles": [
+      "第六十二章 众生之力"
+    ]
+  },
+  {
+    "segment_id": "segment-105",
+    "index": 105,
+    "batch_id": "A11",
+    "volumes": [
+      2
+    ],
+    "unit_start": 302,
+    "unit_end": 303,
+    "unit_count": 2,
+    "narrative_units": 1,
+    "chapter_start": 294,
+    "chapter_end": 294,
+    "line_start": 65651,
+    "line_end": 66180,
+    "char_start": 1234367,
+    "char_end": 1243706,
+    "non_whitespace_chars": 7758,
+    "titles": [
+      "第六十三章 禅机（大章求月票）",
+      "忘记开单章了"
+    ]
+  },
+  {
+    "segment_id": "segment-106",
+    "index": 106,
+    "batch_id": "A11",
+    "volumes": [
+      2
+    ],
+    "unit_start": 304,
+    "unit_end": 305,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 295,
+    "chapter_end": 296,
+    "line_start": 66181,
+    "line_end": 66918,
+    "char_start": 1243706,
+    "char_end": 1256767,
+    "non_whitespace_chars": 10851,
+    "titles": [
+      "第六十四章 大乘佛法",
+      "第六十五章 新的思想流派"
+    ]
+  },
+  {
+    "segment_id": "segment-107",
+    "index": 107,
+    "batch_id": "A11",
+    "volumes": [
+      2
+    ],
+    "unit_start": 306,
+    "unit_end": 307,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 297,
+    "chapter_end": 298,
+    "line_start": 66919,
+    "line_end": 67682,
+    "char_start": 1256767,
+    "char_end": 1270653,
+    "non_whitespace_chars": 11598,
+    "titles": [
+      "第六十六章 不跪",
+      "第六十七章 洛玉衡的震惊"
+    ]
+  },
+  {
+    "segment_id": "segment-108",
+    "index": 108,
+    "batch_id": "A11",
+    "volumes": [
+      2
+    ],
+    "unit_start": 308,
+    "unit_end": 310,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 299,
+    "chapter_end": 301,
+    "line_start": 67683,
+    "line_end": 68424,
+    "char_start": 1270653,
+    "char_end": 1285248,
+    "non_whitespace_chars": 12375,
+    "titles": [
+      "第六十八章 两场谈话",
+      "第六十九章 丹书铁券",
+      "第七十章 赴会"
+    ]
+  },
+  {
+    "segment_id": "segment-109",
+    "index": 109,
+    "batch_id": "A11",
+    "volumes": [
+      2
+    ],
+    "unit_start": 311,
+    "unit_end": 311,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 302,
+    "chapter_end": 302,
+    "line_start": 68425,
+    "line_end": 68872,
+    "char_start": 1285248,
+    "char_end": 1293845,
+    "non_whitespace_chars": 7255,
+    "titles": [
+      "第七十一章 勾心斗角（大章）"
+    ]
+  },
+  {
+    "segment_id": "segment-110",
+    "index": 110,
+    "batch_id": "A11",
+    "volumes": [
+      2
+    ],
+    "unit_start": 312,
+    "unit_end": 313,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 303,
+    "chapter_end": 304,
+    "line_start": 68873,
+    "line_end": 69544,
+    "char_start": 1293845,
+    "char_end": 1306306,
+    "non_whitespace_chars": 10449,
+    "titles": [
+      "第七十二章 严以律己（大章）",
+      "第七十三章 可怕的厄运"
+    ]
+  },
+  {
+    "segment_id": "segment-111",
+    "index": 111,
+    "batch_id": "A12",
+    "volumes": [
+      2
+    ],
+    "unit_start": 314,
+    "unit_end": 315,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 305,
+    "chapter_end": 306,
+    "line_start": 69545,
+    "line_end": 70224,
+    "char_start": 1306306,
+    "char_end": 1319462,
+    "non_whitespace_chars": 11120,
+    "titles": [
+      "第七十四章 令人安心的队友（8000字大章）",
+      "第七十五章 墓中"
+    ]
+  },
+  {
+    "segment_id": "segment-112",
+    "index": 112,
+    "batch_id": "A12",
+    "volumes": [
+      2
+    ],
+    "unit_start": 316,
+    "unit_end": 318,
+    "unit_count": 3,
+    "narrative_units": 2,
+    "chapter_start": 307,
+    "chapter_end": 308,
+    "line_start": 70225,
+    "line_end": 70992,
+    "char_start": 1319462,
+    "char_end": 1333807,
+    "non_whitespace_chars": 12048,
+    "titles": [
+      "开个单章，小母马的。",
+      "第七十六章 迷宫和重逢",
+      "第七十七章 诡异"
+    ]
+  },
+  {
+    "segment_id": "segment-113",
+    "index": 113,
+    "batch_id": "A12",
+    "volumes": [
+      2
+    ],
+    "unit_start": 319,
+    "unit_end": 320,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 309,
+    "chapter_end": 310,
+    "line_start": 70993,
+    "line_end": 71566,
+    "char_start": 1333807,
+    "char_end": 1344665,
+    "non_whitespace_chars": 9140,
+    "titles": [
+      "第七十八章 你来啦",
+      "第七十九章 惊！墓穴主人现身"
+    ]
+  },
+  {
+    "segment_id": "segment-114",
+    "index": 114,
+    "batch_id": "A12",
+    "volumes": [
+      2
+    ],
+    "unit_start": 321,
+    "unit_end": 322,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 311,
+    "chapter_end": 312,
+    "line_start": 71567,
+    "line_end": 72178,
+    "char_start": 1344665,
+    "char_end": 1355851,
+    "non_whitespace_chars": 9351,
+    "titles": [
+      "第八十章 不灭之躯",
+      "第八十一章 信息量太大，脑子宕机了"
+    ]
+  },
+  {
+    "segment_id": "segment-115",
+    "index": 115,
+    "batch_id": "A12",
+    "volumes": [
+      2
+    ],
+    "unit_start": 323,
+    "unit_end": 324,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 313,
+    "chapter_end": 314,
+    "line_start": 72179,
+    "line_end": 72840,
+    "char_start": 1355851,
+    "char_end": 1368665,
+    "non_whitespace_chars": 10832,
+    "titles": [
+      "第八十二章 真乃神人也",
+      "第八十三章 情报换丹药"
+    ]
+  },
+  {
+    "segment_id": "segment-116",
+    "index": 116,
+    "batch_id": "A12",
+    "volumes": [
+      2
+    ],
+    "unit_start": 325,
+    "unit_end": 326,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 315,
+    "chapter_end": 316,
+    "line_start": 72841,
+    "line_end": 73452,
+    "char_start": 1368665,
+    "char_end": 1380753,
+    "non_whitespace_chars": 10256,
+    "titles": [
+      "第八十四章 许辞旧会做诗呸！",
+      "第八十五章 科举舞弊"
+    ]
+  },
+  {
+    "segment_id": "segment-117",
+    "index": 117,
+    "batch_id": "A12",
+    "volumes": [
+      2
+    ],
+    "unit_start": 327,
+    "unit_end": 328,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 317,
+    "chapter_end": 318,
+    "line_start": 73453,
+    "line_end": 74146,
+    "char_start": 1380753,
+    "char_end": 1394695,
+    "non_whitespace_chars": 11864,
+    "titles": [
+      "第八十六章 办法",
+      "第八十七章 如何破局（8000字大章）"
+    ]
+  },
+  {
+    "segment_id": "segment-118",
+    "index": 118,
+    "batch_id": "A12",
+    "volumes": [
+      2
+    ],
+    "unit_start": 329,
+    "unit_end": 330,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 319,
+    "chapter_end": 320,
+    "line_start": 74147,
+    "line_end": 74878,
+    "char_start": 1394695,
+    "char_end": 1408853,
+    "non_whitespace_chars": 11966,
+    "titles": [
+      "第八十八章 婶婶和王小姐的隔空交手",
+      "第八十九章 浮出水面的幕后黑手（大章）"
+    ]
+  },
+  {
+    "segment_id": "segment-119",
+    "index": 119,
+    "batch_id": "A12",
+    "volumes": [
+      2
+    ],
+    "unit_start": 331,
+    "unit_end": 331,
+    "unit_count": 1,
+    "narrative_units": 0,
+    "chapter_start": null,
+    "chapter_end": null,
+    "line_start": 74879,
+    "line_end": 75412,
+    "char_start": 1408853,
+    "char_end": 1419099,
+    "non_whitespace_chars": 8647,
+    "titles": [
+      "刚睡醒，准备码字"
+    ]
+  },
+  {
+    "segment_id": "segment-120",
+    "index": 120,
+    "batch_id": "A12",
+    "volumes": [
+      2
+    ],
+    "unit_start": 332,
+    "unit_end": 333,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 321,
+    "chapter_end": 322,
+    "line_start": 75413,
+    "line_end": 76196,
+    "char_start": 1419099,
+    "char_end": 1434139,
+    "non_whitespace_chars": 12692,
+    "titles": [
+      "第九十章 一人挡群臣",
+      "第九十一章 收徒"
+    ]
+  },
+  {
+    "segment_id": "segment-121",
+    "index": 121,
+    "batch_id": "A13",
+    "volumes": [
+      2
+    ],
+    "unit_start": 334,
+    "unit_end": 336,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 323,
+    "chapter_end": 325,
+    "line_start": 76197,
+    "line_end": 76890,
+    "char_start": 1434139,
+    "char_end": 1447075,
+    "non_whitespace_chars": 10860,
+    "titles": [
+      "第九十二章 兑现承诺",
+      "第九十三章 坑",
+      "第九十四章 李妙真入京"
+    ]
+  },
+  {
+    "segment_id": "segment-122",
+    "index": 122,
+    "batch_id": "A13",
+    "volumes": [
+      2
+    ],
+    "unit_start": 337,
+    "unit_end": 339,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 326,
+    "chapter_end": 328,
+    "line_start": 76891,
+    "line_end": 77650,
+    "char_start": 1447075,
+    "char_end": 1461661,
+    "non_whitespace_chars": 12312,
+    "titles": [
+      "第九十五章 苏苏：小朋友，我是鬼",
+      "第九十六章 尸体身份",
+      "第九十七章 苏家往事"
+    ]
+  },
+  {
+    "segment_id": "segment-123",
+    "index": 123,
+    "batch_id": "A13",
+    "volumes": [
+      2
+    ],
+    "unit_start": 340,
+    "unit_end": 341,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 329,
+    "chapter_end": 330,
+    "line_start": 77651,
+    "line_end": 78194,
+    "char_start": 1461661,
+    "char_end": 1472075,
+    "non_whitespace_chars": 8786,
+    "titles": [
+      "第九十八章 殿试",
+      "第九十九章 战书"
+    ]
+  },
+  {
+    "segment_id": "segment-124",
+    "index": 124,
+    "batch_id": "A13",
+    "volumes": [
+      2
+    ],
+    "unit_start": 342,
+    "unit_end": 342,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 331,
+    "chapter_end": 331,
+    "line_start": 78195,
+    "line_end": 78674,
+    "char_start": 1472075,
+    "char_end": 1481916,
+    "non_whitespace_chars": 8403,
+    "titles": [
+      "第一百章 许七安：没人能薅我羊毛"
+    ]
+  },
+  {
+    "segment_id": "segment-125",
+    "index": 125,
+    "batch_id": "A13",
+    "volumes": [
+      2
+    ],
+    "unit_start": 343,
+    "unit_end": 344,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 332,
+    "chapter_end": 333,
+    "line_start": 78675,
+    "line_end": 79384,
+    "char_start": 1481916,
+    "char_end": 1495676,
+    "non_whitespace_chars": 11634,
+    "titles": [
+      "第一百零一章 他来了",
+      "第一百零二章 神功小成"
+    ]
+  },
+  {
+    "segment_id": "segment-126",
+    "index": 126,
+    "batch_id": "A13",
+    "volumes": [
+      2
+    ],
+    "unit_start": 345,
+    "unit_end": 347,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 334,
+    "chapter_end": 336,
+    "line_start": 79385,
+    "line_end": 79974,
+    "char_start": 1495676,
+    "char_end": 1507475,
+    "non_whitespace_chars": 10035,
+    "titles": [
+      "第一百零三章 出乎意料的手段",
+      "第一百零四章 复命",
+      "第一百零五章 问题"
+    ]
+  },
+  {
+    "segment_id": "segment-127",
+    "index": 127,
+    "batch_id": "A13",
+    "volumes": [
+      2
+    ],
+    "unit_start": 348,
+    "unit_end": 350,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 337,
+    "chapter_end": 339,
+    "line_start": 79975,
+    "line_end": 80612,
+    "char_start": 1507475,
+    "char_end": 1521426,
+    "non_whitespace_chars": 12043,
+    "titles": [
+      "第一百零六章 初见端倪",
+      "第一百零七章 草蛇灰线",
+      "第一百零八章 杨千幻出关"
+    ]
+  },
+  {
+    "segment_id": "segment-128",
+    "index": 128,
+    "batch_id": "A13",
+    "volumes": [
+      2
+    ],
+    "unit_start": 351,
+    "unit_end": 353,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 340,
+    "chapter_end": 342,
+    "line_start": 80613,
+    "line_end": 81338,
+    "char_start": 1521426,
+    "char_end": 1535723,
+    "non_whitespace_chars": 12125,
+    "titles": [
+      "第一百零九章 他，快成了",
+      "第一百一十章 参观司天监",
+      "第一百一十一章 生命炼金术"
+    ]
+  },
+  {
+    "segment_id": "segment-129",
+    "index": 129,
+    "batch_id": "A13",
+    "volumes": [
+      2
+    ],
+    "unit_start": 354,
+    "unit_end": 356,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 343,
+    "chapter_end": 345,
+    "line_start": 81339,
+    "line_end": 82042,
+    "char_start": 1535723,
+    "char_end": 1549087,
+    "non_whitespace_chars": 11258,
+    "titles": [
+      "第一百一十二章 朝廷委任",
+      "第一百一十三章 北行",
+      "第一百一十四章 刷马桶"
+    ]
+  },
+  {
+    "segment_id": "segment-130",
+    "index": 130,
+    "batch_id": "A13",
+    "volumes": [
+      2
+    ],
+    "unit_start": 357,
+    "unit_end": 358,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 346,
+    "chapter_end": 347,
+    "line_start": 82043,
+    "line_end": 82626,
+    "char_start": 1549087,
+    "char_end": 1560244,
+    "non_whitespace_chars": 9409,
+    "titles": [
+      "第一百一十五章 拔刀",
+      "第一百一十六章 夜谈"
+    ]
+  },
+  {
+    "segment_id": "segment-131",
+    "index": 131,
+    "batch_id": "A14",
+    "volumes": [
+      2
+    ],
+    "unit_start": 359,
+    "unit_end": 360,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 348,
+    "chapter_end": 349,
+    "line_start": 82627,
+    "line_end": 83164,
+    "char_start": 1560244,
+    "char_end": 1570497,
+    "non_whitespace_chars": 8643,
+    "titles": [
+      "第一百一十七章 分析王妃随行的原因",
+      "第一百一十八章 埋伏"
+    ]
+  },
+  {
+    "segment_id": "segment-132",
+    "index": 132,
+    "batch_id": "A14",
+    "volumes": [
+      2
+    ],
+    "unit_start": 361,
+    "unit_end": 363,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 350,
+    "chapter_end": 352,
+    "line_start": 83165,
+    "line_end": 83952,
+    "char_start": 1570497,
+    "char_end": 1585229,
+    "non_whitespace_chars": 12374,
+    "titles": [
+      "第一百一十九章 谁来救救我",
+      "第一百二十章 逃亡计划",
+      "第一百二十一章 神威凛凛许银锣"
+    ]
+  },
+  {
+    "segment_id": "segment-133",
+    "index": 133,
+    "batch_id": "A14",
+    "volumes": [
+      2
+    ],
+    "unit_start": 364,
+    "unit_end": 365,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 353,
+    "chapter_end": 354,
+    "line_start": 83953,
+    "line_end": 84658,
+    "char_start": 1585229,
+    "char_end": 1598623,
+    "non_whitespace_chars": 11279,
+    "titles": [
+      "第一百二十二章 许七安的谋划（一）",
+      "第一百二十三章 王妃的秘密"
+    ]
+  },
+  {
+    "segment_id": "segment-134",
+    "index": 134,
+    "batch_id": "A14",
+    "volumes": [
+      2
+    ],
+    "unit_start": 366,
+    "unit_end": 368,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 355,
+    "chapter_end": 357,
+    "line_start": 84659,
+    "line_end": 85412,
+    "char_start": 1598623,
+    "char_end": 1612964,
+    "non_whitespace_chars": 12085,
+    "titles": [
+      "第一百二十四章 撸手串",
+      "第一百二十五章 使团抵达北境",
+      "第一百二十六章 问询使团"
+    ]
+  },
+  {
+    "segment_id": "segment-135",
+    "index": 135,
+    "batch_id": "A14",
+    "volumes": [
+      2
+    ],
+    "unit_start": 369,
+    "unit_end": 371,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 358,
+    "chapter_end": 360,
+    "line_start": 85413,
+    "line_end": 86102,
+    "char_start": 1612964,
+    "char_end": 1626614,
+    "non_whitespace_chars": 11586,
+    "titles": [
+      "第一百二十七章 李妙真的传书",
+      "第一百二十八章 三黄县",
+      "第一百二十九章 暗子"
+    ]
+  },
+  {
+    "segment_id": "segment-136",
+    "index": 136,
+    "batch_id": "A14",
+    "volumes": [
+      2
+    ],
+    "unit_start": 372,
+    "unit_end": 374,
+    "unit_count": 3,
+    "narrative_units": 2,
+    "chapter_start": 361,
+    "chapter_end": 362,
+    "line_start": 86103,
+    "line_end": 86720,
+    "char_start": 1626614,
+    "char_end": 1638610,
+    "non_whitespace_chars": 10149,
+    "titles": [
+      "八月总结",
+      "第一百三十章 许七安的截杀计划",
+      "第一百三十一章 全是谎言"
+    ]
+  },
+  {
+    "segment_id": "segment-137",
+    "index": 137,
+    "batch_id": "A14",
+    "volumes": [
+      2
+    ],
+    "unit_start": 375,
+    "unit_end": 376,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 363,
+    "chapter_end": 364,
+    "line_start": 86721,
+    "line_end": 87232,
+    "char_start": 1638610,
+    "char_end": 1649071,
+    "non_whitespace_chars": 8929,
+    "titles": [
+      "第一百三十二章 真凶",
+      "第一百三十三章 我很中意他"
+    ]
+  },
+  {
+    "segment_id": "segment-138",
+    "index": 138,
+    "batch_id": "A14",
+    "volumes": [
+      2
+    ],
+    "unit_start": 377,
+    "unit_end": 378,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 365,
+    "chapter_end": 366,
+    "line_start": 87233,
+    "line_end": 87842,
+    "char_start": 1649071,
+    "char_end": 1660653,
+    "non_whitespace_chars": 9756,
+    "titles": [
+      "第一百三十四章 妖军过境",
+      "第一百三十五章 白马银枪李妙真"
+    ]
+  },
+  {
+    "segment_id": "segment-139",
+    "index": 139,
+    "batch_id": "A14",
+    "volumes": [
+      2
+    ],
+    "unit_start": 379,
+    "unit_end": 381,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 367,
+    "chapter_end": 369,
+    "line_start": 87843,
+    "line_end": 88488,
+    "char_start": 1660653,
+    "char_end": 1673814,
+    "non_whitespace_chars": 11229,
+    "titles": [
+      "第一百三十六章 错综复杂",
+      "第一百三十七章 碰头",
+      "第一百三十八章 遇袭"
+    ]
+  },
+  {
+    "segment_id": "segment-140",
+    "index": 140,
+    "batch_id": "A14",
+    "volumes": [
+      2
+    ],
+    "unit_start": 382,
+    "unit_end": 383,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 370,
+    "chapter_end": 371,
+    "line_start": 88489,
+    "line_end": 89224,
+    "char_start": 1673814,
+    "char_end": 1687984,
+    "non_whitespace_chars": 11966,
+    "titles": [
+      "第一百三十九章 共情",
+      "第一百四十章 四方动"
+    ]
+  },
+  {
+    "segment_id": "segment-141",
+    "index": 141,
+    "batch_id": "A15",
+    "volumes": [
+      2
+    ],
+    "unit_start": 384,
+    "unit_end": 385,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 372,
+    "chapter_end": 373,
+    "line_start": 89225,
+    "line_end": 89934,
+    "char_start": 1687984,
+    "char_end": 1701445,
+    "non_whitespace_chars": 11335,
+    "titles": [
+      "第一百四十一章 攻城",
+      "第一百四十二章 镇国剑"
+    ]
+  },
+  {
+    "segment_id": "segment-142",
+    "index": 142,
+    "batch_id": "A15",
+    "volumes": [
+      2
+    ],
+    "unit_start": 386,
+    "unit_end": 387,
+    "unit_count": 2,
+    "narrative_units": 1,
+    "chapter_start": 374,
+    "chapter_end": 374,
+    "line_start": 89935,
+    "line_end": 90564,
+    "char_start": 1701445,
+    "char_end": 1713190,
+    "non_whitespace_chars": 9860,
+    "titles": [
+      "第一百四十三章 人无道，天罚之",
+      "白银盟感谢单章。"
+    ]
+  },
+  {
+    "segment_id": "segment-143",
+    "index": 143,
+    "batch_id": "A15",
+    "volumes": [
+      2
+    ],
+    "unit_start": 388,
+    "unit_end": 388,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 375,
+    "chapter_end": 375,
+    "line_start": 90565,
+    "line_end": 91202,
+    "char_start": 1713190,
+    "char_end": 1724362,
+    "non_whitespace_chars": 9260,
+    "titles": [
+      "第一百四十四章 复仇者"
+    ]
+  },
+  {
+    "segment_id": "segment-144",
+    "index": 144,
+    "batch_id": "A15",
+    "volumes": [
+      2
+    ],
+    "unit_start": 389,
+    "unit_end": 390,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 376,
+    "chapter_end": 377,
+    "line_start": 91203,
+    "line_end": 91718,
+    "char_start": 1724362,
+    "char_end": 1734616,
+    "non_whitespace_chars": 8710,
+    "titles": [
+      "第一百四十五章 作揖",
+      "第一百四十六章 复盘"
+    ]
+  },
+  {
+    "segment_id": "segment-145",
+    "index": 145,
+    "batch_id": "A15",
+    "volumes": [
+      2
+    ],
+    "unit_start": 391,
+    "unit_end": 391,
+    "unit_count": 1,
+    "narrative_units": 0,
+    "chapter_start": null,
+    "chapter_end": null,
+    "line_start": 91719,
+    "line_end": 92430,
+    "char_start": 1734616,
+    "char_end": 1741985,
+    "non_whitespace_chars": 5235,
+    "titles": [
+      "百盟感谢章"
+    ]
+  },
+  {
+    "segment_id": "segment-146",
+    "index": 146,
+    "batch_id": "A15",
+    "volumes": [
+      2
+    ],
+    "unit_start": 392,
+    "unit_end": 392,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 378,
+    "chapter_end": 378,
+    "line_start": 92431,
+    "line_end": 92944,
+    "char_start": 1741985,
+    "char_end": 1751925,
+    "non_whitespace_chars": 8400,
+    "titles": [
+      "第一百四十七章 回京"
+    ]
+  },
+  {
+    "segment_id": "segment-147",
+    "index": 147,
+    "batch_id": "A15",
+    "volumes": [
+      2
+    ],
+    "unit_start": 393,
+    "unit_end": 394,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 379,
+    "chapter_end": 380,
+    "line_start": 92945,
+    "line_end": 93750,
+    "char_start": 1751925,
+    "char_end": 1766943,
+    "non_whitespace_chars": 12604,
+    "titles": [
+      "第一百四十八章 三气元景帝",
+      "第一百四十八章 三气元景帝"
+    ]
+  },
+  {
+    "segment_id": "segment-148",
+    "index": 148,
+    "batch_id": "A15",
+    "volumes": [
+      2
+    ],
+    "unit_start": 395,
+    "unit_end": 396,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 381,
+    "chapter_end": 382,
+    "line_start": 93751,
+    "line_end": 94294,
+    "char_start": 1766943,
+    "char_end": 1777667,
+    "non_whitespace_chars": 9096,
+    "titles": [
+      "第一百四十九章 首辅大人，楚州出事了",
+      "第一百五十章 骂！"
+    ]
+  },
+  {
+    "segment_id": "segment-149",
+    "index": 149,
+    "batch_id": "A15",
+    "volumes": [
+      2
+    ],
+    "unit_start": 397,
+    "unit_end": 398,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 383,
+    "chapter_end": 384,
+    "line_start": 94295,
+    "line_end": 94888,
+    "char_start": 1777667,
+    "char_end": 1789174,
+    "non_whitespace_chars": 9729,
+    "titles": [
+      "第一百五十一章 暗流汹涌",
+      "第一百五十二章 开幕（一）"
+    ]
+  },
+  {
+    "segment_id": "segment-150",
+    "index": 150,
+    "batch_id": "A15",
+    "volumes": [
+      2
+    ],
+    "unit_start": 399,
+    "unit_end": 400,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 385,
+    "chapter_end": 386,
+    "line_start": 94889,
+    "line_end": 95372,
+    "char_start": 1789174,
+    "char_end": 1798793,
+    "non_whitespace_chars": 8171,
+    "titles": [
+      "第一百五十三章 开幕（二）",
+      "第一百五十四章 开幕（三）"
+    ]
+  },
+  {
+    "segment_id": "segment-151",
+    "index": 151,
+    "batch_id": "A16",
+    "volumes": [
+      2
+    ],
+    "unit_start": 401,
+    "unit_end": 401,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 387,
+    "chapter_end": 387,
+    "line_start": 95373,
+    "line_end": 96028,
+    "char_start": 1798793,
+    "char_end": 1810990,
+    "non_whitespace_chars": 10231,
+    "titles": [
+      "第一百五十五章 回家（万字大章，求月票）"
+    ]
+  },
+  {
+    "segment_id": "segment-152",
+    "index": 152,
+    "batch_id": "A16",
+    "volumes": [
+      2
+    ],
+    "unit_start": 402,
+    "unit_end": 402,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 388,
+    "chapter_end": 388,
+    "line_start": 96029,
+    "line_end": 96824,
+    "char_start": 1810990,
+    "char_end": 1825005,
+    "non_whitespace_chars": 11629,
+    "titles": [
+      "第一百五十六章 怒！（万字大章）"
+    ]
+  },
+  {
+    "segment_id": "segment-153",
+    "index": 153,
+    "batch_id": "A16",
+    "volumes": [
+      2
+    ],
+    "unit_start": 403,
+    "unit_end": 403,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 389,
+    "chapter_end": 389,
+    "line_start": 96825,
+    "line_end": 97418,
+    "char_start": 1825005,
+    "char_end": 1835806,
+    "non_whitespace_chars": 9021,
+    "titles": [
+      "第一百五十七章 认错（9000大章）"
+    ]
+  },
+  {
+    "segment_id": "segment-154",
+    "index": 154,
+    "batch_id": "A16",
+    "volumes": [
+      2
+    ],
+    "unit_start": 404,
+    "unit_end": 404,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 390,
+    "chapter_end": 390,
+    "line_start": 97419,
+    "line_end": 98012,
+    "char_start": 1835806,
+    "char_end": 1846584,
+    "non_whitespace_chars": 8998,
+    "titles": [
+      "第一百五十八章 罪己诏"
+    ]
+  },
+  {
+    "segment_id": "segment-155",
+    "index": 155,
+    "batch_id": "A16",
+    "volumes": [
+      2
+    ],
+    "unit_start": 405,
+    "unit_end": 407,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 391,
+    "chapter_end": 393,
+    "line_start": 98013,
+    "line_end": 98806,
+    "char_start": 1846584,
+    "char_end": 1860815,
+    "non_whitespace_chars": 11855,
+    "titles": [
+      "第一百五十八章 罪己诏",
+      "第一百五十九章 问灵",
+      "第一百六十章 《九州异兽篇》"
+    ]
+  },
+  {
+    "segment_id": "segment-156",
+    "index": 156,
+    "batch_id": "A16",
+    "volumes": [
+      2
+    ],
+    "unit_start": 408,
+    "unit_end": 409,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 394,
+    "chapter_end": 395,
+    "line_start": 98807,
+    "line_end": 99552,
+    "char_start": 1860815,
+    "char_end": 1874577,
+    "non_whitespace_chars": 11528,
+    "titles": [
+      "第一百六十一章 召唤",
+      "第一百六十二章 陈年旧案"
+    ]
+  },
+  {
+    "segment_id": "segment-157",
+    "index": 157,
+    "batch_id": "A16",
+    "volumes": [
+      2
+    ],
+    "unit_start": 410,
+    "unit_end": 412,
+    "unit_count": 3,
+    "narrative_units": 2,
+    "chapter_start": 396,
+    "chapter_end": 397,
+    "line_start": 99553,
+    "line_end": 100162,
+    "char_start": 1874577,
+    "char_end": 1885727,
+    "non_whitespace_chars": 9327,
+    "titles": [
+      "盟主感谢章",
+      "第一百六十三章 被抛弃的王妃",
+      "第一百六十四章 莲子成熟在即"
+    ]
+  },
+  {
+    "segment_id": "segment-158",
+    "index": 158,
+    "batch_id": "A16",
+    "volumes": [
+      2
+    ],
+    "unit_start": 413,
+    "unit_end": 415,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 398,
+    "chapter_end": 400,
+    "line_start": 100163,
+    "line_end": 100880,
+    "char_start": 1885727,
+    "char_end": 1900397,
+    "non_whitespace_chars": 12522,
+    "titles": [
+      "第一百六十五章 屏蔽天机",
+      "第一百六十六章 等一个家伙",
+      "第一百六十七章 去剑州"
+    ]
+  },
+  {
+    "segment_id": "segment-159",
+    "index": 159,
+    "batch_id": "A16",
+    "volumes": [
+      2
+    ],
+    "unit_start": 416,
+    "unit_end": 417,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 401,
+    "chapter_end": 402,
+    "line_start": 100881,
+    "line_end": 101612,
+    "char_start": 1900397,
+    "char_end": 1915138,
+    "non_whitespace_chars": 12549,
+    "titles": [
+      "第一百六十八章 地书碎片持有者——许七安",
+      "第一百六十九章 面子"
+    ]
+  },
+  {
+    "segment_id": "segment-160",
+    "index": 160,
+    "batch_id": "A16",
+    "volumes": [
+      2
+    ],
+    "unit_start": 418,
+    "unit_end": 420,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 403,
+    "chapter_end": 405,
+    "line_start": 101613,
+    "line_end": 102336,
+    "char_start": 1915138,
+    "char_end": 1929295,
+    "non_whitespace_chars": 11991,
+    "titles": [
+      "第一百七十章 退去",
+      "第一百七十一章 一臂一法器",
+      "第一百七十二章 报仇不隔夜"
+    ]
+  },
+  {
+    "segment_id": "segment-161",
+    "index": 161,
+    "batch_id": "A17",
+    "volumes": [
+      2
+    ],
+    "unit_start": 421,
+    "unit_end": 423,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 406,
+    "chapter_end": 408,
+    "line_start": 102337,
+    "line_end": 103210,
+    "char_start": 1929295,
+    "char_end": 1944925,
+    "non_whitespace_chars": 13014,
+    "titles": [
+      "第一百七十三章 死战",
+      "第一百七十四章 斩敌",
+      "第一百七十五章 底牌"
+    ]
+  },
+  {
+    "segment_id": "segment-162",
+    "index": 162,
+    "batch_id": "A17",
+    "volumes": [
+      2
+    ],
+    "unit_start": 424,
+    "unit_end": 425,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 409,
+    "chapter_end": 410,
+    "line_start": 103211,
+    "line_end": 103856,
+    "char_start": 1944925,
+    "char_end": 1957169,
+    "non_whitespace_chars": 10310,
+    "titles": [
+      "第一百七十六章 仇谦的身份",
+      "第一百七十七章 武林盟的规矩"
+    ]
+  },
+  {
+    "segment_id": "segment-163",
+    "index": 163,
+    "batch_id": "A17",
+    "volumes": [
+      2
+    ],
+    "unit_start": 426,
+    "unit_end": 427,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 411,
+    "chapter_end": 412,
+    "line_start": 103857,
+    "line_end": 104452,
+    "char_start": 1957169,
+    "char_end": 1968070,
+    "non_whitespace_chars": 9117,
+    "titles": [
+      "第一百七十八章 三品？",
+      "第一百七十九章 许七安vs曹青阳"
+    ]
+  },
+  {
+    "segment_id": "segment-164",
+    "index": 164,
+    "batch_id": "A17",
+    "volumes": [
+      2
+    ],
+    "unit_start": 428,
+    "unit_end": 430,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 413,
+    "chapter_end": 415,
+    "line_start": 104453,
+    "line_end": 105268,
+    "char_start": 1968070,
+    "char_end": 1982769,
+    "non_whitespace_chars": 12257,
+    "titles": [
+      "第一百八十章 出拳",
+      "一百八十一章 莲子成熟",
+      "第一百八十二章 女子国师【中秋快乐】"
+    ]
+  },
+  {
+    "segment_id": "segment-165",
+    "index": 165,
+    "batch_id": "A17",
+    "volumes": [
+      2
+    ],
+    "unit_start": 431,
+    "unit_end": 433,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 416,
+    "chapter_end": 418,
+    "line_start": 105269,
+    "line_end": 106064,
+    "char_start": 1982769,
+    "char_end": 1997337,
+    "non_whitespace_chars": 12186,
+    "titles": [
+      "第一百八十三章 上猫本能",
+      "第一百八十四章 分莲子",
+      "第一百八十五章 点化佩刀"
+    ]
+  },
+  {
+    "segment_id": "segment-166",
+    "index": 166,
+    "batch_id": "A17",
+    "volumes": [
+      2
+    ],
+    "unit_start": 434,
+    "unit_end": 436,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 419,
+    "chapter_end": 421,
+    "line_start": 106065,
+    "line_end": 106864,
+    "char_start": 1997337,
+    "char_end": 2011768,
+    "non_whitespace_chars": 12037,
+    "titles": [
+      "第一百八十六章 为刀取名",
+      "第一百八十七章 元景帝：朕的莲子呢",
+      "第一百八十八章 真心话大冒险"
+    ]
+  },
+  {
+    "segment_id": "segment-167",
+    "index": 167,
+    "batch_id": "A17",
+    "volumes": [
+      2
+    ],
+    "unit_start": 437,
+    "unit_end": 438,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 422,
+    "chapter_end": 423,
+    "line_start": 106865,
+    "line_end": 107398,
+    "char_start": 2011768,
+    "char_end": 2022069,
+    "non_whitespace_chars": 8703,
+    "titles": [
+      "第一百八十九章 保护",
+      "第一百九十章 许七安：我鱼塘里没有废鱼"
+    ]
+  },
+  {
+    "segment_id": "segment-168",
+    "index": 168,
+    "batch_id": "A17",
+    "volumes": [
+      2
+    ],
+    "unit_start": 439,
+    "unit_end": 440,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 424,
+    "chapter_end": 425,
+    "line_start": 107399,
+    "line_end": 108062,
+    "char_start": 2022069,
+    "char_end": 2034712,
+    "non_whitespace_chars": 10655,
+    "titles": [
+      "第一百九十一章 暗流汹涌",
+      "第一百九十二章 许七安：二郎，大哥教你养鱼套路"
+    ]
+  },
+  {
+    "segment_id": "segment-169",
+    "index": 169,
+    "batch_id": "A17",
+    "volumes": [
+      2
+    ],
+    "unit_start": 441,
+    "unit_end": 443,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 426,
+    "chapter_end": 428,
+    "line_start": 108063,
+    "line_end": 108800,
+    "char_start": 2034712,
+    "char_end": 2049427,
+    "non_whitespace_chars": 12507,
+    "titles": [
+      "第一百九十三章 见临安",
+      "第一百九十四章 索要报酬",
+      "第一百九十五章 消失的起居郎"
+    ]
+  },
+  {
+    "segment_id": "segment-170",
+    "index": 170,
+    "batch_id": "A17",
+    "volumes": [
+      2
+    ],
+    "unit_start": 444,
+    "unit_end": 446,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 429,
+    "chapter_end": 431,
+    "line_start": 108801,
+    "line_end": 109608,
+    "char_start": 2049427,
+    "char_end": 2064112,
+    "non_whitespace_chars": 12267,
+    "titles": [
+      "第一百九十六章 卖身契",
+      "第一百九十七章 舞",
+      "第一百九十八章 遗物"
+    ]
+  },
+  {
+    "segment_id": "segment-171",
+    "index": 171,
+    "batch_id": "A18",
+    "volumes": [
+      2
+    ],
+    "unit_start": 447,
+    "unit_end": 449,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 432,
+    "chapter_end": 434,
+    "line_start": 109609,
+    "line_end": 110332,
+    "char_start": 2064112,
+    "char_end": 2077548,
+    "non_whitespace_chars": 11270,
+    "titles": [
+      "第一百九十九章 浮香的小故事",
+      "第两百章 故事的解析",
+      "第两百零一章 恒远的秘密"
+    ]
+  },
+  {
+    "segment_id": "segment-172",
+    "index": 172,
+    "batch_id": "A18",
+    "volumes": [
+      2
+    ],
+    "unit_start": 450,
+    "unit_end": 452,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 435,
+    "chapter_end": 437,
+    "line_start": 110333,
+    "line_end": 111016,
+    "char_start": 2077548,
+    "char_end": 2091018,
+    "non_whitespace_chars": 11424,
+    "titles": [
+      "第两百零二章 洛玉衡的秘密",
+      "第两百零三章 密谈",
+      "第两百零四章 妖蛮使团"
+    ]
+  },
+  {
+    "segment_id": "segment-173",
+    "index": 173,
+    "batch_id": "A18",
+    "volumes": [
+      2
+    ],
+    "unit_start": 453,
+    "unit_end": 453,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 438,
+    "chapter_end": 438,
+    "line_start": 111017,
+    "line_end": 111458,
+    "char_start": 2091018,
+    "char_end": 2099650,
+    "non_whitespace_chars": 7308,
+    "titles": [
+      "第两百零五章 大儒裴满西楼"
+    ]
+  },
+  {
+    "segment_id": "segment-174",
+    "index": 174,
+    "batch_id": "A18",
+    "volumes": [
+      2
+    ],
+    "unit_start": 454,
+    "unit_end": 454,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 439,
+    "chapter_end": 439,
+    "line_start": 111459,
+    "line_end": 112136,
+    "char_start": 2099650,
+    "char_end": 2111721,
+    "non_whitespace_chars": 10039,
+    "titles": [
+      "第两百零六章 文会（万字大章）"
+    ]
+  },
+  {
+    "segment_id": "segment-175",
+    "index": 175,
+    "batch_id": "A18",
+    "volumes": [
+      2
+    ],
+    "unit_start": 455,
+    "unit_end": 457,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 440,
+    "chapter_end": 442,
+    "line_start": 112137,
+    "line_end": 112900,
+    "char_start": 2111721,
+    "char_end": 2126448,
+    "non_whitespace_chars": 12441,
+    "titles": [
+      "第两百零七章 各方",
+      "第两百零八章 天地会的夜谈会",
+      "第两百零九章 一号的主动"
+    ]
+  },
+  {
+    "segment_id": "segment-176",
+    "index": 176,
+    "batch_id": "A18",
+    "volumes": [
+      2
+    ],
+    "unit_start": 458,
+    "unit_end": 460,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 443,
+    "chapter_end": 445,
+    "line_start": 112901,
+    "line_end": 113696,
+    "char_start": 2126448,
+    "char_end": 2141604,
+    "non_whitespace_chars": 12774,
+    "titles": [
+      "第两百一十章 王思慕的震惊",
+      "第两百一十一章 忌惮",
+      "第一百一十二章 大巫师"
+    ]
+  },
+  {
+    "segment_id": "segment-177",
+    "index": 177,
+    "batch_id": "A18",
+    "volumes": [
+      2
+    ],
+    "unit_start": 461,
+    "unit_end": 463,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 446,
+    "chapter_end": 448,
+    "line_start": 113697,
+    "line_end": 114444,
+    "char_start": 2141604,
+    "char_end": 2156782,
+    "non_whitespace_chars": 12940,
+    "titles": [
+      "第一百一十三章 妙计",
+      "第一百一十四章 就这？",
+      "第一百一十五章 地书开通新功能"
+    ]
+  },
+  {
+    "segment_id": "segment-178",
+    "index": 178,
+    "batch_id": "A18",
+    "volumes": [
+      2
+    ],
+    "unit_start": 464,
+    "unit_end": 464,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 449,
+    "chapter_end": 449,
+    "line_start": 114445,
+    "line_end": 114784,
+    "char_start": 2156782,
+    "char_end": 2163016,
+    "non_whitespace_chars": 5216,
+    "titles": [
+      "第一百一十六章 半生"
+    ]
+  },
+  {
+    "segment_id": "segment-179",
+    "index": 179,
+    "batch_id": "A18",
+    "volumes": [
+      2
+    ],
+    "unit_start": 465,
+    "unit_end": 465,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 450,
+    "chapter_end": 450,
+    "line_start": 114785,
+    "line_end": 115018,
+    "char_start": 2163016,
+    "char_end": 2172371,
+    "non_whitespace_chars": 8655,
+    "titles": [
+      "第一百一十七章 敲鼓"
+    ]
+  },
+  {
+    "segment_id": "segment-180",
+    "index": 180,
+    "batch_id": "A18",
+    "volumes": [
+      2
+    ],
+    "unit_start": 466,
+    "unit_end": 467,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 451,
+    "chapter_end": 452,
+    "line_start": 115019,
+    "line_end": 115562,
+    "char_start": 2172371,
+    "char_end": 2184560,
+    "non_whitespace_chars": 10548,
+    "titles": [
+      "第一百一十八章 知己",
+      "第两百一十九章 一号身份"
+    ]
+  },
+  {
+    "segment_id": "segment-181",
+    "index": 181,
+    "batch_id": "A19",
+    "volumes": [
+      2
+    ],
+    "unit_start": 468,
+    "unit_end": 469,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 453,
+    "chapter_end": 454,
+    "line_start": 115563,
+    "line_end": 116122,
+    "char_start": 2184560,
+    "char_end": 2196137,
+    "non_whitespace_chars": 9888,
+    "titles": [
+      "第两百二十章 初步探索",
+      "第两百二十一章 国师的建议"
+    ]
+  },
+  {
+    "segment_id": "segment-182",
+    "index": 182,
+    "batch_id": "A19",
+    "volumes": [
+      2
+    ],
+    "unit_start": 470,
+    "unit_end": 471,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 455,
+    "chapter_end": 456,
+    "line_start": 116123,
+    "line_end": 116790,
+    "char_start": 2196137,
+    "char_end": 2210036,
+    "non_whitespace_chars": 11877,
+    "titles": [
+      "第两百二十二章 贞德26年（大章奉上）",
+      "第两百二十三章 南苑"
+    ]
+  },
+  {
+    "segment_id": "segment-183",
+    "index": 183,
+    "batch_id": "A19",
+    "volumes": [
+      2
+    ],
+    "unit_start": 472,
+    "unit_end": 473,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 457,
+    "chapter_end": 458,
+    "line_start": 116791,
+    "line_end": 117256,
+    "char_start": 2210036,
+    "char_end": 2219827,
+    "non_whitespace_chars": 8377,
+    "titles": [
+      "第两百二十四章 源头之人（感谢“快点......”的白银盟打赏）",
+      "第两百二十五章 天地会小群体坦诚布公"
+    ]
+  },
+  {
+    "segment_id": "segment-184",
+    "index": 184,
+    "batch_id": "A19",
+    "volumes": [
+      2
+    ],
+    "unit_start": 474,
+    "unit_end": 475,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 459,
+    "chapter_end": 460,
+    "line_start": 117257,
+    "line_end": 117882,
+    "char_start": 2219827,
+    "char_end": 2232319,
+    "non_whitespace_chars": 10618,
+    "titles": [
+      "第两百二十六章 各方（大章）",
+      "第两百二十七章 消失的真相"
+    ]
+  },
+  {
+    "segment_id": "segment-185",
+    "index": 185,
+    "batch_id": "A19",
+    "volumes": [
+      2
+    ],
+    "unit_start": 476,
+    "unit_end": 477,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 461,
+    "chapter_end": 462,
+    "line_start": 117883,
+    "line_end": 118432,
+    "char_start": 2232319,
+    "char_end": 2242714,
+    "non_whitespace_chars": 8708,
+    "titles": [
+      "第两百二十八章 反向社死",
+      "第两百二十九章 人去楼空"
+    ]
+  },
+  {
+    "segment_id": "segment-186",
+    "index": 186,
+    "batch_id": "A19",
+    "volumes": [
+      2
+    ],
+    "unit_start": 478,
+    "unit_end": 479,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 463,
+    "chapter_end": 464,
+    "line_start": 118433,
+    "line_end": 118960,
+    "char_start": 2242714,
+    "char_end": 2253601,
+    "non_whitespace_chars": 9283,
+    "titles": [
+      "第两百三十章 部分真相",
+      "第两百三十一章 探索先帝墓"
+    ]
+  },
+  {
+    "segment_id": "segment-187",
+    "index": 187,
+    "batch_id": "A19",
+    "volumes": [
+      2
+    ],
+    "unit_start": 480,
+    "unit_end": 480,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 465,
+    "chapter_end": 465,
+    "line_start": 118961,
+    "line_end": 119304,
+    "char_start": 2253601,
+    "char_end": 2272763,
+    "non_whitespace_chars": 18115,
+    "titles": [
+      "第两百三十二章 奇兵"
+    ]
+  },
+  {
+    "segment_id": "segment-188",
+    "index": 188,
+    "batch_id": "A19",
+    "volumes": [
+      2
+    ],
+    "unit_start": 481,
+    "unit_end": 483,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 466,
+    "chapter_end": 468,
+    "line_start": 119305,
+    "line_end": 120160,
+    "char_start": 2272763,
+    "char_end": 2288481,
+    "non_whitespace_chars": 13132,
+    "titles": [
+      "第两百三十三章 勇气可嘉",
+      "第三百三十四章 疼吧",
+      "第三百三十五章 魏渊的底牌"
+    ]
+  },
+  {
+    "segment_id": "segment-189",
+    "index": 189,
+    "batch_id": "A19",
+    "volumes": [
+      2
+    ],
+    "unit_start": 484,
+    "unit_end": 485,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 469,
+    "chapter_end": 470,
+    "line_start": 120161,
+    "line_end": 121015,
+    "char_start": 2288481,
+    "char_end": 2302383,
+    "non_whitespace_chars": 11318,
+    "titles": [
+      "第两百三十六章 国士无双",
+      "第两百三十七章 噩耗"
+    ]
+  },
+  {
+    "segment_id": "segment-190",
+    "index": 190,
+    "batch_id": "A19",
+    "volumes": [
+      2
+    ],
+    "unit_start": 486,
+    "unit_end": 487,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 471,
+    "chapter_end": 472,
+    "line_start": 121016,
+    "line_end": 121587,
+    "char_start": 2302383,
+    "char_end": 2312339,
+    "non_whitespace_chars": 8227,
+    "titles": [
+      "第两百三十八章 送终",
+      "第两百三十九章 领头者"
+    ]
+  },
+  {
+    "segment_id": "segment-191",
+    "index": 191,
+    "batch_id": "A20",
+    "volumes": [
+      2
+    ],
+    "unit_start": 488,
+    "unit_end": 488,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 473,
+    "chapter_end": 473,
+    "line_start": 121588,
+    "line_end": 121961,
+    "char_start": 2312339,
+    "char_end": 2319787,
+    "non_whitespace_chars": 6311,
+    "titles": [
+      "第两百四十章 攻城"
+    ]
+  },
+  {
+    "segment_id": "segment-192",
+    "index": 192,
+    "batch_id": "A20",
+    "volumes": [
+      2
+    ],
+    "unit_start": 489,
+    "unit_end": 489,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 474,
+    "chapter_end": 474,
+    "line_start": 121962,
+    "line_end": 122621,
+    "char_start": 2319787,
+    "char_end": 2331326,
+    "non_whitespace_chars": 9561,
+    "titles": [
+      "第两百四十一章 魏渊的往事"
+    ]
+  },
+  {
+    "segment_id": "segment-193",
+    "index": 193,
+    "batch_id": "A20",
+    "volumes": [
+      2
+    ],
+    "unit_start": 490,
+    "unit_end": 490,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 475,
+    "chapter_end": 475,
+    "line_start": 122622,
+    "line_end": 123285,
+    "char_start": 2331326,
+    "char_end": 2342434,
+    "non_whitespace_chars": 9103,
+    "titles": [
+      "第两百四十二章 万军丛中取敌将首级，快哉！"
+    ]
+  },
+  {
+    "segment_id": "segment-194",
+    "index": 194,
+    "batch_id": "A20",
+    "volumes": [
+      2
+    ],
+    "unit_start": 491,
+    "unit_end": 493,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 476,
+    "chapter_end": 478,
+    "line_start": 123286,
+    "line_end": 124125,
+    "char_start": 2342434,
+    "char_end": 2357027,
+    "non_whitespace_chars": 12079,
+    "titles": [
+      "第两百四十三章 杨千幻到来",
+      "第两百四十四章 回京",
+      "第两百四十一章 什么许银锣一剑斩了数十万敌军"
+    ]
+  },
+  {
+    "segment_id": "segment-195",
+    "index": 195,
+    "batch_id": "A20",
+    "volumes": [
+      2
+    ],
+    "unit_start": 494,
+    "unit_end": 495,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 479,
+    "chapter_end": 480,
+    "line_start": 124126,
+    "line_end": 124639,
+    "char_start": 2357027,
+    "char_end": 2365928,
+    "non_whitespace_chars": 7363,
+    "titles": [
+      "第两百四十二章 他在笑（求订阅）",
+      "第两百四十三章 告御状"
+    ]
+  },
+  {
+    "segment_id": "segment-196",
+    "index": 196,
+    "batch_id": "A20",
+    "volumes": [
+      2
+    ],
+    "unit_start": 496,
+    "unit_end": 496,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 481,
+    "chapter_end": 481,
+    "line_start": 124640,
+    "line_end": 125433,
+    "char_start": 2365928,
+    "char_end": 2379564,
+    "non_whitespace_chars": 11239,
+    "titles": [
+      "第两百四十四章 许七安苏醒（万字大章）"
+    ]
+  },
+  {
+    "segment_id": "segment-197",
+    "index": 197,
+    "batch_id": "A20",
+    "volumes": [
+      2
+    ],
+    "unit_start": 497,
+    "unit_end": 499,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 482,
+    "chapter_end": 484,
+    "line_start": 125434,
+    "line_end": 126225,
+    "char_start": 2379564,
+    "char_end": 2394382,
+    "non_whitespace_chars": 12431,
+    "titles": [
+      "第两百四十五章 揭开阴谋",
+      "第两百四十六章 魏渊的后手（感谢“青宁子”的白银盟）",
+      "第两百四十七章 事前筹备（感谢“于洋0711”的白银盟）"
+    ]
+  },
+  {
+    "segment_id": "segment-198",
+    "index": 198,
+    "batch_id": "A20",
+    "volumes": [
+      2
+    ],
+    "unit_start": 500,
+    "unit_end": 501,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 485,
+    "chapter_end": 486,
+    "line_start": 126226,
+    "line_end": 126901,
+    "char_start": 2394382,
+    "char_end": 2405739,
+    "non_whitespace_chars": 9333,
+    "titles": [
+      "第两百四十八章 忠什么君（第一更）",
+      "第两百四十九章 造反（第二更）"
+    ]
+  },
+  {
+    "segment_id": "segment-199",
+    "index": 199,
+    "batch_id": "A20",
+    "volumes": [
+      2
+    ],
+    "unit_start": 502,
+    "unit_end": 502,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 487,
+    "chapter_end": 487,
+    "line_start": 126902,
+    "line_end": 127493,
+    "char_start": 2405739,
+    "char_end": 2415297,
+    "non_whitespace_chars": 7767,
+    "titles": [
+      "第两百五十章 匹夫一怒"
+    ]
+  },
+  {
+    "segment_id": "segment-200",
+    "index": 200,
+    "batch_id": "A20",
+    "volumes": [
+      2
+    ],
+    "unit_start": 503,
+    "unit_end": 504,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 488,
+    "chapter_end": 489,
+    "line_start": 127494,
+    "line_end": 128451,
+    "char_start": 2415297,
+    "char_end": 2431051,
+    "non_whitespace_chars": 12867,
+    "titles": [
+      "第两百五十一章 各自为战（7400）",
+      "第两百五十二章 激战"
+    ]
+  },
+  {
+    "segment_id": "segment-201",
+    "index": 201,
+    "batch_id": "A21",
+    "volumes": [
+      2
+    ],
+    "unit_start": 505,
+    "unit_end": 505,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 490,
+    "chapter_end": 490,
+    "line_start": 128452,
+    "line_end": 129189,
+    "char_start": 2431051,
+    "char_end": 2442966,
+    "non_whitespace_chars": 9694,
+    "titles": [
+      "第两百五十三章 弑君(万字大章)"
+    ]
+  },
+  {
+    "segment_id": "segment-202",
+    "index": 202,
+    "batch_id": "A21",
+    "volumes": [
+      2
+    ],
+    "unit_start": 506,
+    "unit_end": 507,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 491,
+    "chapter_end": 492,
+    "line_start": 129190,
+    "line_end": 129801,
+    "char_start": 2442966,
+    "char_end": 2453548,
+    "non_whitespace_chars": 8720,
+    "titles": [
+      "第两百五十四章 奇袭——白衣术士",
+      "第两百五十五章 对答"
+    ]
+  },
+  {
+    "segment_id": "segment-203",
+    "index": 203,
+    "batch_id": "A21",
+    "volumes": [
+      2
+    ],
+    "unit_start": 508,
+    "unit_end": 509,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 493,
+    "chapter_end": 494,
+    "line_start": 129802,
+    "line_end": 130437,
+    "char_start": 2453548,
+    "char_end": 2464391,
+    "non_whitespace_chars": 8919,
+    "titles": [
+      "第两百五十六章 屏蔽天机",
+      "第两百五十七章 反转"
+    ]
+  },
+  {
+    "segment_id": "segment-204",
+    "index": 204,
+    "batch_id": "A21",
+    "volumes": [
+      2
+    ],
+    "unit_start": 510,
+    "unit_end": 513,
+    "unit_count": 4,
+    "narrative_units": 2,
+    "chapter_start": 495,
+    "chapter_end": 496,
+    "line_start": 130438,
+    "line_end": 130967,
+    "char_start": 2464391,
+    "char_end": 2475146,
+    "non_whitespace_chars": 9164,
+    "titles": [
+      "第两百五十八章 父子博弈",
+      "第两百五十九章 臭婆娘",
+      "睡前单章，聊一聊。",
+      "睡前单章，聊一聊。"
+    ]
+  },
+  {
+    "segment_id": "segment-205",
+    "index": 205,
+    "batch_id": "A21",
+    "volumes": [
+      2
+    ],
+    "unit_start": 514,
+    "unit_end": 515,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 497,
+    "chapter_end": 498,
+    "line_start": 130968,
+    "line_end": 131703,
+    "char_start": 2475146,
+    "char_end": 2487838,
+    "non_whitespace_chars": 10473,
+    "titles": [
+      "第两百六十章 技高一筹",
+      "第两百六十一章 事后"
+    ]
+  },
+  {
+    "segment_id": "segment-206",
+    "index": 206,
+    "batch_id": "A21",
+    "volumes": [
+      2
+    ],
+    "unit_start": 516,
+    "unit_end": 517,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 499,
+    "chapter_end": 500,
+    "line_start": 131704,
+    "line_end": 132411,
+    "char_start": 2487838,
+    "char_end": 2499742,
+    "non_whitespace_chars": 9784,
+    "titles": [
+      "第两百六十二章 七绝蛊",
+      "第两百六十三章 偷偷甜蜜的爱情"
+    ]
+  },
+  {
+    "segment_id": "segment-207",
+    "index": 207,
+    "batch_id": "A21",
+    "volumes": [
+      2
+    ],
+    "unit_start": 518,
+    "unit_end": 520,
+    "unit_count": 3,
+    "narrative_units": 2,
+    "chapter_start": 501,
+    "chapter_end": 502,
+    "line_start": 132412,
+    "line_end": 133163,
+    "char_start": 2499742,
+    "char_end": 2512809,
+    "non_whitespace_chars": 10784,
+    "titles": [
+      "第两百六十四章 如愿以偿的许七安",
+      "第两百六十五章 少年羁旅",
+      "卷尾总结+伏笔解释+成绩汇报+请假"
+    ]
+  },
+  {
+    "segment_id": "segment-208",
+    "index": 208,
+    "batch_id": "A21",
+    "volumes": [
+      3
+    ],
+    "unit_start": 521,
+    "unit_end": 522,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 503,
+    "chapter_end": 504,
+    "line_start": 133164,
+    "line_end": 133807,
+    "char_start": 2512809,
+    "char_end": 2523486,
+    "non_whitespace_chars": 8749,
+    "titles": [
+      "第一章 潜龙城",
+      "第二章 渴饮砒霜，味道真正！"
+    ]
+  },
+  {
+    "segment_id": "segment-209",
+    "index": 209,
+    "batch_id": "A21",
+    "volumes": [
+      3
+    ],
+    "unit_start": 523,
+    "unit_end": 524,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 505,
+    "chapter_end": 506,
+    "line_start": 133808,
+    "line_end": 134349,
+    "char_start": 2523486,
+    "char_end": 2533485,
+    "non_whitespace_chars": 8377,
+    "titles": [
+      "第三章 吃蟹",
+      "第四章 雨来"
+    ]
+  },
+  {
+    "segment_id": "segment-210",
+    "index": 210,
+    "batch_id": "A21",
+    "volumes": [
+      3
+    ],
+    "unit_start": 525,
+    "unit_end": 526,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 507,
+    "chapter_end": 508,
+    "line_start": 134350,
+    "line_end": 135167,
+    "char_start": 2533485,
+    "char_end": 2548231,
+    "non_whitespace_chars": 12293,
+    "titles": [
+      "第五章 干尸：他在哪儿（两章合一）",
+      "第六章 高人"
+    ]
+  },
+  {
+    "segment_id": "segment-211",
+    "index": 211,
+    "batch_id": "A22",
+    "volumes": [
+      3
+    ],
+    "unit_start": 527,
+    "unit_end": 529,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 509,
+    "chapter_end": 511,
+    "line_start": 135168,
+    "line_end": 135891,
+    "char_start": 2548231,
+    "char_end": 2561342,
+    "non_whitespace_chars": 10928,
+    "titles": [
+      "第七章 吓唬",
+      "第八章 师门败类",
+      "第九章 跳水"
+    ]
+  },
+  {
+    "segment_id": "segment-212",
+    "index": 212,
+    "batch_id": "A22",
+    "volumes": [
+      3
+    ],
+    "unit_start": 530,
+    "unit_end": 531,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 512,
+    "chapter_end": 513,
+    "line_start": 135892,
+    "line_end": 136605,
+    "char_start": 2561342,
+    "char_end": 2573362,
+    "non_whitespace_chars": 9882,
+    "titles": [
+      "第十章 不平事",
+      "第十一章 姐妹花入怀来"
+    ]
+  },
+  {
+    "segment_id": "segment-213",
+    "index": 213,
+    "batch_id": "A22",
+    "volumes": [
+      3
+    ],
+    "unit_start": 532,
+    "unit_end": 534,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 514,
+    "chapter_end": 516,
+    "line_start": 136606,
+    "line_end": 137421,
+    "char_start": 2573362,
+    "char_end": 2588514,
+    "non_whitespace_chars": 12710,
+    "titles": [
+      "第十二章 半个故人",
+      "第十三章 逃脱",
+      "第十四章 交换情报"
+    ]
+  },
+  {
+    "segment_id": "segment-214",
+    "index": 214,
+    "batch_id": "A22",
+    "volumes": [
+      3
+    ],
+    "unit_start": 535,
+    "unit_end": 537,
+    "unit_count": 3,
+    "narrative_units": 2,
+    "chapter_start": 517,
+    "chapter_end": 518,
+    "line_start": 137422,
+    "line_end": 138083,
+    "char_start": 2588514,
+    "char_end": 2599905,
+    "non_whitespace_chars": 9400,
+    "titles": [
+      "实体书上线了",
+      "第十五章 搏一搏，单车变摩托",
+      "第十六章 不可化解的矛盾"
+    ]
+  },
+  {
+    "segment_id": "segment-215",
+    "index": 215,
+    "batch_id": "A22",
+    "volumes": [
+      3
+    ],
+    "unit_start": 538,
+    "unit_end": 539,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 519,
+    "chapter_end": 520,
+    "line_start": 138084,
+    "line_end": 138699,
+    "char_start": 2599905,
+    "char_end": 2610439,
+    "non_whitespace_chars": 8690,
+    "titles": [
+      "第十七章 人脉遍布九州的圣子",
+      "第十八章 闻人倩柔"
+    ]
+  },
+  {
+    "segment_id": "segment-216",
+    "index": 216,
+    "batch_id": "A22",
+    "volumes": [
+      3
+    ],
+    "unit_start": 540,
+    "unit_end": 542,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 521,
+    "chapter_end": 523,
+    "line_start": 138700,
+    "line_end": 139565,
+    "char_start": 2610439,
+    "char_end": 2625933,
+    "non_whitespace_chars": 12902,
+    "titles": [
+      "第十九章 试探三花寺",
+      "第二十章 不是冤家不聚头",
+      "第二十一章 终于见到传说中的许银锣"
+    ]
+  },
+  {
+    "segment_id": "segment-217",
+    "index": 217,
+    "batch_id": "A22",
+    "volumes": [
+      3
+    ],
+    "unit_start": 543,
+    "unit_end": 543,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 524,
+    "chapter_end": 524,
+    "line_start": 139566,
+    "line_end": 139931,
+    "char_start": 2625933,
+    "char_end": 2632176,
+    "non_whitespace_chars": 5128,
+    "titles": [
+      "第二十二章 风起云涌"
+    ]
+  },
+  {
+    "segment_id": "segment-218",
+    "index": 218,
+    "batch_id": "A22",
+    "volumes": [
+      3
+    ],
+    "unit_start": 544,
+    "unit_end": 544,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 525,
+    "chapter_end": 525,
+    "line_start": 139932,
+    "line_end": 140569,
+    "char_start": 2632176,
+    "char_end": 2642714,
+    "non_whitespace_chars": 8626,
+    "titles": [
+      "第二十三章 冲突（两章合一）"
+    ]
+  },
+  {
+    "segment_id": "segment-219",
+    "index": 219,
+    "batch_id": "A22",
+    "volumes": [
+      3
+    ],
+    "unit_start": 545,
+    "unit_end": 546,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 526,
+    "chapter_end": 527,
+    "line_start": 140570,
+    "line_end": 141217,
+    "char_start": 2642714,
+    "char_end": 2653919,
+    "non_whitespace_chars": 9265,
+    "titles": [
+      "第二十四章 佛子（6000）",
+      "第二十五章 任务难度超高"
+    ]
+  },
+  {
+    "segment_id": "segment-220",
+    "index": 220,
+    "batch_id": "A22",
+    "volumes": [
+      3
+    ],
+    "unit_start": 547,
+    "unit_end": 548,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 528,
+    "chapter_end": 529,
+    "line_start": 141218,
+    "line_end": 141853,
+    "char_start": 2653919,
+    "char_end": 2665202,
+    "non_whitespace_chars": 9379,
+    "titles": [
+      "第二十六章 梦境",
+      "第二十七章 寻找纳兰天禄"
+    ]
+  },
+  {
+    "segment_id": "segment-221",
+    "index": 221,
+    "batch_id": "A23",
+    "volumes": [
+      3
+    ],
+    "unit_start": 549,
+    "unit_end": 550,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 530,
+    "chapter_end": 531,
+    "line_start": 141854,
+    "line_end": 142685,
+    "char_start": 2665202,
+    "char_end": 2678836,
+    "non_whitespace_chars": 11142,
+    "titles": [
+      "第二十八章 除魔",
+      "第二十九章 截胡"
+    ]
+  },
+  {
+    "segment_id": "segment-222",
+    "index": 222,
+    "batch_id": "A23",
+    "volumes": [
+      3
+    ],
+    "unit_start": 551,
+    "unit_end": 553,
+    "unit_count": 3,
+    "narrative_units": 2,
+    "chapter_start": 532,
+    "chapter_end": 533,
+    "line_start": 142686,
+    "line_end": 143335,
+    "char_start": 2678836,
+    "char_end": 2690241,
+    "non_whitespace_chars": 9462,
+    "titles": [
+      "说一说最近的剧情",
+      "第三十章 杀恒音",
+      "第三十一章 浮屠宝塔"
+    ]
+  },
+  {
+    "segment_id": "segment-223",
+    "index": 223,
+    "batch_id": "A23",
+    "volumes": [
+      3
+    ],
+    "unit_start": 554,
+    "unit_end": 555,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 534,
+    "chapter_end": 535,
+    "line_start": 143336,
+    "line_end": 144003,
+    "char_start": 2690241,
+    "char_end": 2702100,
+    "non_whitespace_chars": 9859,
+    "titles": [
+      "第三十二章 补偿",
+      "第三十三章 徐谦的真实身份"
+    ]
+  },
+  {
+    "segment_id": "segment-224",
+    "index": 224,
+    "batch_id": "A23",
+    "volumes": [
+      3
+    ],
+    "unit_start": 556,
+    "unit_end": 557,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 536,
+    "chapter_end": 537,
+    "line_start": 144004,
+    "line_end": 144649,
+    "char_start": 2702100,
+    "char_end": 2713343,
+    "non_whitespace_chars": 9309,
+    "titles": [
+      "第三十四章 与神殊沟通",
+      "第三十五章 地书传话"
+    ]
+  },
+  {
+    "segment_id": "segment-225",
+    "index": 225,
+    "batch_id": "A23",
+    "volumes": [
+      3
+    ],
+    "unit_start": 558,
+    "unit_end": 560,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 538,
+    "chapter_end": 540,
+    "line_start": 144650,
+    "line_end": 145361,
+    "char_start": 2713343,
+    "char_end": 2726547,
+    "non_whitespace_chars": 11073,
+    "titles": [
+      "第三十六章 永兴",
+      "第三十七章 荒山夜雨",
+      "第三十八章 血案"
+    ]
+  },
+  {
+    "segment_id": "segment-226",
+    "index": 226,
+    "batch_id": "A23",
+    "volumes": [
+      3
+    ],
+    "unit_start": 561,
+    "unit_end": 563,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 541,
+    "chapter_end": 543,
+    "line_start": 145362,
+    "line_end": 146095,
+    "char_start": 2726547,
+    "char_end": 2739881,
+    "non_whitespace_chars": 11135,
+    "titles": [
+      "第三十九章 大敌来访",
+      "第四十章 上猫",
+      "第四十一章 渣男的自我修养"
+    ]
+  },
+  {
+    "segment_id": "segment-227",
+    "index": 227,
+    "batch_id": "A23",
+    "volumes": [
+      3
+    ],
+    "unit_start": 564,
+    "unit_end": 566,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 544,
+    "chapter_end": 546,
+    "line_start": 146096,
+    "line_end": 146759,
+    "char_start": 2739881,
+    "char_end": 2751450,
+    "non_whitespace_chars": 9583,
+    "titles": [
+      "第四十二章 柴贤",
+      "第四十三章 嫌疑人",
+      "第四十四章 割以永治"
+    ]
+  },
+  {
+    "segment_id": "segment-228",
+    "index": 228,
+    "batch_id": "A23",
+    "volumes": [
+      3
+    ],
+    "unit_start": 567,
+    "unit_end": 569,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 547,
+    "chapter_end": 549,
+    "line_start": 146760,
+    "line_end": 147569,
+    "char_start": 2751450,
+    "char_end": 2765192,
+    "non_whitespace_chars": 11318,
+    "titles": [
+      "第四十五章 地窖的深处",
+      "第四十六章 目标明确",
+      "第四十七章 命案"
+    ]
+  },
+  {
+    "segment_id": "segment-229",
+    "index": 229,
+    "batch_id": "A23",
+    "volumes": [
+      3
+    ],
+    "unit_start": 570,
+    "unit_end": 571,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 550,
+    "chapter_end": 551,
+    "line_start": 147570,
+    "line_end": 148129,
+    "char_start": 2765192,
+    "char_end": 2775010,
+    "non_whitespace_chars": 8142,
+    "titles": [
+      "第四十八章 没有头绪",
+      "第四十九章 验尸"
+    ]
+  },
+  {
+    "segment_id": "segment-230",
+    "index": 230,
+    "batch_id": "A23",
+    "volumes": [
+      3
+    ],
+    "unit_start": 572,
+    "unit_end": 573,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 552,
+    "chapter_end": 553,
+    "line_start": 148130,
+    "line_end": 148809,
+    "char_start": 2775010,
+    "char_end": 2787325,
+    "non_whitespace_chars": 10279,
+    "titles": [
+      "第五十章 线索",
+      "第五十一章 诱饵"
+    ]
+  },
+  {
+    "segment_id": "segment-231",
+    "index": 231,
+    "batch_id": "A24",
+    "volumes": [
+      3
+    ],
+    "unit_start": 574,
+    "unit_end": 576,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 554,
+    "chapter_end": 556,
+    "line_start": 148810,
+    "line_end": 149703,
+    "char_start": 2787325,
+    "char_end": 2802412,
+    "non_whitespace_chars": 12411,
+    "titles": [
+      "第五十二章 遭遇",
+      "第五十三章 对峙（一）",
+      "第五十四章 水落石出"
+    ]
+  },
+  {
+    "segment_id": "segment-232",
+    "index": 232,
+    "batch_id": "A24",
+    "volumes": [
+      3
+    ],
+    "unit_start": 577,
+    "unit_end": 578,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 557,
+    "chapter_end": 558,
+    "line_start": 149704,
+    "line_end": 150499,
+    "char_start": 2802412,
+    "char_end": 2816360,
+    "non_whitespace_chars": 11559,
+    "titles": [
+      "第五十五章 拔除封魔钉",
+      "第五十六章 一刀"
+    ]
+  },
+  {
+    "segment_id": "segment-233",
+    "index": 233,
+    "batch_id": "A24",
+    "volumes": [
+      3
+    ],
+    "unit_start": 579,
+    "unit_end": 580,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 559,
+    "chapter_end": 560,
+    "line_start": 150500,
+    "line_end": 151161,
+    "char_start": 2816360,
+    "char_end": 2828352,
+    "non_whitespace_chars": 10009,
+    "titles": [
+      "第五十七章 自戕",
+      "第五十八章 国师传信"
+    ]
+  },
+  {
+    "segment_id": "segment-234",
+    "index": 234,
+    "batch_id": "A24",
+    "volumes": [
+      3
+    ],
+    "unit_start": 581,
+    "unit_end": 582,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 561,
+    "chapter_end": 562,
+    "line_start": 151162,
+    "line_end": 151845,
+    "char_start": 2828352,
+    "char_end": 2839422,
+    "non_whitespace_chars": 9022,
+    "titles": [
+      "第五十九章 兽金炭",
+      "第六十章 门当户对"
+    ]
+  },
+  {
+    "segment_id": "segment-235",
+    "index": 235,
+    "batch_id": "A24",
+    "volumes": [
+      3
+    ],
+    "unit_start": 583,
+    "unit_end": 584,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 563,
+    "chapter_end": 564,
+    "line_start": 151846,
+    "line_end": 152505,
+    "char_start": 2839422,
+    "char_end": 2850853,
+    "non_whitespace_chars": 9455,
+    "titles": [
+      "第六十一章 布局",
+      "第六十二章 钓鱼"
+    ]
+  },
+  {
+    "segment_id": "segment-236",
+    "index": 236,
+    "batch_id": "A24",
+    "volumes": [
+      3
+    ],
+    "unit_start": 585,
+    "unit_end": 586,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 565,
+    "chapter_end": 566,
+    "line_start": 152506,
+    "line_end": 153169,
+    "char_start": 2850853,
+    "char_end": 2862289,
+    "non_whitespace_chars": 9448,
+    "titles": [
+      "第六十三章 洛玉衡一剑定风波（求月票）",
+      "第六十四章 修罗场"
+    ]
+  },
+  {
+    "segment_id": "segment-237",
+    "index": 237,
+    "batch_id": "A24",
+    "volumes": [
+      3
+    ],
+    "unit_start": 587,
+    "unit_end": 588,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 567,
+    "chapter_end": 568,
+    "line_start": 153170,
+    "line_end": 153895,
+    "char_start": 2862289,
+    "char_end": 2875142,
+    "non_whitespace_chars": 10679,
+    "titles": [
+      "第六十五章 子时（求月票）",
+      "第六十五章 子时"
+    ]
+  },
+  {
+    "segment_id": "segment-238",
+    "index": 238,
+    "batch_id": "A24",
+    "volumes": [
+      3
+    ],
+    "unit_start": 589,
+    "unit_end": 591,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 569,
+    "chapter_end": 571,
+    "line_start": 153896,
+    "line_end": 154707,
+    "char_start": 2875142,
+    "char_end": 2889347,
+    "non_whitespace_chars": 11772,
+    "titles": [
+      "第六十六章 七情",
+      "第六十七章 寻人",
+      "第六十八章 劫走许元霜"
+    ]
+  },
+  {
+    "segment_id": "segment-239",
+    "index": 239,
+    "batch_id": "A24",
+    "volumes": [
+      3
+    ],
+    "unit_start": 592,
+    "unit_end": 594,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 572,
+    "chapter_end": 574,
+    "line_start": 154708,
+    "line_end": 155583,
+    "char_start": 2889347,
+    "char_end": 2904264,
+    "non_whitespace_chars": 12293,
+    "titles": [
+      "第六十九章 妹妹",
+      "第七十章 许七安 我将带头冲锋",
+      "第七十一章 苗有方"
+    ]
+  },
+  {
+    "segment_id": "segment-240",
+    "index": 240,
+    "batch_id": "A24",
+    "volumes": [
+      3
+    ],
+    "unit_start": 595,
+    "unit_end": 597,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 575,
+    "chapter_end": 577,
+    "line_start": 155584,
+    "line_end": 156377,
+    "char_start": 2904264,
+    "char_end": 2917964,
+    "non_whitespace_chars": 11320,
+    "titles": [
+      "第七十一章 苗有方",
+      "第七十二章 李灵素 我即将领悟太上忘情",
+      "第七十三章 五封信（求月票）"
+    ]
+  },
+  {
+    "segment_id": "segment-241",
+    "index": 241,
+    "batch_id": "A25",
+    "volumes": [
+      3
+    ],
+    "unit_start": 598,
+    "unit_end": 600,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 578,
+    "chapter_end": 580,
+    "line_start": 156378,
+    "line_end": 157205,
+    "char_start": 2917964,
+    "char_end": 2932174,
+    "non_whitespace_chars": 11728,
+    "titles": [
+      "第七十四章 街头偶遇",
+      "第七十五章 天宗来人",
+      "第七十六章 温泉"
+    ]
+  },
+  {
+    "segment_id": "segment-242",
+    "index": 242,
+    "batch_id": "A25",
+    "volumes": [
+      3
+    ],
+    "unit_start": 601,
+    "unit_end": 603,
+    "unit_count": 3,
+    "narrative_units": 2,
+    "chapter_start": 581,
+    "chapter_end": 582,
+    "line_start": 157206,
+    "line_end": 158209,
+    "char_start": 2932174,
+    "char_end": 2947194,
+    "non_whitespace_chars": 12013,
+    "titles": [
+      "第七十七章 洛玉衡的社死",
+      "第七十八章 背叛",
+      "拖更提醒"
+    ]
+  },
+  {
+    "segment_id": "segment-243",
+    "index": 243,
+    "batch_id": "A25",
+    "volumes": [
+      3
+    ],
+    "unit_start": 604,
+    "unit_end": 605,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 583,
+    "chapter_end": 584,
+    "line_start": 158210,
+    "line_end": 158995,
+    "char_start": 2947194,
+    "char_end": 2958855,
+    "non_whitespace_chars": 9307,
+    "titles": [
+      "第七十九章 青衣拦路",
+      "第八十章 不生果位"
+    ]
+  },
+  {
+    "segment_id": "segment-244",
+    "index": 244,
+    "batch_id": "A25",
+    "volumes": [
+      3
+    ],
+    "unit_start": 606,
+    "unit_end": 608,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 585,
+    "chapter_end": 587,
+    "line_start": 158996,
+    "line_end": 159715,
+    "char_start": 2958855,
+    "char_end": 2970558,
+    "non_whitespace_chars": 9549,
+    "titles": [
+      "第八十一章 徐谦就是许七安",
+      "第八十二章 斗志昂扬的敌人们",
+      "第八十二章 斗志昂扬的敌人们"
+    ]
+  },
+  {
+    "segment_id": "segment-245",
+    "index": 245,
+    "batch_id": "A25",
+    "volumes": [
+      3
+    ],
+    "unit_start": 609,
+    "unit_end": 610,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 588,
+    "chapter_end": 589,
+    "line_start": 159716,
+    "line_end": 160421,
+    "char_start": 2970558,
+    "char_end": 2981296,
+    "non_whitespace_chars": 8624,
+    "titles": [
+      "第八十三章 围攻",
+      "第八十四章 曙光"
+    ]
+  },
+  {
+    "segment_id": "segment-246",
+    "index": 246,
+    "batch_id": "A25",
+    "volumes": [
+      3
+    ],
+    "unit_start": 611,
+    "unit_end": 613,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 590,
+    "chapter_end": 592,
+    "line_start": 160422,
+    "line_end": 161485,
+    "char_start": 2981296,
+    "char_end": 2997619,
+    "non_whitespace_chars": 13136,
+    "titles": [
+      "第八十五章 疗伤",
+      "第八十六章 爱",
+      "第八十七章 故人相逢"
+    ]
+  },
+  {
+    "segment_id": "segment-247",
+    "index": 247,
+    "batch_id": "A25",
+    "volumes": [
+      3
+    ],
+    "unit_start": 614,
+    "unit_end": 616,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 593,
+    "chapter_end": 595,
+    "line_start": 161486,
+    "line_end": 162251,
+    "char_start": 2997619,
+    "char_end": 3009734,
+    "non_whitespace_chars": 9823,
+    "titles": [
+      "第八十八章 惊变",
+      "第八十九章 卧龙雏凤",
+      "第八十九章 卧龙雏凤"
+    ]
+  },
+  {
+    "segment_id": "segment-248",
+    "index": 248,
+    "batch_id": "A25",
+    "volumes": [
+      3
+    ],
+    "unit_start": 617,
+    "unit_end": 619,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 596,
+    "chapter_end": 598,
+    "line_start": 162252,
+    "line_end": 163201,
+    "char_start": 3009734,
+    "char_end": 3024180,
+    "non_whitespace_chars": 11602,
+    "titles": [
+      "第九十章 京城诸事",
+      "第九十一章 捐款",
+      "第九十二章 参观司天监"
+    ]
+  },
+  {
+    "segment_id": "segment-249",
+    "index": 249,
+    "batch_id": "A25",
+    "volumes": [
+      3
+    ],
+    "unit_start": 620,
+    "unit_end": 621,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 599,
+    "chapter_end": 600,
+    "line_start": 163202,
+    "line_end": 163935,
+    "char_start": 3024180,
+    "char_end": 3035405,
+    "non_whitespace_chars": 9027,
+    "titles": [
+      "第九十三章 重返三品",
+      "第九十三章 重返三品"
+    ]
+  },
+  {
+    "segment_id": "segment-250",
+    "index": 250,
+    "batch_id": "A25",
+    "volumes": [
+      3
+    ],
+    "unit_start": 622,
+    "unit_end": 623,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 601,
+    "chapter_end": 602,
+    "line_start": 163936,
+    "line_end": 164783,
+    "char_start": 3035405,
+    "char_end": 3047995,
+    "non_whitespace_chars": 10048,
+    "titles": [
+      "第九十四章 公主（5000字）",
+      "第九十五章 快去西天请如来佛祖"
+    ]
+  },
+  {
+    "segment_id": "segment-251",
+    "index": 251,
+    "batch_id": "A26",
+    "volumes": [
+      3
+    ],
+    "unit_start": 624,
+    "unit_end": 625,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 603,
+    "chapter_end": 604,
+    "line_start": 164784,
+    "line_end": 165409,
+    "char_start": 3047995,
+    "char_end": 3057829,
+    "non_whitespace_chars": 7960,
+    "titles": [
+      "第九十六章 妹妹能有什么坏心思呢",
+      "第九十七章 七绝蛊进化"
+    ]
+  },
+  {
+    "segment_id": "segment-252",
+    "index": 252,
+    "batch_id": "A26",
+    "volumes": [
+      3
+    ],
+    "unit_start": 626,
+    "unit_end": 627,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 605,
+    "chapter_end": 606,
+    "line_start": 165410,
+    "line_end": 166131,
+    "char_start": 3057829,
+    "char_end": 3069172,
+    "non_whitespace_chars": 9180,
+    "titles": [
+      "第九十八章 回家",
+      "第九十九章 许铃音 社会险恶"
+    ]
+  },
+  {
+    "segment_id": "segment-253",
+    "index": 253,
+    "batch_id": "A26",
+    "volumes": [
+      3
+    ],
+    "unit_start": 628,
+    "unit_end": 629,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 607,
+    "chapter_end": 608,
+    "line_start": 166132,
+    "line_end": 166893,
+    "char_start": 3069172,
+    "char_end": 3081511,
+    "non_whitespace_chars": 10057,
+    "titles": [
+      "第一百章 举荐",
+      "第一百零一章 威压百官（6000）"
+    ]
+  },
+  {
+    "segment_id": "segment-254",
+    "index": 254,
+    "batch_id": "A26",
+    "volumes": [
+      3
+    ],
+    "unit_start": 630,
+    "unit_end": 632,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 609,
+    "chapter_end": 611,
+    "line_start": 166894,
+    "line_end": 167817,
+    "char_start": 3081511,
+    "char_end": 3095754,
+    "non_whitespace_chars": 11477,
+    "titles": [
+      "第一百零二章 远古秘辛",
+      "第一百零三章 我一直在",
+      "第一百零四章 烂漫"
+    ]
+  },
+  {
+    "segment_id": "segment-255",
+    "index": 255,
+    "batch_id": "A26",
+    "volumes": [
+      3
+    ],
+    "unit_start": 633,
+    "unit_end": 635,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 612,
+    "chapter_end": 614,
+    "line_start": 167818,
+    "line_end": 168585,
+    "char_start": 3095754,
+    "char_end": 3108457,
+    "non_whitespace_chars": 10405,
+    "titles": [
+      "第一百零五章 剑来",
+      "第一百零六章 怪事",
+      "第一百零七章 庙神"
+    ]
+  },
+  {
+    "segment_id": "segment-256",
+    "index": 256,
+    "batch_id": "A26",
+    "volumes": [
+      3
+    ],
+    "unit_start": 636,
+    "unit_end": 637,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 615,
+    "chapter_end": 616,
+    "line_start": 168586,
+    "line_end": 169245,
+    "char_start": 3108457,
+    "char_end": 3119218,
+    "non_whitespace_chars": 8785,
+    "titles": [
+      "第一百零八章 神婆（感谢“山河墨韵”的白银盟）",
+      "第一百零九章 庙神的真面目"
+    ]
+  },
+  {
+    "segment_id": "segment-257",
+    "index": 257,
+    "batch_id": "A26",
+    "volumes": [
+      3
+    ],
+    "unit_start": 638,
+    "unit_end": 639,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 617,
+    "chapter_end": 618,
+    "line_start": 169246,
+    "line_end": 169885,
+    "char_start": 3119218,
+    "char_end": 3129136,
+    "non_whitespace_chars": 8002,
+    "titles": [
+      "第一百一十章 交易",
+      "第一百一十一章 照彻九州"
+    ]
+  },
+  {
+    "segment_id": "segment-258",
+    "index": 258,
+    "batch_id": "A26",
+    "volumes": [
+      3
+    ],
+    "unit_start": 640,
+    "unit_end": 642,
+    "unit_count": 3,
+    "narrative_units": 2,
+    "chapter_start": 619,
+    "chapter_end": 620,
+    "line_start": 169886,
+    "line_end": 170735,
+    "char_start": 3129136,
+    "char_end": 3141542,
+    "non_whitespace_chars": 9863,
+    "titles": [
+      "第一百一十二章 晚节不保的太傅（求月票）",
+      "开单章求月票2月争榜一",
+      "第一百一十三章 针不戳（求月票）"
+    ]
+  },
+  {
+    "segment_id": "segment-259",
+    "index": 259,
+    "batch_id": "A26",
+    "volumes": [
+      3
+    ],
+    "unit_start": 643,
+    "unit_end": 644,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 621,
+    "chapter_end": 622,
+    "line_start": 170736,
+    "line_end": 171439,
+    "char_start": 3141542,
+    "char_end": 3152359,
+    "non_whitespace_chars": 8709,
+    "titles": [
+      "第一百一十四章 各方（求月票）",
+      "第一百一十四章 各方"
+    ]
+  },
+  {
+    "segment_id": "segment-260",
+    "index": 260,
+    "batch_id": "A26",
+    "volumes": [
+      3
+    ],
+    "unit_start": 645,
+    "unit_end": 647,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 623,
+    "chapter_end": 625,
+    "line_start": 171440,
+    "line_end": 172397,
+    "char_start": 3152359,
+    "char_end": 3167548,
+    "non_whitespace_chars": 12321,
+    "titles": [
+      "第一百一十五章 最后的决战地",
+      "第一百一十六章 情报",
+      "第一百一十七章 暗子（求月票）"
+    ]
+  },
+  {
+    "segment_id": "segment-261",
+    "index": 261,
+    "batch_id": "A27",
+    "volumes": [
+      3
+    ],
+    "unit_start": 648,
+    "unit_end": 650,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 626,
+    "chapter_end": 628,
+    "line_start": 172398,
+    "line_end": 173401,
+    "char_start": 3167548,
+    "char_end": 3183117,
+    "non_whitespace_chars": 12563,
+    "titles": [
+      "第一百一十八章 千里之外一枪取人.......",
+      "第一百一十九章 聚首（求月票）",
+      "第一百二十章 对弈（求月票）"
+    ]
+  },
+  {
+    "segment_id": "segment-262",
+    "index": 262,
+    "batch_id": "A27",
+    "volumes": [
+      3
+    ],
+    "unit_start": 651,
+    "unit_end": 653,
+    "unit_count": 3,
+    "narrative_units": 2,
+    "chapter_start": 629,
+    "chapter_end": 630,
+    "line_start": 173402,
+    "line_end": 174327,
+    "char_start": 3183117,
+    "char_end": 3197446,
+    "non_whitespace_chars": 11558,
+    "titles": [
+      "第一百二十一章 备战（求月票）",
+      "第一百二十二章 敌至",
+      "卡文了"
+    ]
+  },
+  {
+    "segment_id": "segment-263",
+    "index": 263,
+    "batch_id": "A27",
+    "volumes": [
+      3
+    ],
+    "unit_start": 654,
+    "unit_end": 655,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 631,
+    "chapter_end": 632,
+    "line_start": 174328,
+    "line_end": 175085,
+    "char_start": 3197446,
+    "char_end": 3209040,
+    "non_whitespace_chars": 9324,
+    "titles": [
+      "第一百二十二章 攻山",
+      "第一百二十三章 盟主晋升三品了"
+    ]
+  },
+  {
+    "segment_id": "segment-264",
+    "index": 264,
+    "batch_id": "A27",
+    "volumes": [
+      3
+    ],
+    "unit_start": 656,
+    "unit_end": 658,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 633,
+    "chapter_end": 635,
+    "line_start": 175086,
+    "line_end": 176019,
+    "char_start": 3209040,
+    "char_end": 3224130,
+    "non_whitespace_chars": 12294,
+    "titles": [
+      "第一百二十四章 金刚",
+      "第一百二十五章 不用解释",
+      "第一百二十六章 雨师"
+    ]
+  },
+  {
+    "segment_id": "segment-265",
+    "index": 265,
+    "batch_id": "A27",
+    "volumes": [
+      3
+    ],
+    "unit_start": 659,
+    "unit_end": 660,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 636,
+    "chapter_end": 637,
+    "line_start": 176020,
+    "line_end": 176809,
+    "char_start": 3224130,
+    "char_end": 3236314,
+    "non_whitespace_chars": 9818,
+    "titles": [
+      "第一百二十七章 超凡混战",
+      "第一百二十八章 赌命"
+    ]
+  },
+  {
+    "segment_id": "segment-266",
+    "index": 266,
+    "batch_id": "A27",
+    "volumes": [
+      3
+    ],
+    "unit_start": 661,
+    "unit_end": 663,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 638,
+    "chapter_end": 640,
+    "line_start": 176810,
+    "line_end": 177743,
+    "char_start": 3236314,
+    "char_end": 3250451,
+    "non_whitespace_chars": 11341,
+    "titles": [
+      "第一百二十九章 玉碎",
+      "第一百三十章 破关",
+      "第一百三十一章 父见子未亡抽出七匹狼（一）"
+    ]
+  },
+  {
+    "segment_id": "segment-267",
+    "index": 267,
+    "batch_id": "A27",
+    "volumes": [
+      3
+    ],
+    "unit_start": 664,
+    "unit_end": 665,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 641,
+    "chapter_end": 642,
+    "line_start": 177744,
+    "line_end": 178537,
+    "char_start": 3250451,
+    "char_end": 3262887,
+    "non_whitespace_chars": 10058,
+    "titles": [
+      "第一百三十二章 父见子未亡抽出七匹狼（二）",
+      "第一百三十三章 子见父未丧磨刀霍霍身上砍"
+    ]
+  },
+  {
+    "segment_id": "segment-268",
+    "index": 268,
+    "batch_id": "A27",
+    "volumes": [
+      3
+    ],
+    "unit_start": 666,
+    "unit_end": 668,
+    "unit_count": 3,
+    "narrative_units": 2,
+    "chapter_start": 643,
+    "chapter_end": 644,
+    "line_start": 178538,
+    "line_end": 179375,
+    "char_start": 3262887,
+    "char_end": 3275656,
+    "non_whitespace_chars": 10261,
+    "titles": [
+      "第一百三十四章 帝王法相",
+      "第一百三十五章 李灵素 该是我人前显圣的时候了",
+      "卷尾感言"
+    ]
+  },
+  {
+    "segment_id": "segment-269",
+    "index": 269,
+    "batch_id": "A27",
+    "volumes": [
+      3
+    ],
+    "unit_start": 669,
+    "unit_end": 671,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 645,
+    "chapter_end": 647,
+    "line_start": 179376,
+    "line_end": 180317,
+    "char_start": 3275656,
+    "char_end": 3290273,
+    "non_whitespace_chars": 11797,
+    "titles": [
+      "第一百三十六章 秋后算账",
+      "第一百三十七章 安全感",
+      "第一百三十八章 约定"
+    ]
+  },
+  {
+    "segment_id": "segment-270",
+    "index": 270,
+    "batch_id": "A27",
+    "volumes": [
+      4
+    ],
+    "unit_start": 672,
+    "unit_end": 673,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 648,
+    "chapter_end": 649,
+    "line_start": 180318,
+    "line_end": 180945,
+    "char_start": 3290273,
+    "char_end": 3300618,
+    "non_whitespace_chars": 8465,
+    "titles": [
+      "第一章 后知五百年",
+      "第二章 李灵素的修罗场（一）"
+    ]
+  },
+  {
+    "segment_id": "segment-271",
+    "index": 271,
+    "batch_id": "A28",
+    "volumes": [
+      4
+    ],
+    "unit_start": 674,
+    "unit_end": 675,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 650,
+    "chapter_end": 651,
+    "line_start": 180946,
+    "line_end": 181669,
+    "char_start": 3300618,
+    "char_end": 3311597,
+    "non_whitespace_chars": 8811,
+    "titles": [
+      "第三章 李灵素修罗场（二）",
+      "第四章 更待何时"
+    ]
+  },
+  {
+    "segment_id": "segment-272",
+    "index": 272,
+    "batch_id": "A28",
+    "volumes": [
+      4
+    ],
+    "unit_start": 676,
+    "unit_end": 677,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 652,
+    "chapter_end": 653,
+    "line_start": 181670,
+    "line_end": 182573,
+    "char_start": 3311597,
+    "char_end": 3325493,
+    "non_whitespace_chars": 11188,
+    "titles": [
+      "第五章 前奏（7000）",
+      "第六章 匪患"
+    ]
+  },
+  {
+    "segment_id": "segment-273",
+    "index": 273,
+    "batch_id": "A28",
+    "volumes": [
+      4
+    ],
+    "unit_start": 678,
+    "unit_end": 679,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 654,
+    "chapter_end": 655,
+    "line_start": 182574,
+    "line_end": 183333,
+    "char_start": 3325493,
+    "char_end": 3337885,
+    "non_whitespace_chars": 10116,
+    "titles": [
+      "第七章 密折（6000）",
+      "第八章 围棋"
+    ]
+  },
+  {
+    "segment_id": "segment-274",
+    "index": 274,
+    "batch_id": "A28",
+    "volumes": [
+      4
+    ],
+    "unit_start": 680,
+    "unit_end": 682,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 656,
+    "chapter_end": 658,
+    "line_start": 183334,
+    "line_end": 184225,
+    "char_start": 3337885,
+    "char_end": 3352043,
+    "non_whitespace_chars": 11488,
+    "titles": [
+      "第九章 称帝",
+      "第十章 夜姬长老",
+      "第十一章 十万大山"
+    ]
+  },
+  {
+    "segment_id": "segment-275",
+    "index": 275,
+    "batch_id": "A28",
+    "volumes": [
+      4
+    ],
+    "unit_start": 683,
+    "unit_end": 684,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 659,
+    "chapter_end": 660,
+    "line_start": 184226,
+    "line_end": 185131,
+    "char_start": 3352043,
+    "char_end": 3366873,
+    "non_whitespace_chars": 12116,
+    "titles": [
+      "第十二章 婶婶暴怒",
+      "第十三章 半步武神（7400）"
+    ]
+  },
+  {
+    "segment_id": "segment-276",
+    "index": 276,
+    "batch_id": "A28",
+    "volumes": [
+      4
+    ],
+    "unit_start": 685,
+    "unit_end": 686,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 661,
+    "chapter_end": 662,
+    "line_start": 185132,
+    "line_end": 185833,
+    "char_start": 3366873,
+    "char_end": 3378298,
+    "non_whitespace_chars": 9322,
+    "titles": [
+      "第十四章 另有其人",
+      "第十五章 浑天神镜 我好难啊"
+    ]
+  },
+  {
+    "segment_id": "segment-277",
+    "index": 277,
+    "batch_id": "A28",
+    "volumes": [
+      4
+    ],
+    "unit_start": 687,
+    "unit_end": 689,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 663,
+    "chapter_end": 665,
+    "line_start": 185834,
+    "line_end": 186809,
+    "char_start": 3378298,
+    "char_end": 3393939,
+    "non_whitespace_chars": 12719,
+    "titles": [
+      "第十六章 很润",
+      "第十七章 神殊残肢",
+      "第十八章 女儿"
+    ]
+  },
+  {
+    "segment_id": "segment-278",
+    "index": 278,
+    "batch_id": "A28",
+    "volumes": [
+      4
+    ],
+    "unit_start": 690,
+    "unit_end": 692,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 666,
+    "chapter_end": 668,
+    "line_start": 186810,
+    "line_end": 187573,
+    "char_start": 3393939,
+    "char_end": 3406744,
+    "non_whitespace_chars": 10519,
+    "titles": [
+      "第十九章 斩首",
+      "第二十章 血脉之力",
+      "第二十一章 计划"
+    ]
+  },
+  {
+    "segment_id": "segment-279",
+    "index": 279,
+    "batch_id": "A28",
+    "volumes": [
+      4
+    ],
+    "unit_start": 693,
+    "unit_end": 695,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 669,
+    "chapter_end": 671,
+    "line_start": 187574,
+    "line_end": 188443,
+    "char_start": 3406744,
+    "char_end": 3421067,
+    "non_whitespace_chars": 11719,
+    "titles": [
+      "第二十二章 刑天",
+      "第二十三章 送别",
+      "第二十四章 议事"
+    ]
+  },
+  {
+    "segment_id": "segment-280",
+    "index": 280,
+    "batch_id": "A28",
+    "volumes": [
+      4
+    ],
+    "unit_start": 696,
+    "unit_end": 698,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 672,
+    "chapter_end": 674,
+    "line_start": 188444,
+    "line_end": 189399,
+    "char_start": 3421067,
+    "char_end": 3435586,
+    "non_whitespace_chars": 11657,
+    "titles": [
+      "第二十五章 围魏救赵（3249/10万）",
+      "第二十六章 无垢之心",
+      "第二十六章 无垢之心"
+    ]
+  },
+  {
+    "segment_id": "segment-281",
+    "index": 281,
+    "batch_id": "A29",
+    "volumes": [
+      4
+    ],
+    "unit_start": 699,
+    "unit_end": 701,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 675,
+    "chapter_end": 677,
+    "line_start": 189400,
+    "line_end": 190223,
+    "char_start": 3435586,
+    "char_end": 3449244,
+    "non_whitespace_chars": 11191,
+    "titles": [
+      "第二十七章 途中",
+      "第二十八章 许铃音 大锅~（6450/10万）",
+      "第二十九章 回家"
+    ]
+  },
+  {
+    "segment_id": "segment-282",
+    "index": 282,
+    "batch_id": "A29",
+    "volumes": [
+      4
+    ],
+    "unit_start": 702,
+    "unit_end": 704,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 678,
+    "chapter_end": 680,
+    "line_start": 190224,
+    "line_end": 191095,
+    "char_start": 3449244,
+    "char_end": 3463082,
+    "non_whitespace_chars": 11228,
+    "titles": [
+      "第三十章 力蛊部",
+      "第三十一章 名不经传许银锣",
+      "第三十二章 天赋异禀（求月票）"
+    ]
+  },
+  {
+    "segment_id": "segment-283",
+    "index": 283,
+    "batch_id": "A29",
+    "volumes": [
+      4
+    ],
+    "unit_start": 705,
+    "unit_end": 707,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 681,
+    "chapter_end": 683,
+    "line_start": 191096,
+    "line_end": 192043,
+    "char_start": 3463082,
+    "char_end": 3478168,
+    "non_whitespace_chars": 12248,
+    "titles": [
+      "第三十三章 密会",
+      "第三十四章 蛊神之力",
+      "第三十五章 喂养七绝蛊（10876/10w）"
+    ]
+  },
+  {
+    "segment_id": "segment-284",
+    "index": 284,
+    "batch_id": "A29",
+    "volumes": [
+      4
+    ],
+    "unit_start": 708,
+    "unit_end": 710,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 684,
+    "chapter_end": 686,
+    "line_start": 192044,
+    "line_end": 192889,
+    "char_start": 3478168,
+    "char_end": 3492309,
+    "non_whitespace_chars": 11609,
+    "titles": [
+      "第三十六章 应对之策",
+      "第三十七章 一打五",
+      "第三十八章 力蛊（14876/10w）"
+    ]
+  },
+  {
+    "segment_id": "segment-285",
+    "index": 285,
+    "batch_id": "A29",
+    "volumes": [
+      4
+    ],
+    "unit_start": 711,
+    "unit_end": 712,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 687,
+    "chapter_end": 688,
+    "line_start": 192890,
+    "line_end": 193801,
+    "char_start": 3492309,
+    "char_end": 3507413,
+    "non_whitespace_chars": 12372,
+    "titles": [
+      "第三十九章 收官（二合一）",
+      "第四十章 结盟"
+    ]
+  },
+  {
+    "segment_id": "segment-286",
+    "index": 286,
+    "batch_id": "A29",
+    "volumes": [
+      4
+    ],
+    "unit_start": 713,
+    "unit_end": 714,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 689,
+    "chapter_end": 690,
+    "line_start": 193802,
+    "line_end": 194391,
+    "char_start": 3507413,
+    "char_end": 3517800,
+    "non_whitespace_chars": 8621,
+    "titles": [
+      "第四十一章 谈判的技巧",
+      "第四十二章 不当人子的风格"
+    ]
+  },
+  {
+    "segment_id": "segment-287",
+    "index": 287,
+    "batch_id": "A29",
+    "volumes": [
+      4
+    ],
+    "unit_start": 715,
+    "unit_end": 717,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 691,
+    "chapter_end": 693,
+    "line_start": 194392,
+    "line_end": 195215,
+    "char_start": 3517800,
+    "char_end": 3531724,
+    "non_whitespace_chars": 11458,
+    "titles": [
+      "第四十三章 另一个计划",
+      "第四十四章 海外灵兽",
+      "第四十五章 最初的依仗"
+    ]
+  },
+  {
+    "segment_id": "segment-288",
+    "index": 288,
+    "batch_id": "A29",
+    "volumes": [
+      4
+    ],
+    "unit_start": 718,
+    "unit_end": 720,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 694,
+    "chapter_end": 696,
+    "line_start": 195216,
+    "line_end": 196051,
+    "char_start": 3531724,
+    "char_end": 3545424,
+    "non_whitespace_chars": 11198,
+    "titles": [
+      "第四十六章 蛊神与白帝的对话",
+      "第四十七章 双修需要仪式感",
+      "第四十八章 给青州的惊喜"
+    ]
+  },
+  {
+    "segment_id": "segment-289",
+    "index": 289,
+    "batch_id": "A29",
+    "volumes": [
+      4
+    ],
+    "unit_start": 721,
+    "unit_end": 722,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 697,
+    "chapter_end": 698,
+    "line_start": 196052,
+    "line_end": 196695,
+    "char_start": 3545424,
+    "char_end": 3555899,
+    "non_whitespace_chars": 8547,
+    "titles": [
+      "第四十九章 暗蛊部",
+      "第五十章 半卷地图"
+    ]
+  },
+  {
+    "segment_id": "segment-290",
+    "index": 290,
+    "batch_id": "A29",
+    "volumes": [
+      4
+    ],
+    "unit_start": 723,
+    "unit_end": 725,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 699,
+    "chapter_end": 701,
+    "line_start": 196696,
+    "line_end": 197465,
+    "char_start": 3555899,
+    "char_end": 3568392,
+    "non_whitespace_chars": 10189,
+    "titles": [
+      "第五十一章 慈不掌兵",
+      "第五十二章 王牌部队",
+      "第五十三章 道尊的壮举"
+    ]
+  },
+  {
+    "segment_id": "segment-291",
+    "index": 291,
+    "batch_id": "A30",
+    "volumes": [
+      4
+    ],
+    "unit_start": 726,
+    "unit_end": 728,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 702,
+    "chapter_end": 704,
+    "line_start": 197466,
+    "line_end": 198305,
+    "char_start": 3568392,
+    "char_end": 3581541,
+    "non_whitespace_chars": 10635,
+    "titles": [
+      "第五十四章 援兵",
+      "第五十五章 援兵（二）",
+      "第五十六章 守门人是谁"
+    ]
+  },
+  {
+    "segment_id": "segment-292",
+    "index": 292,
+    "batch_id": "A30",
+    "volumes": [
+      4
+    ],
+    "unit_start": 729,
+    "unit_end": 732,
+    "unit_count": 4,
+    "narrative_units": 3,
+    "chapter_start": 705,
+    "chapter_end": 707,
+    "line_start": 198306,
+    "line_end": 199249,
+    "char_start": 3581541,
+    "char_end": 3595641,
+    "non_whitespace_chars": 11277,
+    "titles": [
+      "第五十七章 故意",
+      "十万订",
+      "第五十八章 佛门问心",
+      "第五十九章 应运之人和应劫之人"
+    ]
+  },
+  {
+    "segment_id": "segment-293",
+    "index": 293,
+    "batch_id": "A30",
+    "volumes": [
+      4
+    ],
+    "unit_start": 733,
+    "unit_end": 735,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 708,
+    "chapter_end": 710,
+    "line_start": 199250,
+    "line_end": 200201,
+    "char_start": 3595641,
+    "char_end": 3609649,
+    "non_whitespace_chars": 11158,
+    "titles": [
+      "第六十章 婚事",
+      "第六十一章 九尾天狐",
+      "第六十二章 大战序幕"
+    ]
+  },
+  {
+    "segment_id": "segment-294",
+    "index": 294,
+    "batch_id": "A30",
+    "volumes": [
+      4
+    ],
+    "unit_start": 736,
+    "unit_end": 738,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 711,
+    "chapter_end": 713,
+    "line_start": 200202,
+    "line_end": 200999,
+    "char_start": 3609649,
+    "char_end": 3622447,
+    "non_whitespace_chars": 10410,
+    "titles": [
+      "第六十三章 战神许七安",
+      "第六十四章 大轮回法相",
+      "第六十五章 白毛萝莉"
+    ]
+  },
+  {
+    "segment_id": "segment-295",
+    "index": 295,
+    "batch_id": "A30",
+    "volumes": [
+      4
+    ],
+    "unit_start": 739,
+    "unit_end": 741,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 714,
+    "chapter_end": 716,
+    "line_start": 201000,
+    "line_end": 201991,
+    "char_start": 3622447,
+    "char_end": 3638488,
+    "non_whitespace_chars": 13071,
+    "titles": [
+      "第六十六章 阿苏罗战死（感谢“魔力飞车”的白银盟）",
+      "第六十七章 失控",
+      "第六十八章 我是谁（5000）"
+    ]
+  },
+  {
+    "segment_id": "segment-296",
+    "index": 296,
+    "batch_id": "A30",
+    "volumes": [
+      4
+    ],
+    "unit_start": 742,
+    "unit_end": 743,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 717,
+    "chapter_end": 718,
+    "line_start": 201992,
+    "line_end": 202721,
+    "char_start": 3638488,
+    "char_end": 3650579,
+    "non_whitespace_chars": 9905,
+    "titles": [
+      "第六十九章 复国",
+      "第七十章 各自行动"
+    ]
+  },
+  {
+    "segment_id": "segment-297",
+    "index": 297,
+    "batch_id": "A30",
+    "volumes": [
+      4
+    ],
+    "unit_start": 744,
+    "unit_end": 746,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 719,
+    "chapter_end": 721,
+    "line_start": 202722,
+    "line_end": 203597,
+    "char_start": 3650579,
+    "char_end": 3664710,
+    "non_whitespace_chars": 11509,
+    "titles": [
+      "第七十一章 救",
+      "第七十二章 试探（5400）",
+      "第七十三章 天地会群聊"
+    ]
+  },
+  {
+    "segment_id": "segment-298",
+    "index": 298,
+    "batch_id": "A30",
+    "volumes": [
+      4
+    ],
+    "unit_start": 747,
+    "unit_end": 750,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 722,
+    "chapter_end": 725,
+    "line_start": 203598,
+    "line_end": 204493,
+    "char_start": 3664710,
+    "char_end": 3678827,
+    "non_whitespace_chars": 11438,
+    "titles": [
+      "第七十四章 白帝的目的",
+      "第七十五章 没有价值的地图",
+      "第七十六章 金莲出关（17529/10万）",
+      "第七十七章杨千幻的妙计"
+    ]
+  },
+  {
+    "segment_id": "segment-299",
+    "index": 299,
+    "batch_id": "A30",
+    "volumes": [
+      4
+    ],
+    "unit_start": 751,
+    "unit_end": 753,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 726,
+    "chapter_end": 728,
+    "line_start": 204494,
+    "line_end": 205287,
+    "char_start": 3678827,
+    "char_end": 3692209,
+    "non_whitespace_chars": 11007,
+    "titles": [
+      "第七十八章熟悉的气息",
+      "第七十九章 神魔终结的秘密",
+      "第八十章 金莲道长的尴尬"
+    ]
+  },
+  {
+    "segment_id": "segment-300",
+    "index": 300,
+    "batch_id": "A30",
+    "volumes": [
+      4
+    ],
+    "unit_start": 754,
+    "unit_end": 756,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 729,
+    "chapter_end": 731,
+    "line_start": 205288,
+    "line_end": 206067,
+    "char_start": 3692209,
+    "char_end": 3705487,
+    "non_whitespace_chars": 10946,
+    "titles": [
+      "第八十一章针砭时弊",
+      "第八十二章最丑的大嫂",
+      "第八十三章 对弈"
+    ]
+  },
+  {
+    "segment_id": "segment-301",
+    "index": 301,
+    "batch_id": "A31",
+    "volumes": [
+      4
+    ],
+    "unit_start": 757,
+    "unit_end": 759,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 732,
+    "chapter_end": 734,
+    "line_start": 206068,
+    "line_end": 206921,
+    "char_start": 3705487,
+    "char_end": 3718724,
+    "non_whitespace_chars": 10660,
+    "titles": [
+      "第八十四章 初代的名字",
+      "第八十五章 变天（一）",
+      "第八十六章 变天（二）"
+    ]
+  },
+  {
+    "segment_id": "segment-302",
+    "index": 302,
+    "batch_id": "A31",
+    "volumes": [
+      4
+    ],
+    "unit_start": 760,
+    "unit_end": 763,
+    "unit_count": 4,
+    "narrative_units": 3,
+    "chapter_start": 735,
+    "chapter_end": 737,
+    "line_start": 206922,
+    "line_end": 207651,
+    "char_start": 3718724,
+    "char_end": 3731044,
+    "non_whitespace_chars": 10139,
+    "titles": [
+      "第八十七章 日出西方",
+      "唠叨一下",
+      "第八十八章 一起上",
+      "第八十九章 区区不肖弟子"
+    ]
+  },
+  {
+    "segment_id": "segment-303",
+    "index": 303,
+    "batch_id": "A31",
+    "volumes": [
+      4
+    ],
+    "unit_start": 764,
+    "unit_end": 764,
+    "unit_count": 1,
+    "narrative_units": 0,
+    "chapter_start": null,
+    "chapter_end": null,
+    "line_start": 207652,
+    "line_end": 208117,
+    "char_start": 3731044,
+    "char_end": 3739479,
+    "non_whitespace_chars": 7040,
+    "titles": [
+      "更新延迟一下"
+    ]
+  },
+  {
+    "segment_id": "segment-304",
+    "index": 304,
+    "batch_id": "A31",
+    "volumes": [
+      4
+    ],
+    "unit_start": 765,
+    "unit_end": 766,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 738,
+    "chapter_end": 739,
+    "line_start": 208118,
+    "line_end": 208899,
+    "char_start": 3739479,
+    "char_end": 3753041,
+    "non_whitespace_chars": 11220,
+    "titles": [
+      "第九十章 大难临头（7000）",
+      "第九十一章 余波"
+    ]
+  },
+  {
+    "segment_id": "segment-305",
+    "index": 305,
+    "batch_id": "A31",
+    "volumes": [
+      4
+    ],
+    "unit_start": 767,
+    "unit_end": 769,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 740,
+    "chapter_end": 742,
+    "line_start": 208900,
+    "line_end": 209895,
+    "char_start": 3753041,
+    "char_end": 3768287,
+    "non_whitespace_chars": 12262,
+    "titles": [
+      "第九十二章 恐惧",
+      "第九十三章 四个关键点",
+      "第九十四章 议和"
+    ]
+  },
+  {
+    "segment_id": "segment-306",
+    "index": 306,
+    "batch_id": "A31",
+    "volumes": [
+      4
+    ],
+    "unit_start": 770,
+    "unit_end": 771,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 743,
+    "chapter_end": 744,
+    "line_start": 209896,
+    "line_end": 210747,
+    "char_start": 3768287,
+    "char_end": 3781273,
+    "non_whitespace_chars": 10434,
+    "titles": [
+      "第九十五章 使团入京",
+      "第九十六章 花神的灵蕴（6600字）"
+    ]
+  },
+  {
+    "segment_id": "segment-307",
+    "index": 307,
+    "batch_id": "A31",
+    "volumes": [
+      4
+    ],
+    "unit_start": 772,
+    "unit_end": 774,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 745,
+    "chapter_end": 747,
+    "line_start": 210748,
+    "line_end": 211561,
+    "char_start": 3781273,
+    "char_end": 3794708,
+    "non_whitespace_chars": 10998,
+    "titles": [
+      "第九十七章 三品大圆满",
+      "第九十八章 晋升二品（一）",
+      "第九十九章 晋升二品（二）"
+    ]
+  },
+  {
+    "segment_id": "segment-308",
+    "index": 308,
+    "batch_id": "A31",
+    "volumes": [
+      4
+    ],
+    "unit_start": 775,
+    "unit_end": 776,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 748,
+    "chapter_end": 749,
+    "line_start": 211562,
+    "line_end": 212087,
+    "char_start": 3794708,
+    "char_end": 3803250,
+    "non_whitespace_chars": 6965,
+    "titles": [
+      "第一百章 晋升二品（三）",
+      "第一百零一章 云州的条件（一）"
+    ]
+  },
+  {
+    "segment_id": "segment-309",
+    "index": 309,
+    "batch_id": "A31",
+    "volumes": [
+      4
+    ],
+    "unit_start": 777,
+    "unit_end": 778,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 750,
+    "chapter_end": 751,
+    "line_start": 212088,
+    "line_end": 212879,
+    "char_start": 3803250,
+    "char_end": 3816305,
+    "non_whitespace_chars": 10683,
+    "titles": [
+      "第一百零二 万事俱备否（20000/10万）",
+      "第一百零三章 议和尾声"
+    ]
+  },
+  {
+    "segment_id": "segment-310",
+    "index": 310,
+    "batch_id": "A31",
+    "volumes": [
+      4
+    ],
+    "unit_start": 779,
+    "unit_end": 780,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 752,
+    "chapter_end": 753,
+    "line_start": 212880,
+    "line_end": 213647,
+    "char_start": 3816305,
+    "char_end": 3828301,
+    "non_whitespace_chars": 9696,
+    "titles": [
+      "第一百零四章 造反（22000/10万）",
+      "第一百零五章 称帝"
+    ]
+  },
+  {
+    "segment_id": "segment-311",
+    "index": 311,
+    "batch_id": "A32",
+    "volumes": [
+      4
+    ],
+    "unit_start": 781,
+    "unit_end": 782,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 754,
+    "chapter_end": 755,
+    "line_start": 213648,
+    "line_end": 214469,
+    "char_start": 3828301,
+    "char_end": 3840877,
+    "non_whitespace_chars": 10110,
+    "titles": [
+      "第一百零六章 善后事宜",
+      "第一百零七章 爱恨纠葛"
+    ]
+  },
+  {
+    "segment_id": "segment-312",
+    "index": 312,
+    "batch_id": "A32",
+    "volumes": [
+      4
+    ],
+    "unit_start": 783,
+    "unit_end": 784,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 756,
+    "chapter_end": 757,
+    "line_start": 214470,
+    "line_end": 215277,
+    "char_start": 3840877,
+    "char_end": 3852898,
+    "non_whitespace_chars": 9601,
+    "titles": [
+      "第一百零八章 祥瑞之兆（感谢“女装使我变强”大佬的白银盟）",
+      "第一百零九章 游街示众"
+    ]
+  },
+  {
+    "segment_id": "segment-313",
+    "index": 313,
+    "batch_id": "A32",
+    "volumes": [
+      4
+    ],
+    "unit_start": 785,
+    "unit_end": 787,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 758,
+    "chapter_end": 760,
+    "line_start": 215278,
+    "line_end": 216219,
+    "char_start": 3852898,
+    "char_end": 3867499,
+    "non_whitespace_chars": 11781,
+    "titles": [
+      "第一百一十章 登基",
+      "第一百一十一章 陛下和朕",
+      "第一百一十二章 落子"
+    ]
+  },
+  {
+    "segment_id": "segment-314",
+    "index": 314,
+    "batch_id": "A32",
+    "volumes": [
+      4
+    ],
+    "unit_start": 788,
+    "unit_end": 790,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 761,
+    "chapter_end": 763,
+    "line_start": 216220,
+    "line_end": 217225,
+    "char_start": 3867499,
+    "char_end": 3883215,
+    "non_whitespace_chars": 12704,
+    "titles": [
+      "第一百一十三章 问题不大",
+      "第一百一十四章 天地会成员会合（一）",
+      "第一百一十五章 天地会成员会合（二）"
+    ]
+  },
+  {
+    "segment_id": "segment-315",
+    "index": 315,
+    "batch_id": "A32",
+    "volumes": [
+      4
+    ],
+    "unit_start": 791,
+    "unit_end": 793,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 764,
+    "chapter_end": 766,
+    "line_start": 217226,
+    "line_end": 218167,
+    "char_start": 3883215,
+    "char_end": 3897649,
+    "non_whitespace_chars": 11614,
+    "titles": [
+      "第一百一十六章 大军压境",
+      "第一百一十七章 大召唤术",
+      "第一百一十八章 惊世一剑"
+    ]
+  },
+  {
+    "segment_id": "segment-316",
+    "index": 316,
+    "batch_id": "A32",
+    "volumes": [
+      4
+    ],
+    "unit_start": 794,
+    "unit_end": 795,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 767,
+    "chapter_end": 768,
+    "line_start": 218168,
+    "line_end": 218953,
+    "char_start": 3897649,
+    "char_end": 3910210,
+    "non_whitespace_chars": 10207,
+    "titles": [
+      "第一百一十九章 一剑斩破",
+      "第一百二十章 了结因果进化罪孽（6000）"
+    ]
+  },
+  {
+    "segment_id": "segment-317",
+    "index": 317,
+    "batch_id": "A32",
+    "volumes": [
+      4
+    ],
+    "unit_start": 796,
+    "unit_end": 797,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 769,
+    "chapter_end": 770,
+    "line_start": 218954,
+    "line_end": 219767,
+    "char_start": 3910210,
+    "char_end": 3922701,
+    "non_whitespace_chars": 10052,
+    "titles": [
+      "第一百二十一章 大捷",
+      "第一百二十二章 李灵素 这位猿兄.........（6600）"
+    ]
+  },
+  {
+    "segment_id": "segment-318",
+    "index": 318,
+    "batch_id": "A32",
+    "volumes": [
+      4
+    ],
+    "unit_start": 798,
+    "unit_end": 799,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 771,
+    "chapter_end": 772,
+    "line_start": 219768,
+    "line_end": 220627,
+    "char_start": 3922701,
+    "char_end": 3936530,
+    "non_whitespace_chars": 11230,
+    "titles": [
+      "第一百二十三章 天地会成员 孙师兄，这猴卖吗（6600）",
+      "第一百二十四章 加班"
+    ]
+  },
+  {
+    "segment_id": "segment-319",
+    "index": 319,
+    "batch_id": "A32",
+    "volumes": [
+      4
+    ],
+    "unit_start": 800,
+    "unit_end": 800,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 773,
+    "chapter_end": 773,
+    "line_start": 220628,
+    "line_end": 221279,
+    "char_start": 3936530,
+    "char_end": 3947870,
+    "non_whitespace_chars": 9386,
+    "titles": [
+      "第一百二十五章 地书和守门人（两章合一）"
+    ]
+  },
+  {
+    "segment_id": "segment-320",
+    "index": 320,
+    "batch_id": "A32",
+    "volumes": [
+      4
+    ],
+    "unit_start": 801,
+    "unit_end": 803,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 774,
+    "chapter_end": 776,
+    "line_start": 221280,
+    "line_end": 222243,
+    "char_start": 3947870,
+    "char_end": 3963608,
+    "non_whitespace_chars": 12852,
+    "titles": [
+      "第一百二十六章 原谅",
+      "第一百二十七章 如何晋升一品武夫",
+      "第一百二十八章 重返南疆"
+    ]
+  },
+  {
+    "segment_id": "segment-321",
+    "index": 321,
+    "batch_id": "A33",
+    "volumes": [
+      4
+    ],
+    "unit_start": 804,
+    "unit_end": 806,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 777,
+    "chapter_end": 779,
+    "line_start": 222244,
+    "line_end": 223131,
+    "char_start": 3963608,
+    "char_end": 3977874,
+    "non_whitespace_chars": 11608,
+    "titles": [
+      "第一百二十九章 渡劫在即",
+      "第一百三十章 决战前夕",
+      "第一百三十一章 生死与共"
+    ]
+  },
+  {
+    "segment_id": "segment-322",
+    "index": 322,
+    "batch_id": "A33",
+    "volumes": [
+      4
+    ],
+    "unit_start": 807,
+    "unit_end": 809,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 780,
+    "chapter_end": 782,
+    "line_start": 223132,
+    "line_end": 224007,
+    "char_start": 3977874,
+    "char_end": 3992564,
+    "non_whitespace_chars": 12068,
+    "titles": [
+      "第一百三十二章 道尊转世",
+      "第一百三十三章 神仙打架",
+      "第一百三十四章 独战一品"
+    ]
+  },
+  {
+    "segment_id": "segment-323",
+    "index": 323,
+    "batch_id": "A33",
+    "volumes": [
+      4
+    ],
+    "unit_start": 810,
+    "unit_end": 813,
+    "unit_count": 4,
+    "narrative_units": 3,
+    "chapter_start": 783,
+    "chapter_end": 785,
+    "line_start": 224008,
+    "line_end": 224819,
+    "char_start": 3992564,
+    "char_end": 4006307,
+    "non_whitespace_chars": 11316,
+    "titles": [
+      "第一百三十五章 越战越勇",
+      "第一百三十六章 性格决定命运",
+      "又到了愉快的单章时间关于更新的",
+      "第一百三十七章 瓦罐不离井上破"
+    ]
+  },
+  {
+    "segment_id": "segment-324",
+    "index": 324,
+    "batch_id": "A33",
+    "volumes": [
+      4
+    ],
+    "unit_start": 814,
+    "unit_end": 814,
+    "unit_count": 1,
+    "narrative_units": 1,
+    "chapter_start": 786,
+    "chapter_end": 786,
+    "line_start": 224820,
+    "line_end": 225787,
+    "char_start": 4006307,
+    "char_end": 4021951,
+    "non_whitespace_chars": 12742,
+    "titles": [
+      "第一百三十八章 飞燕女侠（12000）"
+    ]
+  },
+  {
+    "segment_id": "segment-325",
+    "index": 325,
+    "batch_id": "A33",
+    "volumes": [
+      4
+    ],
+    "unit_start": 815,
+    "unit_end": 816,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 787,
+    "chapter_end": 788,
+    "line_start": 225788,
+    "line_end": 226445,
+    "char_start": 4021951,
+    "char_end": 4032830,
+    "non_whitespace_chars": 8909,
+    "titles": [
+      "第一百三十九章 春祭日——复活",
+      "第一百四十章 大青衣"
+    ]
+  },
+  {
+    "segment_id": "segment-326",
+    "index": 326,
+    "batch_id": "A33",
+    "volumes": [
+      4
+    ],
+    "unit_start": 817,
+    "unit_end": 819,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 789,
+    "chapter_end": 791,
+    "line_start": 226446,
+    "line_end": 227365,
+    "char_start": 4032830,
+    "char_end": 4047592,
+    "non_whitespace_chars": 12008,
+    "titles": [
+      "第一百四十一章 埋了五个月的后手（五一快乐）",
+      "第一百四十二章 撤离",
+      "第一百四十三章 老女人太后"
+    ]
+  },
+  {
+    "segment_id": "segment-327",
+    "index": 327,
+    "batch_id": "A33",
+    "volumes": [
+      4
+    ],
+    "unit_start": 820,
+    "unit_end": 822,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 792,
+    "chapter_end": 794,
+    "line_start": 227366,
+    "line_end": 228325,
+    "char_start": 4047592,
+    "char_end": 4062985,
+    "non_whitespace_chars": 12519,
+    "titles": [
+      "第一百四十四章 辣个男人回来了",
+      "第一百四十五章 渡劫战",
+      "第一百四十六章 兵临城下"
+    ]
+  },
+  {
+    "segment_id": "segment-328",
+    "index": 328,
+    "batch_id": "A33",
+    "volumes": [
+      4
+    ],
+    "unit_start": 823,
+    "unit_end": 825,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 795,
+    "chapter_end": 797,
+    "line_start": 228326,
+    "line_end": 229201,
+    "char_start": 4062985,
+    "char_end": 4077950,
+    "non_whitespace_chars": 12343,
+    "titles": [
+      "第一百四十七章 你输了",
+      "第一百四十八章 陆地神仙",
+      "第一百四十九章 阳谋"
+    ]
+  },
+  {
+    "segment_id": "segment-329",
+    "index": 329,
+    "batch_id": "A33",
+    "volumes": [
+      4
+    ],
+    "unit_start": 826,
+    "unit_end": 827,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 798,
+    "chapter_end": 799,
+    "line_start": 229202,
+    "line_end": 229959,
+    "char_start": 4077950,
+    "char_end": 4090450,
+    "non_whitespace_chars": 10230,
+    "titles": [
+      "第一百五十章 攻城",
+      "第一百五十一章 天下掉下一个伽罗树（5200）"
+    ]
+  },
+  {
+    "segment_id": "segment-330",
+    "index": 330,
+    "batch_id": "A33",
+    "volumes": [
+      4
+    ],
+    "unit_start": 828,
+    "unit_end": 829,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 800,
+    "chapter_end": 801,
+    "line_start": 229960,
+    "line_end": 230661,
+    "char_start": 4090450,
+    "char_end": 4101627,
+    "non_whitespace_chars": 9075,
+    "titles": [
+      "第一百五十二章 止戈",
+      "第一百五十三章 一品武夫"
+    ]
+  },
+  {
+    "segment_id": "segment-331",
+    "index": 331,
+    "batch_id": "A34",
+    "volumes": [
+      4
+    ],
+    "unit_start": 830,
+    "unit_end": 832,
+    "unit_count": 3,
+    "narrative_units": 2,
+    "chapter_start": 802,
+    "chapter_end": 803,
+    "line_start": 230662,
+    "line_end": 231505,
+    "char_start": 4101627,
+    "char_end": 4115346,
+    "non_whitespace_chars": 11194,
+    "titles": [
+      "第一百五十四章 追杀",
+      "第一百五十五章 了却因果",
+      "卷尾总结兼请假"
+    ]
+  },
+  {
+    "segment_id": "segment-332",
+    "index": 332,
+    "batch_id": "A34",
+    "volumes": [
+      5
+    ],
+    "unit_start": 833,
+    "unit_end": 835,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 804,
+    "chapter_end": 806,
+    "line_start": 231506,
+    "line_end": 232419,
+    "char_start": 4115346,
+    "char_end": 4130026,
+    "non_whitespace_chars": 11944,
+    "titles": [
+      "第一章 生母",
+      "第二章 拜访巫神教",
+      "第三章 慕姨"
+    ]
+  },
+  {
+    "segment_id": "segment-333",
+    "index": 333,
+    "batch_id": "A34",
+    "volumes": [
+      5
+    ],
+    "unit_start": 836,
+    "unit_end": 838,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 807,
+    "chapter_end": 809,
+    "line_start": 232420,
+    "line_end": 233207,
+    "char_start": 4130026,
+    "char_end": 4142432,
+    "non_whitespace_chars": 10048,
+    "titles": [
+      "第四章 修行天赋",
+      "第五章 大逆不道的侄儿",
+      "第六章 许七安的报复"
+    ]
+  },
+  {
+    "segment_id": "segment-334",
+    "index": 334,
+    "batch_id": "A34",
+    "volumes": [
+      5
+    ],
+    "unit_start": 839,
+    "unit_end": 841,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 810,
+    "chapter_end": 812,
+    "line_start": 233208,
+    "line_end": 234129,
+    "char_start": 4142432,
+    "char_end": 4156127,
+    "non_whitespace_chars": 10918,
+    "titles": [
+      "第七章 新任监正之争",
+      "第七章 新任监正之争",
+      "第八章 梦见蛊神"
+    ]
+  },
+  {
+    "segment_id": "segment-335",
+    "index": 335,
+    "batch_id": "A34",
+    "volumes": [
+      5
+    ],
+    "unit_start": 842,
+    "unit_end": 844,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 813,
+    "chapter_end": 815,
+    "line_start": 234130,
+    "line_end": 234963,
+    "char_start": 4156127,
+    "char_end": 4169391,
+    "non_whitespace_chars": 10768,
+    "titles": [
+      "第九章 前往南疆",
+      "第十章 真正的七绝蛊",
+      "第十一章 与蛊神对话"
+    ]
+  },
+  {
+    "segment_id": "segment-336",
+    "index": 336,
+    "batch_id": "A34",
+    "volumes": [
+      5
+    ],
+    "unit_start": 845,
+    "unit_end": 846,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 816,
+    "chapter_end": 817,
+    "line_start": 234964,
+    "line_end": 235579,
+    "char_start": 4169391,
+    "char_end": 4180231,
+    "non_whitespace_chars": 8996,
+    "titles": [
+      "第十二章 被改变的未来",
+      "第十三章 许什么骡（5600）"
+    ]
+  },
+  {
+    "segment_id": "segment-337",
+    "index": 337,
+    "batch_id": "A34",
+    "volumes": [
+      5
+    ],
+    "unit_start": 847,
+    "unit_end": 848,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 818,
+    "chapter_end": 819,
+    "line_start": 235580,
+    "line_end": 236273,
+    "char_start": 4180231,
+    "char_end": 4191647,
+    "non_whitespace_chars": 9338,
+    "titles": [
+      "第十四章 不愿",
+      "第十五章 李灵素求救（5500）"
+    ]
+  },
+  {
+    "segment_id": "segment-338",
+    "index": 338,
+    "batch_id": "A34",
+    "volumes": [
+      5
+    ],
+    "unit_start": 849,
+    "unit_end": 851,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 820,
+    "chapter_end": 822,
+    "line_start": 236274,
+    "line_end": 237241,
+    "char_start": 4191647,
+    "char_end": 4206798,
+    "non_whitespace_chars": 12253,
+    "titles": [
+      "第一十六章 圣女的道",
+      "第一十七章 脱离天宗",
+      "第十八章 成全"
+    ]
+  },
+  {
+    "segment_id": "segment-339",
+    "index": 339,
+    "batch_id": "A34",
+    "volumes": [
+      5
+    ],
+    "unit_start": 852,
+    "unit_end": 854,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 823,
+    "chapter_end": 825,
+    "line_start": 237242,
+    "line_end": 238145,
+    "char_start": 4206798,
+    "char_end": 4220692,
+    "non_whitespace_chars": 11188,
+    "titles": [
+      "第十九章 愚钝的幺儿",
+      "第二十章 吃肉",
+      "第二十一章 大婚"
+    ]
+  },
+  {
+    "segment_id": "segment-340",
+    "index": 340,
+    "batch_id": "A34",
+    "volumes": [
+      5
+    ],
+    "unit_start": 855,
+    "unit_end": 857,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 826,
+    "chapter_end": 828,
+    "line_start": 238146,
+    "line_end": 239001,
+    "char_start": 4220692,
+    "char_end": 4234644,
+    "non_whitespace_chars": 11390,
+    "titles": [
+      "第二十二章 礼成",
+      "第二十三章 开团手和补刀手",
+      "第二十四章 杀招"
+    ]
+  },
+  {
+    "segment_id": "segment-341",
+    "index": 341,
+    "batch_id": "A35",
+    "volumes": [
+      5
+    ],
+    "unit_start": 858,
+    "unit_end": 859,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 829,
+    "chapter_end": 830,
+    "line_start": 239002,
+    "line_end": 239689,
+    "char_start": 4234644,
+    "char_end": 4245613,
+    "non_whitespace_chars": 8909,
+    "titles": [
+      "第二十五章 互相伤害",
+      "第二十六章 真心话大冒险"
+    ]
+  },
+  {
+    "segment_id": "segment-342",
+    "index": 342,
+    "batch_id": "A35",
+    "volumes": [
+      5
+    ],
+    "unit_start": 860,
+    "unit_end": 861,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 831,
+    "chapter_end": 832,
+    "line_start": 239690,
+    "line_end": 240547,
+    "char_start": 4245613,
+    "char_end": 4259254,
+    "non_whitespace_chars": 11071,
+    "titles": [
+      "第二十七章 大型社死（两章合一）",
+      "第二十八章 新世界的大门"
+    ]
+  },
+  {
+    "segment_id": "segment-343",
+    "index": 343,
+    "batch_id": "A35",
+    "volumes": [
+      5
+    ],
+    "unit_start": 862,
+    "unit_end": 864,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 833,
+    "chapter_end": 835,
+    "line_start": 240548,
+    "line_end": 241337,
+    "char_start": 4259254,
+    "char_end": 4272603,
+    "non_whitespace_chars": 10985,
+    "titles": [
+      "第二十九章 悬赏令",
+      "第三十章 许七安日记第二弹",
+      "第三十一章 功德"
+    ]
+  },
+  {
+    "segment_id": "segment-344",
+    "index": 344,
+    "batch_id": "A35",
+    "volumes": [
+      5
+    ],
+    "unit_start": 865,
+    "unit_end": 866,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 836,
+    "chapter_end": 837,
+    "line_start": 241338,
+    "line_end": 242131,
+    "char_start": 4272603,
+    "char_end": 4284892,
+    "non_whitespace_chars": 9911,
+    "titles": [
+      "第三十二章 螳螂捕蝉黄雀在后（6200）",
+      "第三十三章 前奏"
+    ]
+  },
+  {
+    "segment_id": "segment-345",
+    "index": 345,
+    "batch_id": "A35",
+    "volumes": [
+      5
+    ],
+    "unit_start": 867,
+    "unit_end": 869,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 838,
+    "chapter_end": 840,
+    "line_start": 242132,
+    "line_end": 242791,
+    "char_start": 4284892,
+    "char_end": 4295887,
+    "non_whitespace_chars": 9021,
+    "titles": [
+      "第三十四章 监正的著作",
+      "第三十五章 占卜",
+      "第三十六章 武夫攻山"
+    ]
+  },
+  {
+    "segment_id": "segment-346",
+    "index": 346,
+    "batch_id": "A35",
+    "volumes": [
+      5
+    ],
+    "unit_start": 870,
+    "unit_end": 872,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 841,
+    "chapter_end": 843,
+    "line_start": 242792,
+    "line_end": 243517,
+    "char_start": 4295887,
+    "char_end": 4308296,
+    "non_whitespace_chars": 10237,
+    "titles": [
+      "第三十七章 不动明王",
+      "第三十八章 一品武夫的清算",
+      "第三十九章 混战"
+    ]
+  },
+  {
+    "segment_id": "segment-347",
+    "index": 347,
+    "batch_id": "A35",
+    "volumes": [
+      5
+    ],
+    "unit_start": 873,
+    "unit_end": 874,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 844,
+    "chapter_end": 845,
+    "line_start": 243518,
+    "line_end": 244161,
+    "char_start": 4308296,
+    "char_end": 4319139,
+    "non_whitespace_chars": 8915,
+    "titles": [
+      "第四十章 大日如来",
+      "第四十一章 菩提母树"
+    ]
+  },
+  {
+    "segment_id": "segment-348",
+    "index": 348,
+    "batch_id": "A35",
+    "volumes": [
+      5
+    ],
+    "unit_start": 875,
+    "unit_end": 877,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 846,
+    "chapter_end": 848,
+    "line_start": 244162,
+    "line_end": 244969,
+    "char_start": 4319139,
+    "char_end": 4332954,
+    "non_whitespace_chars": 11397,
+    "titles": [
+      "第四十二章 头颅",
+      "第四十四章 伤我者必付出代价",
+      "第四十五章 佛陀现身"
+    ]
+  },
+  {
+    "segment_id": "segment-349",
+    "index": 349,
+    "batch_id": "A35",
+    "volumes": [
+      5
+    ],
+    "unit_start": 878,
+    "unit_end": 879,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 849,
+    "chapter_end": 850,
+    "line_start": 244970,
+    "line_end": 245565,
+    "char_start": 4332954,
+    "char_end": 4343261,
+    "non_whitespace_chars": 8523,
+    "titles": [
+      "第四十六章 战后总结",
+      "第四十六章 两段往事"
+    ]
+  },
+  {
+    "segment_id": "segment-350",
+    "index": 350,
+    "batch_id": "A35",
+    "volumes": [
+      5
+    ],
+    "unit_start": 880,
+    "unit_end": 882,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 851,
+    "chapter_end": 853,
+    "line_start": 245566,
+    "line_end": 246359,
+    "char_start": 4343261,
+    "char_end": 4356070,
+    "non_whitespace_chars": 10433,
+    "titles": [
+      "第四十七章 扒马甲",
+      "第四十八章 夜话",
+      "第四十九章 超品的可怕"
+    ]
+  },
+  {
+    "segment_id": "segment-351",
+    "index": 351,
+    "batch_id": "A36",
+    "volumes": [
+      5
+    ],
+    "unit_start": 883,
+    "unit_end": 885,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 854,
+    "chapter_end": 856,
+    "line_start": 246360,
+    "line_end": 247217,
+    "char_start": 4356070,
+    "char_end": 4369415,
+    "non_whitespace_chars": 10777,
+    "titles": [
+      "第五十章 监正竞选大会",
+      "第五十一章 新任监正",
+      "第五十二章 蛊神的信息"
+    ]
+  },
+  {
+    "segment_id": "segment-352",
+    "index": 352,
+    "batch_id": "A36",
+    "volumes": [
+      5
+    ],
+    "unit_start": 886,
+    "unit_end": 888,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 857,
+    "chapter_end": 859,
+    "line_start": 247218,
+    "line_end": 247953,
+    "char_start": 4369415,
+    "char_end": 4381345,
+    "non_whitespace_chars": 9728,
+    "titles": [
+      "第五十三章 蛊的世界",
+      "第五十四章 出海",
+      "第五十五章 鲛人"
+    ]
+  },
+  {
+    "segment_id": "segment-353",
+    "index": 353,
+    "batch_id": "A36",
+    "volumes": [
+      5
+    ],
+    "unit_start": 889,
+    "unit_end": 891,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 860,
+    "chapter_end": 862,
+    "line_start": 247954,
+    "line_end": 248781,
+    "char_start": 4381345,
+    "char_end": 4394860,
+    "non_whitespace_chars": 11010,
+    "titles": [
+      "第五十六章 怪物",
+      "第五十七章 收服",
+      "第五十八章 珍珠"
+    ]
+  },
+  {
+    "segment_id": "segment-354",
+    "index": 354,
+    "batch_id": "A36",
+    "volumes": [
+      5
+    ],
+    "unit_start": 892,
+    "unit_end": 895,
+    "unit_count": 4,
+    "narrative_units": 4,
+    "chapter_start": 863,
+    "chapter_end": 866,
+    "line_start": 248782,
+    "line_end": 249657,
+    "char_start": 4394860,
+    "char_end": 4408701,
+    "non_whitespace_chars": 11221,
+    "titles": [
+      "第五十九章 躺平",
+      "第六十章 化身为岛",
+      "第六十一章 疯狂的小龙人",
+      "第六十二章 大事"
+    ]
+  },
+  {
+    "segment_id": "segment-355",
+    "index": 355,
+    "batch_id": "A36",
+    "volumes": [
+      5
+    ],
+    "unit_start": 896,
+    "unit_end": 898,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 867,
+    "chapter_end": 869,
+    "line_start": 249658,
+    "line_end": 250477,
+    "char_start": 4408701,
+    "char_end": 4422200,
+    "non_whitespace_chars": 11045,
+    "titles": [
+      "第六十三章 神魔旧土",
+      "第六十四章 唯信仰万佛之主许银锣",
+      "第六十五章 荒冤家路窄"
+    ]
+  },
+  {
+    "segment_id": "segment-356",
+    "index": 356,
+    "batch_id": "A36",
+    "volumes": [
+      5
+    ],
+    "unit_start": 899,
+    "unit_end": 900,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 870,
+    "chapter_end": 871,
+    "line_start": 250478,
+    "line_end": 251115,
+    "char_start": 4422200,
+    "char_end": 4432811,
+    "non_whitespace_chars": 8679,
+    "titles": [
+      "第六十六章 万妖国主显神威",
+      "第六十七章 入岛"
+    ]
+  },
+  {
+    "segment_id": "segment-357",
+    "index": 357,
+    "batch_id": "A36",
+    "volumes": [
+      5
+    ],
+    "unit_start": 901,
+    "unit_end": 903,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 872,
+    "chapter_end": 874,
+    "line_start": 251116,
+    "line_end": 252115,
+    "char_start": 4432811,
+    "char_end": 4448939,
+    "non_whitespace_chars": 13110,
+    "titles": [
+      "第六十八章 美梦",
+      "第六十九章 黑洞",
+      "第七十章 监正的馈赠"
+    ]
+  },
+  {
+    "segment_id": "segment-358",
+    "index": 358,
+    "batch_id": "A36",
+    "volumes": [
+      5
+    ],
+    "unit_start": 904,
+    "unit_end": 906,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 875,
+    "chapter_end": 877,
+    "line_start": 252116,
+    "line_end": 252835,
+    "char_start": 4448939,
+    "char_end": 4460849,
+    "non_whitespace_chars": 9756,
+    "titles": [
+      "第七十一章 青丘狐",
+      "第七十二章 门",
+      "第七十三章 狭路相逢"
+    ]
+  },
+  {
+    "segment_id": "segment-359",
+    "index": 359,
+    "batch_id": "A36",
+    "volumes": [
+      5
+    ],
+    "unit_start": 907,
+    "unit_end": 909,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 878,
+    "chapter_end": 880,
+    "line_start": 252836,
+    "line_end": 253739,
+    "char_start": 4460849,
+    "char_end": 4474889,
+    "non_whitespace_chars": 11334,
+    "titles": [
+      "第七十四章 守门人的秘密",
+      "第七十五章 吞噬万物",
+      "第七十六章 大劫的秘密"
+    ]
+  },
+  {
+    "segment_id": "segment-360",
+    "index": 360,
+    "batch_id": "A36",
+    "volumes": [
+      5
+    ],
+    "unit_start": 910,
+    "unit_end": 911,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 881,
+    "chapter_end": 882,
+    "line_start": 253740,
+    "line_end": 254411,
+    "char_start": 4474889,
+    "char_end": 4485691,
+    "non_whitespace_chars": 8790,
+    "titles": [
+      "第七十七章 大劫的秘密（二）",
+      "第七十八章 大劫的秘密（完）"
+    ]
+  },
+  {
+    "segment_id": "segment-361",
+    "index": 361,
+    "batch_id": "A37",
+    "volumes": [
+      5
+    ],
+    "unit_start": 912,
+    "unit_end": 914,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 883,
+    "chapter_end": 885,
+    "line_start": 254412,
+    "line_end": 255313,
+    "char_start": 4485691,
+    "char_end": 4499388,
+    "non_whitespace_chars": 10980,
+    "titles": [
+      "第七十九章 釜底抽薪（一）",
+      "第八十章 釜底抽薪（二）",
+      "第八十一章 大乘佛教"
+    ]
+  },
+  {
+    "segment_id": "segment-362",
+    "index": 362,
+    "batch_id": "A37",
+    "volumes": [
+      5
+    ],
+    "unit_start": 915,
+    "unit_end": 917,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 886,
+    "chapter_end": 888,
+    "line_start": 255314,
+    "line_end": 256099,
+    "char_start": 4499388,
+    "char_end": 4512130,
+    "non_whitespace_chars": 10390,
+    "titles": [
+      "第八十二章 海底古战场",
+      "第八十三章 救命",
+      "第八十四章 祸从口出"
+    ]
+  },
+  {
+    "segment_id": "segment-363",
+    "index": 363,
+    "batch_id": "A37",
+    "volumes": [
+      5
+    ],
+    "unit_start": 918,
+    "unit_end": 920,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 889,
+    "chapter_end": 891,
+    "line_start": 256100,
+    "line_end": 257013,
+    "char_start": 4512130,
+    "char_end": 4526289,
+    "non_whitespace_chars": 11423,
+    "titles": [
+      "第八十五章 神殊vs佛陀",
+      "第八十六章 半步武神（一）",
+      "第八十七章 半步武神诞生"
+    ]
+  },
+  {
+    "segment_id": "segment-364",
+    "index": 364,
+    "batch_id": "A37",
+    "volumes": [
+      5
+    ],
+    "unit_start": 921,
+    "unit_end": 922,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 892,
+    "chapter_end": 893,
+    "line_start": 257014,
+    "line_end": 257837,
+    "char_start": 4526289,
+    "char_end": 4539074,
+    "non_whitespace_chars": 10317,
+    "titles": [
+      "第八十八章 登场",
+      "第八十九章 超越神殊的战力"
+    ]
+  },
+  {
+    "segment_id": "segment-365",
+    "index": 365,
+    "batch_id": "A37",
+    "volumes": [
+      5
+    ],
+    "unit_start": 923,
+    "unit_end": 924,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 894,
+    "chapter_end": 895,
+    "line_start": 257838,
+    "line_end": 258563,
+    "char_start": 4539074,
+    "char_end": 4549994,
+    "non_whitespace_chars": 8730,
+    "titles": [
+      "第九十章 回京",
+      "第九十一章 密谈"
+    ]
+  },
+  {
+    "segment_id": "segment-366",
+    "index": 366,
+    "batch_id": "A37",
+    "volumes": [
+      5
+    ],
+    "unit_start": 925,
+    "unit_end": 927,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 896,
+    "chapter_end": 898,
+    "line_start": 258564,
+    "line_end": 259581,
+    "char_start": 4549994,
+    "char_end": 4565399,
+    "non_whitespace_chars": 12357,
+    "titles": [
+      "第九十二章 苦肉计",
+      "第九十三章 报复",
+      "第九十四章 收服三国"
+    ]
+  },
+  {
+    "segment_id": "segment-367",
+    "index": 367,
+    "batch_id": "A37",
+    "volumes": [
+      5
+    ],
+    "unit_start": 928,
+    "unit_end": 929,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 899,
+    "chapter_end": 900,
+    "line_start": 259582,
+    "line_end": 260379,
+    "char_start": 4565399,
+    "char_end": 4577616,
+    "non_whitespace_chars": 9827,
+    "titles": [
+      "第九十五章 三个月",
+      "第九十六章 时间管理大师"
+    ]
+  },
+  {
+    "segment_id": "segment-368",
+    "index": 368,
+    "batch_id": "A37",
+    "volumes": [
+      5
+    ],
+    "unit_start": 930,
+    "unit_end": 932,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 901,
+    "chapter_end": 903,
+    "line_start": 260380,
+    "line_end": 261239,
+    "char_start": 4577616,
+    "char_end": 4590246,
+    "non_whitespace_chars": 10038,
+    "titles": [
+      "第九十七章 超凡蛊兽（感谢“魔力飞车”大佬的黄金盟）",
+      "第九十八章 晋升之法",
+      "第九十九章 集体会议"
+    ]
+  },
+  {
+    "segment_id": "segment-369",
+    "index": 369,
+    "batch_id": "A37",
+    "volumes": [
+      5
+    ],
+    "unit_start": 933,
+    "unit_end": 935,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 904,
+    "chapter_end": 906,
+    "line_start": 261240,
+    "line_end": 262163,
+    "char_start": 4590246,
+    "char_end": 4604829,
+    "non_whitespace_chars": 11817,
+    "titles": [
+      "第一百章 集体会议（二）",
+      "第一百零一章 两个突破口",
+      "第一百零二章 最后的日记"
+    ]
+  },
+  {
+    "segment_id": "segment-370",
+    "index": 370,
+    "batch_id": "A37",
+    "volumes": [
+      5
+    ],
+    "unit_start": 936,
+    "unit_end": 938,
+    "unit_count": 3,
+    "narrative_units": 2,
+    "chapter_start": 907,
+    "chapter_end": 908,
+    "line_start": 262164,
+    "line_end": 262887,
+    "char_start": 4604829,
+    "char_end": 4616947,
+    "non_whitespace_chars": 9953,
+    "titles": [
+      "第一百零三章 一个前提两个条件",
+      "第一百零四章 出世",
+      "更新晚点断电了"
+    ]
+  },
+  {
+    "segment_id": "segment-371",
+    "index": 371,
+    "batch_id": "A38",
+    "volumes": [
+      5
+    ],
+    "unit_start": 939,
+    "unit_end": 941,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 909,
+    "chapter_end": 911,
+    "line_start": 262888,
+    "line_end": 263625,
+    "char_start": 4616947,
+    "char_end": 4628878,
+    "non_whitespace_chars": 9723,
+    "titles": [
+      "第一百零五章 蛊神迷惑行为",
+      "第一百零六章 凝聚气运",
+      "第一百零七章 刺帝"
+    ]
+  },
+  {
+    "segment_id": "segment-372",
+    "index": 372,
+    "batch_id": "A38",
+    "volumes": [
+      5
+    ],
+    "unit_start": 942,
+    "unit_end": 944,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 912,
+    "chapter_end": 914,
+    "line_start": 263626,
+    "line_end": 264185,
+    "char_start": 4628878,
+    "char_end": 4639119,
+    "non_whitespace_chars": 8567,
+    "titles": [
+      "第一百零八章 十万火急",
+      "第一百零九章 蛊神的目标",
+      "第一百一十章 前奏"
+    ]
+  },
+  {
+    "segment_id": "segment-373",
+    "index": 373,
+    "batch_id": "A38",
+    "volumes": [
+      5
+    ],
+    "unit_start": 945,
+    "unit_end": 947,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 915,
+    "chapter_end": 917,
+    "line_start": 264186,
+    "line_end": 264903,
+    "char_start": 4639119,
+    "char_end": 4651770,
+    "non_whitespace_chars": 10503,
+    "titles": [
+      "第一百一十一章 吞噬监正",
+      "第一百一十二章 花里胡哨",
+      "第一百一十三章 监正的身份"
+    ]
+  },
+  {
+    "segment_id": "segment-374",
+    "index": 374,
+    "batch_id": "A38",
+    "volumes": [
+      5
+    ],
+    "unit_start": 948,
+    "unit_end": 950,
+    "unit_count": 3,
+    "narrative_units": 3,
+    "chapter_start": 918,
+    "chapter_end": 920,
+    "line_start": 264904,
+    "line_end": 265701,
+    "char_start": 4651770,
+    "char_end": 4665538,
+    "non_whitespace_chars": 11380,
+    "titles": [
+      "第一百一十四章 腹背受敌",
+      "第一百一十五章 气运调节器",
+      "第一百一十六章 殉国"
+    ]
+  },
+  {
+    "segment_id": "segment-375",
+    "index": 375,
+    "batch_id": "A38",
+    "volumes": [
+      5
+    ],
+    "unit_start": 951,
+    "unit_end": 952,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 921,
+    "chapter_end": 922,
+    "line_start": 265702,
+    "line_end": 266285,
+    "char_start": 4665538,
+    "char_end": 4675751,
+    "non_whitespace_chars": 8465,
+    "titles": [
+      "第一百一十七章 绝境（一）",
+      "第一百一十八章 绝境（二）"
+    ]
+  },
+  {
+    "segment_id": "segment-376",
+    "index": 376,
+    "batch_id": "A38",
+    "volumes": [
+      5
+    ],
+    "unit_start": 953,
+    "unit_end": 954,
+    "unit_count": 2,
+    "narrative_units": 2,
+    "chapter_start": 923,
+    "chapter_end": 924,
+    "line_start": 266286,
+    "line_end": 267035,
+    "char_start": 4675751,
+    "char_end": 4688704,
+    "non_whitespace_chars": 10707,
+    "titles": [
+      "第一百一十九章 否极泰来",
+      "第一百二十章 天道"
+    ]
+  },
+  {
+    "segment_id": "segment-377",
+    "index": 377,
+    "batch_id": "A38",
+    "volumes": [
+      5
+    ],
+    "unit_start": 955,
+    "unit_end": 956,
+    "unit_count": 2,
+    "narrative_units": 1,
+    "chapter_start": 925,
+    "chapter_end": 925,
+    "line_start": 267036,
+    "line_end": 267952,
+    "char_start": 4688704,
+    "char_end": 4703378,
+    "non_whitespace_chars": 11935,
+    "titles": [
+      "第一百二十一章 绝世武神",
+      "完本感言"
+    ]
+  }
+]

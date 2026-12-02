@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "validated_at": "2026-12-02T02:19:07.514099+00:00",
+  "scope": "《大奉打更人》本地五卷全文及其完整拆书工作区（377段/38批/8阶段/22同步角色卡/8专题小节/BookGraph/SQLite索引）",
+  "source": {
+    "original_matches_snapshot": true,
+    "sha256": "a3d8c34a6513e0da6790e0f9de0a4e901a9ba2764efacab4c7ed687a5ac12981",
+    "bytes": 12388005,
+    "unicode_chars": 4703378,
+    "non_whitespace_chars": 3900757,
+    "lines": 267952,
+    "catalog_units": 957,
+    "numbered_headings": 925,
+    "author_notices": 31,
+    "front_matter": 1
+  },
+  "coverage": {
+    "range": [
+      0,
+      4703378
+    ],
+    "contiguous": true,
+    "segmented_notes": 377,
+    "completed_batches": 38,
+    "stage_reviews": 8,
+    "topic_sections": 8,
+    "synchronized_character_cards": 22,
+    "preview_windows": 7,
+    "preview_overlap_counted_once": true
+  },
+  "evidence": {
+    "defined_claims": 397,
+    "segment_claims": 377,
+    "cross_segment_claims": 20,
+    "unresolved_claim_references": []
+  },
+  "navigation": {
+    "markdown_files_checked": 464,
+    "local_link_occurrences_checked": 7066,
+    "broken_links": []
+  },
+  "retrieval": {
+    "integrity": "ok",
+    "foreign_keys": "ok",
+    "source_files_indexed": 0,
+    "indexed_documents": 420,
+    "chunks": 2631,
+    "nodes": 63,
+    "edges": 98,
+    "unresolved_graph_endpoints": [],
+    "unresolved_graph_evidence": [],
+    "probes": [
+      {
+        "query": "税银 电解 洛卡尔",
+        "ok": true,
+        "preview": [
+          "## 1. 启动引擎：税银奇案的“双轨点火”设计",
+          "",
+          "- 来源：`sections/plot-structure.md`"
+        ]
+      },
+      {
+        "query": "魏渊 殉国 玉阳关",
+        "ok": true,
+        "preview": [
+          "## segment-193｜玉阳关孤身凿阵：碎屏蔽、聚万军意气斩炎君，许七安玉碎重创承魏公遗志",
+          "",
+          "- 来源：`notes/segment-193.md` · 第475-475章"
+        ]
+      },
+      {
+        "query": "绝世武神 勾栏听曲 监正",
+        "ok": true,
+        "preview": [
+          "## 二、一句话定位",
+          "",
+          "- 来源：`sections/overview.md`"
+        ]
+      },
+      {
+        "query": "neighbors CHAR-001",
+        "ok": true,
+        "preview": [
+          "{",
+          "  \"start\": \"CHAR-001\",",
+          "  \"depth\": 1,"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "analysis_state": "complete",
+    "human_approval": "供用户审核"
+  }
+}
